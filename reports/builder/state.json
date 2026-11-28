@@ -2824,8 +2824,8 @@
   "@TheDiaryOfACEO": "UCGq-a57w-aPwyi3pW7XLiHw"
  },
  "review": {
-  "at": "2026-11-27 19:59",
-  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-11-27_1959/report.md",
+  "at": "2026-11-28 18:59",
+  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-11-28_1859/report.md",
   "lessons": {
    "titles": [
     "Creator name first, then a bet or question in plain verbs, and never the result. Add a named guest or celebrity when one exists.",
@@ -2849,14 +2849,14 @@
     "Confirm that scheduled clips actually go public. After 48h, judge on 3s retention and Shorts-feed share, and check Studio for limits or duplicate-content flags."
    ]
   },
-  "typical_views": 2.2,
-  "feed_tested": "1 of 8",
+  "typical_views": 2.3,
+  "feed_tested": "1 of 7",
   "make_more": [
    "quote title (Creator: \"line\") (title): 6 clips, 3 got a real feed test, typically 7 views, 1.9x our typical clip, 33% stayed past the swipe",
-   "Jynxzi (creator): 14 clips, 5 got a real feed test, typically 6 views, 1.9x our typical clip, 43% stayed past the swipe",
+   "Jynxzi (creator): 14 clips, 5 got a real feed test, typically 6 views, 1.8x our typical clip, 42% stayed past the swipe",
    "Twitch clip (found by): 10 clips, 4 got a real feed test, typically 6 views, 1.8x our typical clip, 40% stayed past the swipe",
-   "20-30s (length): 20 clips, 6 got a real feed test, typically 4 views, 1.4x our typical clip, 32% stayed past the swipe",
-   "chat spike (found by): 12 clips, 4 got a real feed test, typically 4 views, 1.4x our typical clip, 34% stayed past the swipe",
+   "20-30s (length): 20 clips, 6 got a real feed test, typically 4 views, 1.3x our typical clip, 32% stayed past the swipe",
+   "chat spike (found by): 12 clips, 4 got a real feed test, typically 4 views, 1.3x our typical clip, 33% stayed past the swipe",
    "over 45s (length): 12 clips, typically 237 views, 3.0x our typical TikTok clip (on TikTok)",
    "Kai Cenat (creator): 5 clips, typically 225 views, 2.3x our typical TikTok clip (on TikTok)",
    "says what happens (title): 18 clips, typically 131 views, 1.9x our typical TikTok clip (on TikTok)",
@@ -2866,7 +2866,7 @@
    "viewer timestamp comments (found by): 15 clips, typically 104 views, 1.6x our typical TikTok clip (on TikTok)"
   ],
   "make_less": [
-   "Kai Cenat (creator): 14 clips, 0 got a real feed test, typically 0 views, 0.5x our typical clip, 43% stayed past the swipe",
+   "Kai Cenat (creator): 13 clips, 0 got a real feed test, typically 0 views, 0.5x our typical clip, 43% stayed past the swipe",
    "viewer timestamp comments (found by): 34 clips, 4 got a real feed test, typically 2 views, 0.8x our typical clip, 58% stayed past the swipe",
    "stock reaction (Goes Crazy, Can't Believe...) (title): 11 clips, 2 got a real feed test, typically 1 views, 0.8x our typical clip, 33% stayed past the swipe",
    "afternoon (noon-5pm ET) (post time): 3 clips, typically 0 views, 0.1x our typical TikTok clip (on TikTok)",
@@ -2880,38 +2880,38 @@
    "says what happens (hook): 8 clips, typically 41 views, 0.8x our typical TikTok clip (on TikTok)"
   ],
   "source_score": {
-   "ishowspeed": 0.98,
-   "jynxzi": 1.85,
-   "stableronaldo": 1.01,
+   "ishowspeed": 0.96,
+   "jynxzi": 1.82,
+   "stableronaldo": 1.0,
    "twitch_dinah": 1.25,
-   "caseoh": 1.96,
-   "kai_cenat": 0.51,
-   "xqc": 0.75,
-   "n3on": 0.75,
-   "adin_ross": 0.89
+   "caseoh": 1.95,
+   "kai_cenat": 0.52,
+   "xqc": 0.74,
+   "n3on": 0.74,
+   "adin_ross": 0.88
   },
   "hour_score": {
-   "8": 1.12,
-   "6": 1.76,
-   "22": 1.18,
-   "5": 1.12,
-   "1": 0.7,
-   "18": 0.72,
-   "17": 1.21,
-   "21": 1.02,
-   "4": 0.69,
-   "2": 0.72
+   "8": 1.11,
+   "6": 1.74,
+   "22": 1.17,
+   "5": 1.11,
+   "1": 0.69,
+   "18": 0.71,
+   "17": 1.2,
+   "21": 1.0,
+   "4": 0.78,
+   "2": 0.71
   },
   "levers": {
    "found by": {
-    "Twitch clip": 1.83,
-    "chat spike": 1.35,
-    "viewer timestamp comments": 0.79
+    "Twitch clip": 1.8,
+    "chat spike": 1.33,
+    "viewer timestamp comments": 0.77
    },
    "stream age at post": {
-    "over 48h": 1.13,
-    "under 12h": 1.05,
-    "12-48h": 0.98
+    "over 48h": 1.12,
+    "under 12h": 1.03,
+    "12-48h": 0.96
    }
   },
   "length_hint": 25,
@@ -2919,8 +2919,8 @@
    {
     "title": "Jynxzi Raids AngryGingers After Ending His GTA 6 Stream \ud83d\ude2d",
     "views": 101,
-    "avg_viewed": 44.21,
-    "stayed": 0.45454545454545453,
+    "avg_viewed": 48.44,
+    "stayed": 0.38,
     "verdict": null
    },
    {
@@ -2982,8 +2982,8 @@
    {
     "title": "Speed Hears Dubstep And Instantly Starts Vibing \ud83d\ude02",
     "views": 10,
-    "avg_viewed": 149.85,
-    "stayed": 0.625,
+    "avg_viewed": 138.77,
+    "stayed": 0.6666666666666666,
     "verdict": null
    }
   ]
