@@ -1,0 +1,251 @@
+[
+ {
+  "id": 1,
+  "source": "stableronaldo",
+  "creator": "Stable Ronaldo",
+  "platform": "twitch",
+  "video_id": "2939690712",
+  "video_title": "JasonTheWeen Has A Convo With Ron About His Car! 😂",
+  "url": "https://www.twitch.tv/videos/2939690712?t=0h44m58s",
+  "moment": "44:58",
+  "start": 2678,
+  "end": 2708,
+  "rank": 15.75,
+  "signal": "Twitch clip, 2,892 views (31/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "JasonTheWeen Has A Convo With Ron About His Car! 😂"
+  ],
+  "stream_age_h": 93.3,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.57,
+   "live": 0.1,
+   "script": 0.6,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Ronaldo clips pull 17,782 views/hour this week, up 35564% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Ronaldo"
+   },
+   "analytics": {
+    "score": 0.57,
+    "why": "no track record for Ronaldo on our channel yet; no clear premise, may be visual-only; news people search for (guest JasonTheWeen Has), like our only 50+ view Short; stream is 93h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 31/h"
+   },
+   "script": {
+    "score": 0.6,
+    "why": "draft title: \"Ronaldo At JasonTheWeen Has a Convo 😭\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-11-28T19:00:18Z",
+  "council_why": "Stable Ronaldo's clips have the highest trend researcher score and are performing exceptionally well, with a significant increase in views this week. The stream is also relatively recent, giving it more time to grow.",
+  "post_utc": "2026-11-29 06:00",
+  "post_local": "Sun 01:00 AM ET",
+  "title": "Ronaldo JasonTheWeen Has A Convo With 😭",
+  "hook": "JASONTHEWEEN HAS A CONVO WITH RON ABOUT ",
+  "context": "Stable Ronaldo live, JasonTheWeen Has A Convo With Ron About His Car! 😂",
+  "take": "Nobody in the room saw this coming.",
+  "summary": "Stable Ronaldo live: JasonTheWeen Has A Convo With Ron About His Car! 😂",
+  "tiktok_caption": "Ronaldo in JasonTheWeen Has A Convo With Ron About His Car! 😂.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Stable Ronaldo live, JasonTheWeen Has A Convo With Ron About His Car! 😂\n\nFull stream by Stable Ronaldo: https://www.twitch.tv/videos/2939690712?t=0h44m58s\nGo support Stable Ronaldo, all credit to them.\n\n#stableronaldo #ishowspeed #shorts #streamer #kaicenat",
+  "key": "2939690712@89",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 2,
+  "source": "theburntpeanut",
+  "creator": "TheBurntPeanut",
+  "platform": "twitch",
+  "video_id": "2939866004",
+  "video_title": "Did Lucia Get In?",
+  "url": "https://www.twitch.tv/videos/2939866004?t=6h33m31s",
+  "moment": "6:33:31",
+  "start": 23591,
+  "end": 23621,
+  "rank": 15.73,
+  "signal": "Twitch clip, 2,043 views (24/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Did Lucia Get In?"
+  ],
+  "stream_age_h": 84.2,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "crop43",
+   "test": "layout"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.78,
+   "live": 0.1,
+   "script": 0.6,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Peanut clips pull 393 views/hour this week, up 786% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Peanut"
+   },
+   "analytics": {
+    "score": 0.78,
+    "why": "no track record for Peanut on our channel yet; has a spoken premise (bet/question/challenge); news people search for (guest Did Lucia), like our only 50+ view Short; stream is 84h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 24/h"
+   },
+   "script": {
+    "score": 0.6,
+    "why": "draft title: \"Peanut: \"Did Lucia Get In?\" 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-11-28T19:00:18Z",
+  "council_why": "TheBurntPeanut's clips are performing well with a high trend researcher score and a clear premise, making them attractive to viewers. The stream is also quite recent, providing ample time for growth.",
+  "post_utc": "2026-11-28 22:00",
+  "post_local": "Sat 05:00 PM ET",
+  "title": "Peanut Did Lucia Get In 🤯",
+  "hook": "DID LUCIA GET IN",
+  "context": "TheBurntPeanut live, Did Lucia Get In?",
+  "take": "This is why chat can't stop clipping Peanut.",
+  "summary": "TheBurntPeanut live: Did Lucia Get In?",
+  "tiktok_caption": "Peanut in Did Lucia Get In?.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "TheBurntPeanut live, Did Lucia Get In?\n\nFull stream by TheBurntPeanut: https://www.twitch.tv/videos/2939866004?t=6h33m31s\nGo support TheBurntPeanut, all credit to them.\n\n#theburntpeanut #burntpeanut #ishowspeed #shorts #streamer #kaicenat",
+  "key": "2939866004@787",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 3,
+  "source": "stableronaldo",
+  "creator": "Stable Ronaldo",
+  "platform": "twitch",
+  "video_id": "2940685431",
+  "video_title": "barber please fawk his shi up",
+  "url": "https://www.twitch.tv/videos/2940685431?t=2h36m50s",
+  "moment": "2:36:50",
+  "start": 9381,
+  "end": 9426,
+  "rank": 17.9,
+  "signal": "Twitch clip, 9,475 views (140/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "barber please fawk his shi up"
+  ],
+  "stream_age_h": 67.4,
+  "spike": false,
+  "recipe": {
+   "length": 45,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "length"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.34,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Ronaldo clips pull 17,782 views/hour this week, up 35564% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Ronaldo"
+   },
+   "analytics": {
+    "score": 0.34,
+    "why": "no track record for Ronaldo on our channel yet; no clear premise, may be visual-only; stream is 67h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 140/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Ronaldo At Barber Please Fawk 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-11-28T19:00:18Z",
+  "council_why": "Stable Ronaldo's clip at 2:36:50 has a high live scout score, indicating strong engagement on Twitch, and a high trend researcher score, suggesting potential for high views. The stream is also relatively recent.",
+  "post_utc": "2026-11-29 03:00",
+  "post_local": "Sat 10:00 PM ET",
+  "title": "Ronaldo barber please fawk his shi up 🤯",
+  "hook": "BARBER PLEASE FAWK HIS SHI UP",
+  "context": "Stable Ronaldo live, barber please fawk his shi up",
+  "take": "This is why chat can't stop clipping Ronaldo.",
+  "summary": "Stable Ronaldo live: barber please fawk his shi up",
+  "tiktok_caption": "Ronaldo in barber please fawk his shi up.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Stable Ronaldo live, barber please fawk his shi up\n\nFull stream by Stable Ronaldo: https://www.twitch.tv/videos/2940685431?t=2h36m50s\nGo support Stable Ronaldo, all credit to them.\n\n#stableronaldo #ishowspeed #shorts #streamer #kaicenat",
+  "key": "2940685431@313",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ }
+]

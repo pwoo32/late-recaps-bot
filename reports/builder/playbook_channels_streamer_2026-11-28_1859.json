@@ -1,0 +1,301 @@
+{
+ "study_run": "channels_streamer_2026-11-28_1859",
+ "median_seconds": 31,
+ "length": [
+  {
+   "bucket": "0-15s",
+   "videos": 36,
+   "channels": 4,
+   "median_views": 912514,
+   "median_lift": 1.58
+  },
+  {
+   "bucket": "15-30s",
+   "videos": 205,
+   "channels": 9,
+   "median_views": 661609,
+   "median_lift": 1.03
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 170,
+   "channels": 10,
+   "median_views": 1692725,
+   "median_lift": 0.95
+  },
+  {
+   "bucket": "45-60s",
+   "videos": 84,
+   "channels": 6,
+   "median_views": 4379756,
+   "median_lift": 1.06
+  }
+ ],
+ "cadence_median": 0.895,
+ "cadence_p75": 2.2625,
+ "top_hours": [
+  [
+   4,
+   3.2571735452386745
+  ],
+  [
+   5,
+   1.865473759279069
+  ],
+  [
+   18,
+   1.6384748318781108
+  ],
+  [
+   6,
+   1.5811750409382463
+  ]
+ ],
+ "hashtags": [
+  [
+   "#ishowspeed",
+   153
+  ],
+  [
+   "#shorts",
+   104
+  ],
+  [
+   "#streamer",
+   65
+  ],
+  [
+   "#kaicenat",
+   57
+  ],
+  [
+   "#speed",
+   52
+  ],
+  [
+   "#austinthewingman",
+   48
+  ],
+  [
+   "#clips",
+   48
+  ],
+  [
+   "#edit",
+   45
+  ],
+  [
+   "#rakai",
+   37
+  ],
+  [
+   "#ray",
+   29
+  ],
+  [
+   "#funny",
+   27
+  ],
+  [
+   "#gta6",
+   25
+  ]
+ ],
+ "hooks": [],
+ "title_chars": 40,
+ "title_cmp": {
+  "emoji": [
+   0.88,
+   0.7
+  ],
+  "question": [
+   0.02,
+   0.04
+  ],
+  "exclaim": [
+   0.28,
+   0.22
+  ],
+  "number": [
+   0.08,
+   0.05
+  ],
+  "quote": [
+   0.05,
+   0.01
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.0
+  ]
+ },
+ "sources": [
+  [
+   "ishowspeed",
+   97
+  ],
+  [
+   "kai cenat",
+   46
+  ],
+  [
+   "gta 6",
+   34
+  ],
+  [
+   "fanum",
+   9
+  ],
+  [
+   "jamal",
+   8
+  ],
+  [
+   "rudy",
+   7
+  ],
+  [
+   "duke dennis",
+   7
+  ],
+  [
+   "slipz",
+   6
+  ],
+  [
+   "gaming",
+   3
+  ]
+ ],
+ "winners": [
+  {
+   "title": "Jeffy Knows Ball Fr\ud83d\ude02\ud83d\ude02",
+   "views": 18073056,
+   "lift": 292.9,
+   "seconds": 23,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "She Was Waiting For This Day\ud83e\udd76\ud83d\ude02",
+   "views": 14064985,
+   "lift": 228.0,
+   "seconds": 47,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "iShowSpeed's Most Expensive Gift Ever\u2764\ufe0f\u200d\ud83e\ude79\u2764\ufe0f\u200d\ud83e\ude79",
+   "views": 14064684,
+   "lift": 228.0,
+   "seconds": 51,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Gave The Gift To The Right Person\u2764\ufe0f\u200d\ud83e\ude79\u2764\ufe0f\u200d\ud83e\ude79",
+   "views": 12910399,
+   "lift": 209.3,
+   "seconds": 56,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "iShowSpeed Crashes OUT When Jamal Guesses Where Pizza Is From! \ud83c\udf55\ud83d\ude02",
+   "views": 28231413,
+   "lift": 168.9,
+   "seconds": 22,
+   "channel": "BKVC"
+  },
+  {
+   "title": "IShowSpeed Unpacks A Signed Ronaldo Jersey To Wear It!\ud83d\udc55\ud83d\ude02",
+   "views": 26109987,
+   "lift": 156.2,
+   "seconds": 28,
+   "channel": "BKVC"
+  },
+  {
+   "title": "Mom I'm famous!!!1!",
+   "views": 30850083,
+   "lift": 149.0,
+   "seconds": 20,
+   "channel": "austintheclipman"
+  },
+  {
+   "title": "iShowSpeed Spread Love Even After All That\ud83d\udcaf\u2764\ufe0f\u200d\ud83e\ude79",
+   "views": 8566515,
+   "lift": 138.8,
+   "seconds": 46,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "IShowSpeed Uses The Wrong Shield In Minecraft!\ud83e\udde0\ud83d\ude02",
+   "views": 21719163,
+   "lift": 129.9,
+   "seconds": 10,
+   "channel": "BKVC"
+  },
+  {
+   "title": "Kai Cenat Can't Believe Tota Ate Cake From The Floor!\ud83c\udf82\ud83d\ude02",
+   "views": 19650270,
+   "lift": 117.5,
+   "seconds": 26,
+   "channel": "BKVC"
+  },
+  {
+   "title": "Bro Can't Hide from Chat\ud83d\ude02\ud83d\ude02",
+   "views": 7221052,
+   "lift": 117.0,
+   "seconds": 26,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "iShowSpeed Got \"5 Star Skill Moves\"\ud83d\udc80\ud83d\ude2d",
+   "views": 6555012,
+   "lift": 106.2,
+   "seconds": 24,
+   "channel": "ViralSprint"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "Nexxo Recaps",
+   "age_months": 10.6,
+   "median_views": 4158832,
+   "views_30d": 76242353,
+   "uploads_per_day": 0.76
+  },
+  {
+   "name": "ICONICSHORTS",
+   "age_months": 6.5,
+   "median_views": 285895,
+   "views_30d": 42214852,
+   "uploads_per_day": 0.6
+  },
+  {
+   "name": "Rut Ribes",
+   "age_months": 6.4,
+   "median_views": 90116,
+   "views_30d": 40901227,
+   "uploads_per_day": 1.71
+  },
+  {
+   "name": "skel3",
+   "age_months": 12.0,
+   "median_views": 108777,
+   "views_30d": 29065575,
+   "uploads_per_day": 0.85
+  },
+  {
+   "name": "\u26a1\ufe0fUNIKPLUG\u26a1\ufe0f",
+   "age_months": 5.5,
+   "median_views": 26071,
+   "views_30d": 26274736,
+   "uploads_per_day": 0.82
+  },
+  {
+   "name": "Stream Rush",
+   "age_months": 6.6,
+   "median_views": 61535,
+   "views_30d": 19821088,
+   "uploads_per_day": 0.86
+  }
+ ],
+ "benchmark_median_views": 48341
+}

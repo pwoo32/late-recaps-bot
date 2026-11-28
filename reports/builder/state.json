@@ -1,21 +1,21 @@
 {
  "source_weight": {
-  "jynxzi": 2.98,
+  "jynxzi": 2.99,
   "kai_cenat": 0.31,
-  "ishowspeed": 1.35,
-  "stableronaldo": 1.06,
+  "ishowspeed": 1.21,
+  "stableronaldo": 0.94,
   "caseoh": 2.99
  },
  "slot_weight": {
-  "2": 1.23,
-  "21": 0.83,
-  "8": 1.28,
+  "2": 1.14,
+  "21": 0.62,
+  "8": 1.17,
   "4": 0.31,
-  "22": 1.4,
-  "17": 2.98,
+  "22": 1.24,
+  "17": 2.99,
   "6": 2.99,
-  "1": 0.34,
-  "5": 1.9
+  "1": 0.32,
+  "5": 1.74
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -173,7 +173,10 @@
   "91c96JtcIFg@34",
   "PHSsdHu2Er0@40",
   "oDbeULQ-RQw@604",
-  "UuJUZhyPiu8@194"
+  "UuJUZhyPiu8@194",
+  "2939690712@89",
+  "2939866004@787",
+  "2940685431@313"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -2816,6 +2819,80 @@
     "script": 1.0,
     "audience": 0.5
    }
+  },
+  "2939690712@89": {
+   "title": "Ronaldo Defends His Car To JasonTheWeen \ud83d\ude97\ud83d\ude2d",
+   "source": "stableronaldo",
+   "post_utc": "2026-11-29 06:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.57,
+    "live": 0.1,
+    "script": 0.6,
+    "audience": 0.5
+   }
+  },
+  "2939866004@787": {
+   "title": "Peanut Finds Out If Lucia Got In \ud83d\udeaa\ud83d\udc40",
+   "source": "theburntpeanut",
+   "post_utc": "2026-11-28 22:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "crop43",
+    "test": "layout"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.78,
+    "live": 0.1,
+    "script": 0.6,
+    "audience": 0.5
+   },
+   "video_id": "-PJJ2ooNzEk",
+   "words": [
+    "checking",
+    "door",
+    "lucia",
+    "make",
+    "results"
+   ]
+  },
+  "2940685431@313": {
+   "title": "Ronaldo Gets A Live Stream Haircut \ud83d\udc88\ud83d\udc80",
+   "source": "stableronaldo",
+   "post_utc": "2026-11-29 03:00",
+   "recipe": {
+    "length": 45,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "length"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.34,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -2990,6 +3067,11 @@
  },
  "own_results": [
   {
+   "title": "Speed Listens To The 2011 Jupiter Incident \ud83d\ude2d",
+   "views": 142,
+   "lift": 71.0
+  },
+  {
    "title": "Speed Asks Usain Bolt If He Can Go Pro \ud83c\udfc3\u26a1",
    "views": 3,
    "lift": 1.5
@@ -3133,11 +3215,6 @@
    "title": "Kai Cenat Can't Believe Chat Failed Again \ud83d\ude2d",
    "views": 1,
    "lift": 0.5
-  },
-  {
-   "title": "Jynxzi: \"Chat What's My Kd?\" \ud83d\udd25",
-   "views": 1,
-   "lift": 0.5
   }
  ],
  "tiktok": {
@@ -3145,77 +3222,6 @@
   "mode": "inbox"
  },
  "chat_spikes": {
-  "6dhayer-a90": [
-   {
-    "t": 37264,
-    "ratio": 25.2,
-    "msgs": 235,
-    "sample": [
-     "Yo",
-     "yo",
-     "Yooo",
-     "Yo",
-     "yo"
-    ]
-   },
-   {
-    "t": 1029,
-    "ratio": 7.5,
-    "msgs": 98,
-    "sample": [
-     "L",
-     "l",
-     "L",
-     "go team!!!",
-     "W"
-    ]
-   },
-   {
-    "t": 39599,
-    "ratio": 6.7,
-    "msgs": 97,
-    "sample": [
-     "bro was in the middle of a good MOVIE :popcorn::movie_camera:",
-     "Hurry up bro "
-    ]
-   },
-   {
-    "t": 22664,
-    "ratio": 5.9,
-    "msgs": 63,
-    "sample": [
-     "LMAOOO",
-     "AYOOOOOO",
-     "Best game oat lmaoo",
-     "????",
-     "lmaooooo wtff"
-    ]
-   },
-   {
-    "t": 16834,
-    "ratio": 5.6,
-    "msgs": 51,
-    "sample": [
-     "wtf",
-     "L",
-     "lmao",
-     "Smoked lil bro "
-    ]
-   },
-   {
-    "t": 18899,
-    "ratio": 4.9,
-    "msgs": 40,
-    "sample": [
-     "W 50",
-     "W",
-     "W",
-     "W",
-     "w hotdogs "
-    ]
-   }
-  ],
-  "S03_jU1mvVc": [],
   "4ppcVRKoG30": [],
   "jJ-zWCw85qA": [
    {
@@ -4533,7 +4539,9 @@
      "ww"
     ]
    }
-  ]
+  ],
+  "TsONJysVFQI": [],
+  "VUajzF1PgI8": []
  },
  "edit": {
   "stats": {
