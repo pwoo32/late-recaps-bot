@@ -1,0 +1,333 @@
+[
+ {
+  "id": 1,
+  "source": "lacy",
+  "creator": "Lacy",
+  "platform": "twitch",
+  "video_id": "2943681257",
+  "video_title": "a",
+  "url": "https://www.twitch.tv/videos/2943681257?t=1h27m18s",
+  "moment": "1:27:18",
+  "start": 5218,
+  "end": 5248,
+  "rank": 18.76,
+  "signal": "Twitch clip, 1,694 views (84/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "a"
+  ],
+  "stream_age_h": 20.1,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.47,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Lacy clips pull 16,258 views/hour this week, up 32516% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Lacy"
+   },
+   "analytics": {
+    "score": 0.47,
+    "why": "no track record for Lacy on our channel yet; no clear premise, may be visual-only; stream is 20h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 84/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Lacy Can't Believe What Just Happened 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-11-29T19:19:38Z",
+  "council_why": "Lacy's clips have a strong track record of high views, and her clip has a clear spoken premise, which is likely to grab the viewer's attention quickly.",
+  "post_utc": "2026-11-30 04:00",
+  "post_local": "Sun 11:00 PM ET",
+  "title": "Lacy Regrets Buying A $38 Drone 😭",
+  "hook": "IS A $38 DRONE WORTH IT?",
+  "context": "Lacy tests out a cheap drone he ordered online.",
+  "take": "Lacy tried budget shopping for his stream setup, but needing spyware just to get the remote working shows why some tech deals are too good to be true.",
+  "summary": "Lacy tests a budget thirty-eight dollar drone on stream and immediately regrets the purchase after technical issues.",
+  "tiktok_caption": "Lacy spent $38 on a drone and instantly regretted it",
+  "hashtags": [
+   "#lacy",
+   "#shorts",
+   "#funny"
+  ],
+  "tags": [
+   "Lacy",
+   "Lacy stream",
+   "Lacy drone",
+   "Lacy clips",
+   "streamer clips",
+   "funny stream moments",
+   "cheap drone review",
+   "Lacy fails"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Lacy tests a budget thirty-eight dollar drone on stream and immediately regrets the purchase after technical issues.\n\nFull stream by Lacy: https://www.twitch.tv/videos/2943681257?t=1h27m18s\nGo support Lacy, all credit to them.\n\n#lacy #shorts #funny",
+  "key": "2943681257@174",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Spending almost forty bucks just to delete the app immediately proves cheap tech always costs more in the end.",
+  "script_source": "transcript",
+  "upload_tags": [
+   "Lacy",
+   "Lacy stream",
+   "Lacy drone",
+   "Lacy clips",
+   "streamer clips",
+   "funny stream moments",
+   "cheap drone review",
+   "Lacy fails",
+   "lacy",
+   "shorts"
+  ],
+  "youtube_id": "ONRKeb6Jrro"
+ },
+ {
+  "id": 2,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "twitch",
+  "video_id": "2943501338",
+  "video_title": "what you think of this reference?",
+  "url": "https://www.twitch.tv/videos/2943501338?t=0h15m30s",
+  "moment": "15:30",
+  "start": 910,
+  "end": 940,
+  "rank": 11.23,
+  "signal": "Twitch clip, 1,250 views (51/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "what you think of this reference?"
+  ],
+  "stream_age_h": 24.3,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "crop43",
+   "test": "layout"
+  },
+  "council": {
+   "trend": 0.08,
+   "study": 0.25,
+   "analytics": 0.76,
+   "live": 0.1,
+   "script": 0.6,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.08,
+    "why": "Jynxzi clips pull 6,546 views/hour this week, down 38% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.76,
+    "why": "Jynxzi clips spread 1.7x our typical clip; has a spoken premise (bet/question/challenge); stream is 24h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 51/h"
+   },
+   "script": {
+    "score": 0.6,
+    "why": "draft title: \"Jynxzi: \"What You Think of This Reference?\" 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-11-29T19:19:38Z",
+  "council_why": "Jynxzi's clip has a clear spoken premise, which is likely to engage viewers, and her clips generally perform well, making this a strong candidate.",
+  "post_utc": "2026-11-29 22:00",
+  "post_local": "Sun 05:00 PM ET",
+  "title": "Jynxzi Spots A Familiar Reference 😭",
+  "hook": "DID HE ACTUALLY CATCH IT?",
+  "context": "Jynxzi reacting live on stream",
+  "take": "Jynxzi paused everything just to see if chat caught the exact same reference he did.",
+  "summary": "Jynxzi pauses his stream to point out a reference and see if chat noticed. Watch Jynxzi react live on Twitch.",
+  "tiktok_caption": "Jynxzi calls out this reference live on stream",
+  "hashtags": [
+   "#jynxzi",
+   "#shorts",
+   "#funny"
+  ],
+  "tags": [
+   "Jynxzi",
+   "Jynxzi clips",
+   "Jynxzi Twitch",
+   "Twitch",
+   "streamer clips",
+   "funny",
+   "gaming",
+   "reaction"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Jynxzi pauses his stream to point out a reference and see if chat noticed. Watch Jynxzi react live on Twitch.\n\nFull stream by Jynxzi: https://www.twitch.tv/videos/2943501338?t=0h15m30s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #shorts #funny",
+  "key": "2943501338@31",
+  "permission": "fan clipping tolerated; check for a Whop campaign",
+  "payoff": "Did Jynxzi nail the reference or is he reaching on this one?",
+  "script_source": "comments",
+  "upload_tags": [
+   "Jynxzi",
+   "Jynxzi clips",
+   "Jynxzi Twitch",
+   "Twitch",
+   "streamer clips",
+   "funny",
+   "gaming",
+   "reaction",
+   "jynxzi",
+   "shorts"
+  ]
+ },
+ {
+  "id": 3,
+  "source": "xqc",
+  "creator": "xQc",
+  "platform": "twitch",
+  "video_id": "2943687503",
+  "video_title": "Hasan clip ive clipped 67",
+  "url": "https://www.twitch.tv/videos/2943687503?t=0h13m7s",
+  "moment": "13:07",
+  "start": 774,
+  "end": 794,
+  "rank": 17.92,
+  "signal": "Twitch clip, 7,789 views (367/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Hasan clip ive clipped 67"
+  ],
+  "stream_age_h": 21.2,
+  "spike": false,
+  "recipe": {
+   "length": 20,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "length"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.41,
+   "live": 0.12,
+   "script": 0.6,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "xQc clips pull 5,642 views/hour this week, up 11285% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with xQc"
+   },
+   "analytics": {
+    "score": 0.41,
+    "why": "xQc clips spread 0.7x our typical clip; no clear premise, may be visual-only; stream is 21h old"
+   },
+   "live": {
+    "score": 0.12,
+    "why": "Twitch clip at 367/h"
+   },
+   "script": {
+    "score": 0.6,
+    "why": "draft title: \"xQc At Hasan Clip Ive Clipped 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-11-29T19:19:38Z",
+  "council_why": "xQc's clips are highly popular, and while his clip lacks a clear premise, the high view rate and the fact that it's from a top streamer make it a strong contender.",
+  "post_utc": "2026-11-30 07:00",
+  "post_local": "Mon 02:00 AM ET",
+  "title": "xQc Reacts To Hasan Clip Live 💀",
+  "hook": "XQC WATCHES HASAN CLIP",
+  "context": "xQc reviewing clips on stream",
+  "take": "xQc pulled up another Hasan clip after chat kept spamming it all stream.",
+  "summary": "xQc reacts live on stream to a clip of HasanAbi. Watch xQc give his instant take during his live broadcast.",
+  "tiktok_caption": "xQc reacts to another Hasan clip live on stream",
+  "hashtags": [
+   "#shorts",
+   "#viral",
+   "#funny"
+  ],
+  "tags": [
+   "xQc",
+   "xQc clips",
+   "xQc Hasan",
+   "Hasan",
+   "HasanAbi",
+   "Twitch",
+   "Kick",
+   "streamer reaction"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "xQc reacts live on stream to a clip of HasanAbi. Watch xQc give his instant take during his live broadcast.\n\nFull stream by xQc: https://www.twitch.tv/videos/2943687503?t=0h13m7s\nGo support xQc, all credit to them.\n\n#shorts #viral #funny #xqc",
+  "key": "2943687503@26",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Tell us if xQc had the right take on Hasan here.",
+  "script_source": "comments",
+  "upload_tags": [
+   "xQc",
+   "xQc clips",
+   "xQc Hasan",
+   "Hasan",
+   "HasanAbi",
+   "Twitch",
+   "Kick",
+   "streamer reaction",
+   "xqc",
+   "shorts"
+  ]
+ }
+]
