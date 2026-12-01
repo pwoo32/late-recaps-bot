@@ -611,9 +611,11 @@ def cmd_daily(args, yt=None, state=None):
         else:
             when = next_at(slots[i % len(slots)], now)
         if m["platform"] in ("twitch_clip", "kick_clip"):
-            start, end = 0, min(m.get("duration") or length, 60)
+            start, end = 0, min(m.get("duration") or length, CLIP_MAX_SECONDS)
         else:
-            start = max(0, m["t"] - round(length * 0.65))
+            # Open on the moment: ~5-7s of lead (the narrator's line) and then the reaction, not 20s of setup. Tested
+            # Shorts kept only 48% past the swipe (Nov 30), with the biggest drop in the first 2 seconds.
+            start = max(0, m["t"] - max(4, min(7, round(length * 0.2))))
             end = start + length
         signal = (f"{m['comments']} timestamp comments, {m['likes']:,} likes" if m["comments"] else
                   f"Twitch clip, {m['likes']:,} views ({m.get('clip_vph', 0):,}/h)" if "twitch clip" in m.get("signals", [])
@@ -1702,6 +1704,7 @@ def tiktok_daily_limit(now=None):
     """Drafts allowed in 24h today: 0 while paused, 1 during the slow week, else TIKTOK_PER_DAY."""
     today = (now or datetime.now(timezone.utc)).astimezone(LOCAL_TZ).date().isoformat()
     return 0 if today < TIKTOK_PAUSE_UNTIL else 1 if today < TIKTOK_SLOW_UNTIL else TIKTOK_PER_DAY
+CLIP_MAX_SECONDS = 35    # Shorts over 45s got 0.8x our typical views; the clips that spread run 30-37s
 TIKTOK_PROBE_HOURS = 72  # while TikTok shows the account to nobody: one test draft this often, nothing else
 TIKTOK_SLOTS = (12, 15, 19, 21.5)  # ET posting times, about 3 hours apart, in the noon and evening windows
 

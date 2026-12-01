@@ -33,7 +33,8 @@ SOURCES = {
         "twitch": "kaicenat",
         "aliases": ["kai cenat", "kai", "kaicenat"],
         "hashtags": ["#kaicenat", "#kai"],
-        "permission": "fan clipping is widespread and tolerated; no official paid program found (Oct 2026)",
+        # "blocked" here is a performance call, not a rights issue: 13 Shorts, none got a feed test (Dec 1, 2026)
+        "permission": "blocked for this channel: 13 clips, 0 shown by the feed; fan clipping itself is tolerated",
         "campaign_cpm": None,
         "crowd": 0.5,   # most-clipped creator on YouTube (Speed + Kai ~97% of streamer-clip views, ~1,800 accounts)
     },

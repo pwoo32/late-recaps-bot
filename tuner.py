@@ -18,7 +18,7 @@ import zlib
 
 # name: (default, options). Lengths are seconds of source before jump cuts.
 PARAMS = {
-    "length": (30, [20, 30, 45]),
+    "length": (30, [25, 30, 35]),  # 30-35s finished clips; over 45s did worst (review, Nov 30)
     "punch": (0.14, [0.08, 0.14, 0.2]),        # how far each zoom punch goes in
     "beat": ("normal", ["fast", "normal", "slow"]),  # how often the frame changes
     "caption_words": (3, [2, 3]),
