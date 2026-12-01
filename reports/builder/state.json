@@ -3064,8 +3064,8 @@
   "@TheDiaryOfACEO": "UCGq-a57w-aPwyi3pW7XLiHw"
  },
  "review": {
-  "at": "2026-12-01 00:07",
-  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-12-01_0007/report.md",
+  "at": "2026-12-01 04:59",
+  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-12-01_0459/report.md",
   "lessons": {
    "titles": [
     "Creator name first, then a bet or question in plain verbs, and never the result. Add a named guest or celebrity when one exists.",
@@ -3387,7 +3387,17 @@
  ],
  "tiktok": {
   "enabled": true,
-  "mode": "inbox"
+  "mode": "inbox",
+  "stalled": {
+   "since": "2026-11-14",
+   "checked": "2026-12-01 04:59",
+   "views": [
+    0,
+    0,
+    0
+   ],
+   "dead_run": 11
+  }
  },
  "chat_spikes": {
   "6LB7vibQ5q0": [
