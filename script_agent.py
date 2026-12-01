@@ -274,7 +274,9 @@ For every clip write:
 - hook: big text pinned on screen for the whole clip. Max 6 words. Makes a scroller wait for the payoff without
   spoiling it.
 - context: one short line shown for the first 3 seconds so a new viewer gets the setup (who, where, what's going on).
-- narrator: one or two sentences (15-35 words) the narrator says over the first seconds, before the stream audio.
+- narrator: ONE sentence (12-22 words, about 6 seconds spoken) the narrator says over the first seconds, before the
+  moment hits. Lead with the stake or the tension in the first few words, because viewers decide to swipe in 2
+  seconds; never open with background or a name-and-place setup.
   This is the channel's commentary and the only reason YouTube treats the Short as ours rather than a reupload
   (YouTube's Oct 2026 Shorts update cuts reach for re-uploads and names "voice-over that only describes what's on
   screen" and template lines as adding nothing). So give a take: the context a new viewer is missing (what led up
