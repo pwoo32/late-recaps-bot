@@ -1,0 +1,251 @@
+[
+ {
+  "id": 1,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "twitch",
+  "video_id": "2942559633",
+  "video_title": "Gta clip penis",
+  "url": "https://www.twitch.tv/videos/2942559633?t=0h44m27s",
+  "moment": "44:27",
+  "start": 2661,
+  "end": 2691,
+  "rank": 13.26,
+  "signal": "Twitch clip, 1,452 views (18/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Gta clip penis"
+  ],
+  "stream_age_h": 80.0,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 0.29,
+   "study": 0.25,
+   "analytics": 0.45,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.29,
+    "why": "Jynxzi clips pull 7,713 views/hour this week, up 18% since the last scan; matches what's viral now: gta"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.45,
+    "why": "Jynxzi clips spread 1.8x our typical clip; no clear premise, may be visual-only; stream is 80h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 18/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Jynxzi At Gta Clip Penis 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-01T05:14:40Z",
+  "council_why": "Jynxzi's 'Gta clip penis' has a clear premise, is currently trending, and has a high spread rate compared to typical clips.",
+  "post_utc": "2026-12-01 06:00",
+  "post_local": "Tue 01:00 AM ET",
+  "title": "Jynxzi Gta clip penis 🤯",
+  "hook": "GTA CLIP PENIS",
+  "context": "Jynxzi live, Gta clip penis",
+  "take": "Nobody in the room saw this coming.",
+  "summary": "Jynxzi live: Gta clip penis",
+  "tiktok_caption": "Jynxzi in Gta clip penis.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Jynxzi live, Gta clip penis\n\nFull stream by Jynxzi: https://www.twitch.tv/videos/2942559633?t=0h44m27s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #ishowspeed #shorts #edit #kaicenat",
+  "key": "2942559633@88",
+  "permission": "fan clipping tolerated; check for a Whop campaign"
+ },
+ {
+  "id": 2,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "twitch",
+  "video_id": "2944459037",
+  "video_title": "evil nick",
+  "url": "https://www.twitch.tv/videos/2944459037?t=0h9m34s",
+  "moment": "9:34",
+  "start": 568,
+  "end": 598,
+  "rank": 17.24,
+  "signal": "Twitch clip, 1,026 views (29/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "evil nick"
+  ],
+  "stream_age_h": 35.9,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "crop43",
+   "test": "layout"
+  },
+  "council": {
+   "trend": 0.19,
+   "study": 0.25,
+   "analytics": 0.53,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.19,
+    "why": "Jynxzi clips pull 7,713 views/hour this week, up 18% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.53,
+    "why": "Jynxzi clips spread 1.8x our typical clip; no clear premise, may be visual-only; stream is 36h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 29/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Jynxzi At Evil Nick 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-01T05:14:40Z",
+  "council_why": "Jynxzi's 'evil nick' has a high spread rate and is performing well, despite the clip being older.",
+  "post_utc": "2026-12-01 13:00",
+  "post_local": "Tue 08:00 AM ET",
+  "title": "Jynxzi evil nick 🤯",
+  "hook": "EVIL NICK",
+  "context": "Jynxzi live, evil nick",
+  "take": "This is why chat can't stop clipping Jynxzi.",
+  "summary": "Jynxzi live: evil nick",
+  "tiktok_caption": "Jynxzi in evil nick.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Jynxzi live, evil nick\n\nFull stream by Jynxzi: https://www.twitch.tv/videos/2944459037?t=0h9m34s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #ishowspeed #shorts #edit #kaicenat",
+  "key": "2944459037@19",
+  "permission": "fan clipping tolerated; check for a Whop campaign"
+ },
+ {
+  "id": 3,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2944963551",
+  "video_title": "bathroom scare",
+  "url": "https://www.twitch.tv/videos/2944963551?t=2h1m44s",
+  "moment": "2:01:44",
+  "start": 7299,
+  "end": 7324,
+  "rank": 36.01,
+  "signal": "Twitch clip, 4,309 views (294/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "bathroom scare"
+  ],
+  "stream_age_h": 14.6,
+  "spike": false,
+  "recipe": {
+   "length": 25,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "length"
+  },
+  "council": {
+   "trend": 0.33,
+   "study": 0.25,
+   "analytics": 0.62,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.33,
+    "why": "CaseOh clips pull 209,207 views/hour this week"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.62,
+    "why": "CaseOh clips spread 1.8x our typical clip; no clear premise, may be visual-only; stream is 15h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 294/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At Bathroom Scare 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-01T05:14:40Z",
+  "council_why": "highest combined vote",
+  "post_utc": "2026-12-01 17:00",
+  "post_local": "Tue 12:00 PM ET",
+  "title": "CaseOh bathroom scare 🤯",
+  "hook": "BATHROOM SCARE",
+  "context": "CaseOh live, bathroom scare",
+  "take": "Nobody in the room saw this coming.",
+  "summary": "CaseOh live: bathroom scare",
+  "tiktok_caption": "CaseOh in bathroom scare.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "CaseOh live, bathroom scare\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2944963551?t=2h1m44s\nGo support CaseOh, all credit to them.\n\n#caseoh #ishowspeed #shorts #edit #kaicenat",
+  "key": "2944963551@243",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ }
+]

@@ -185,7 +185,7 @@
   "2944963551@457",
   "2942559633@88",
   "2944459037@19",
-  "2940013635@146"
+  "2944963551@243"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -3061,7 +3061,7 @@
    }
   },
   "2942559633@88": {
-   "title": "Jynxzi At Gta Clip Penis \ud83d\ude31",
+   "title": "Jynxzi Reacts To Unexpected GTA Footage \ud83d\ude2d",
    "source": "jynxzi",
    "post_utc": "2026-12-01 06:00",
    "recipe": {
@@ -3080,10 +3080,19 @@
     "live": 0.1,
     "script": 0.35,
     "audience": 0.5
-   }
+   },
+   "video_id": "NE4zrgEbR5Q",
+   "words": [
+    "exposed",
+    "footage",
+    "penis",
+    "reviews",
+    "submitted",
+    "unexpected"
+   ]
   },
   "2944459037@19": {
-   "title": "Jynxzi Deals With Evil Nick On Stream \ud83d\udc80",
+   "title": "Jynxzi Encounters Evil Nick On Stream \ud83d\udc80",
    "source": "jynxzi",
    "post_utc": "2026-12-01 13:00",
    "recipe": {
@@ -3104,10 +3113,10 @@
     "audience": 0.5
    }
   },
-  "2940013635@146": {
-   "title": "CaseOh At Did He Win \ud83d\udd25",
+  "2944963551@243": {
+   "title": "CaseOh gets Scared In The Bathroom \ud83d\ude2d",
    "source": "caseoh",
-   "post_utc": "2026-12-01 09:00",
+   "post_utc": "2026-12-01 17:00",
    "recipe": {
     "length": 25,
     "punch": 0.14,
@@ -3120,8 +3129,8 @@
    "council": {
     "trend": 0.33,
     "study": 0.25,
-    "analytics": 0.68,
-    "live": 0.1,
+    "analytics": 0.62,
+    "live": 0.11,
     "script": 0.35,
     "audience": 0.5
    }
@@ -3133,8 +3142,8 @@
   "@TheDiaryOfACEO": "UCGq-a57w-aPwyi3pW7XLiHw"
  },
  "review": {
-  "at": "2026-12-01 04:59",
-  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-12-01_0459/report.md",
+  "at": "2026-12-01 05:14",
+  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-12-01_0514/report.md",
   "lessons": {
    "titles": [
     "Creator name first, then a bet or question in plain verbs, and never the result. Add a named guest or celebrity when one exists.",
@@ -3159,7 +3168,7 @@
    ]
   },
   "typical_views": 2.9,
-  "feed_tested": "3 of 8",
+  "feed_tested": "3 of 7",
   "make_more": [
    "Jynxzi (creator): 15 clips, 6 got a real feed test, typically 7 views, 1.8x our typical clip, 42% stayed past the swipe",
    "quote title (Creator: \"line\") (title): 6 clips, 3 got a real feed test, typically 7 views, 1.7x our typical clip, 33% stayed past the swipe",
@@ -3459,7 +3468,7 @@
   "mode": "inbox",
   "stalled": {
    "since": "2026-11-14",
-   "checked": "2026-12-01 04:59",
+   "checked": "2026-12-01 05:14",
    "views": [
     0,
     0,
