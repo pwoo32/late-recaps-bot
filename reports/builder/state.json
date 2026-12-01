@@ -1,21 +1,21 @@
 {
  "source_weight": {
-  "jynxzi": 2.92,
+  "jynxzi": 2.99,
   "kai_cenat": 0.31,
-  "ishowspeed": 1.99,
-  "stableronaldo": 1.69,
+  "ishowspeed": 1.08,
+  "stableronaldo": 0.82,
   "caseoh": 2.99
  },
  "slot_weight": {
-  "2": 1.41,
-  "21": 1.81,
-  "8": 1.96,
-  "4": 0.37,
-  "22": 2.17,
-  "17": 2.92,
+  "2": 1.05,
+  "21": 0.41,
+  "8": 1.06,
+  "4": 0.31,
+  "22": 1.34,
+  "17": 2.99,
   "6": 2.99,
-  "1": 0.46,
-  "5": 2.33
+  "1": 0.31,
+  "5": 1.58
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -164,7 +164,25 @@
   "2936324446@637",
   "AHtPn8fmJ2Y@696",
   "2935283335@544",
-  "PHSsdHu2Er0@18"
+  "PHSsdHu2Er0@18",
+  "2938655753@335",
+  "PHSsdHu2Er0@45",
+  "aOOi7njlTEc@665",
+  "aOOi7njlTEc@678",
+  "aOOi7njlTEc@461",
+  "91c96JtcIFg@34",
+  "PHSsdHu2Er0@40",
+  "oDbeULQ-RQw@604",
+  "UuJUZhyPiu8@194",
+  "2939690712@89",
+  "2939866004@787",
+  "2940685431@313",
+  "2943681257@174",
+  "2943501338@31",
+  "2943687503@26",
+  "2945599426@52",
+  "2944459037@177",
+  "2944963551@457"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -2568,6 +2586,476 @@
     "script": 1.0,
     "audience": 0.5
    }
+  },
+  "2938655753@335": {
+   "title": "CaseOh Reacts To Slight Scratch \ud83d\ude2d",
+   "source": "caseoh",
+   "post_utc": "2026-11-25 06:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.64,
+    "live": 0.12,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "PHSsdHu2Er0@45": {
+   "title": "Speed Asks Usain Bolt If He Can Go Pro \ud83c\udfc3\u26a1",
+   "source": "ishowspeed",
+   "post_utc": "2026-11-25 14:00",
+   "recipe": {
+    "length": 45,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "length"
+   },
+   "council": {
+    "trend": 0.83,
+    "study": 1.0,
+    "analytics": 0.53,
+    "live": 0.45,
+    "script": 1.0,
+    "audience": 0.5
+   },
+   "video_id": "5uGaBQK6cLE",
+   "words": [
+    "bolt",
+    "faster",
+    "hard",
+    "metres",
+    "physique",
+    "raced",
+    "than",
+    "trains",
+    "usain"
+   ]
+  },
+  "aOOi7njlTEc@665": {
+   "title": "Jynxzi Praises Team Comms On GTA 6 \ud83d\ude2d\ud83e\udd23",
+   "source": "jynxzi",
+   "post_utc": "2026-11-25 17:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.08,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "punch"
+   },
+   "council": {
+    "trend": 0.03,
+    "study": 0.25,
+    "analytics": 0.87,
+    "live": 0.55,
+    "script": 0.75,
+    "audience": 0.5
+   }
+  },
+  "aOOi7njlTEc@678": {
+   "title": "Jynxzi At First Time Playing GTA \ud83d\ude31",
+   "source": "jynxzi",
+   "post_utc": "2026-11-27 06:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 0.33,
+    "study": 0.25,
+    "analytics": 0.77,
+    "live": 0.55,
+    "script": 0.65,
+    "audience": 0.5
+   }
+  },
+  "aOOi7njlTEc@461": {
+   "title": "Jynxzi Reacts To Flaming GTA 6 Car \ud83d\ude31",
+   "source": "jynxzi",
+   "post_utc": "2026-11-26 21:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.35,
+    "layout": "face34",
+    "test": "gap"
+   },
+   "council": {
+    "trend": 0.33,
+    "study": 0.25,
+    "analytics": 0.77,
+    "live": 0.55,
+    "script": 0.65,
+    "audience": 0.5
+   }
+  },
+  "91c96JtcIFg@34": {
+   "title": "Speed Listens To The 2011 Jupiter Incident \ud83d\ude2d",
+   "source": "ishowspeed",
+   "post_utc": "2026-11-27 00:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "crop43",
+    "test": "layout"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 1.0,
+    "analytics": 0.79,
+    "live": 0.27,
+    "script": 1.0,
+    "audience": 0.5
+   },
+   "video_id": "-7KL9oBjx9E",
+   "words": [
+    "cenat",
+    "explaining",
+    "getting",
+    "incident",
+    "jupiter",
+    "listens",
+    "lore",
+    "make",
+    "meme",
+    "million",
+    "told",
+    "video",
+    "wins"
+   ]
+  },
+  "PHSsdHu2Er0@40": {
+   "title": "Usain Bolt Tells Speed If He Can Go Pro \ud83c\udfc3\u26a1",
+   "source": "ishowspeed",
+   "post_utc": "2026-11-28 06:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 0.76,
+    "study": 1.0,
+    "analytics": 0.47,
+    "live": 0.45,
+    "script": 1.0,
+    "audience": 0.5
+   }
+  },
+  "oDbeULQ-RQw@604": {
+   "title": "Jynxzi Tries Double Flanking In Legends Division \ud83d\ude2d",
+   "source": "jynxzi",
+   "post_utc": "2026-11-27 22:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.35,
+    "layout": "face34",
+    "test": "gap"
+   },
+   "council": {
+    "trend": 0.14,
+    "study": 0.25,
+    "analytics": 0.79,
+    "live": 0.55,
+    "script": 1.0,
+    "audience": 0.5
+   },
+   "video_id": "qzOjXSuxUy8",
+   "words": [
+    "division",
+    "double",
+    "flank",
+    "flanking",
+    "high",
+    "legends",
+    "pushing",
+    "ranked",
+    "sets",
+    "stakes"
+   ]
+  },
+  "UuJUZhyPiu8@194": {
+   "title": "Jynxzi Asks Takes \"We Have This Coming, Right?\" \ud83d\udd25",
+   "source": "jynxzi",
+   "post_utc": "2026-11-28 03:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "crop43",
+    "test": "layout"
+   },
+   "council": {
+    "trend": 0.14,
+    "study": 0.25,
+    "analytics": 0.88,
+    "live": 0.6,
+    "script": 1.0,
+    "audience": 0.5
+   }
+  },
+  "2939690712@89": {
+   "title": "Ronaldo Defends His Car To JasonTheWeen \ud83d\ude97\ud83d\ude2d",
+   "source": "stableronaldo",
+   "post_utc": "2026-11-29 06:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.57,
+    "live": 0.1,
+    "script": 0.6,
+    "audience": 0.5
+   }
+  },
+  "2939866004@787": {
+   "title": "Peanut Finds Out If Lucia Got In \ud83d\udeaa\ud83d\udc40",
+   "source": "theburntpeanut",
+   "post_utc": "2026-11-28 22:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "crop43",
+    "test": "layout"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.78,
+    "live": 0.1,
+    "script": 0.6,
+    "audience": 0.5
+   },
+   "video_id": "-PJJ2ooNzEk",
+   "words": [
+    "checking",
+    "door",
+    "lucia",
+    "make",
+    "results"
+   ]
+  },
+  "2940685431@313": {
+   "title": "Ronaldo Gets A Live Stream Haircut \ud83d\udc88\ud83d\udc80",
+   "source": "stableronaldo",
+   "post_utc": "2026-11-29 03:00",
+   "recipe": {
+    "length": 45,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "length"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.34,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "2943681257@174": {
+   "title": "Lacy Regrets Buying A $38 Drone \ud83d\ude2d",
+   "source": "lacy",
+   "post_utc": "2026-11-30 04:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.47,
+    "live": 0.1,
+    "script": 0.35,
+    "audience": 0.5
+   },
+   "video_id": "ONRKeb6Jrro",
+   "words": [
+    "buying",
+    "cheap",
+    "drone",
+    "online",
+    "ordered",
+    "regrets",
+    "tests",
+    "worth"
+   ]
+  },
+  "2943501338@31": {
+   "title": "Jynxzi Spots A Familiar Reference \ud83d\ude2d",
+   "source": "jynxzi",
+   "post_utc": "2026-11-29 22:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "crop43",
+    "test": "layout"
+   },
+   "council": {
+    "trend": 0.08,
+    "study": 0.25,
+    "analytics": 0.76,
+    "live": 0.1,
+    "script": 0.6,
+    "audience": 0.5
+   }
+  },
+  "2943687503@26": {
+   "title": "xQc Reacts To Hasan Clip Live \ud83d\udc80",
+   "source": "xqc",
+   "post_utc": "2026-11-30 07:00",
+   "recipe": {
+    "length": 20,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "length"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.41,
+    "live": 0.12,
+    "script": 0.6,
+    "audience": 0.5
+   }
+  },
+  "2945599426@52": {
+   "title": "xQc Calls Out Nick Eh 30 Over News Drama \ud83d\ude2d",
+   "source": "xqc",
+   "post_utc": "2026-12-01 04:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 0.07,
+    "study": 0.25,
+    "analytics": 0.53,
+    "live": 0.19,
+    "script": 0.35,
+    "audience": 0.5
+   },
+   "video_id": "eU-EwbsaCuQ",
+   "words": [
+    "articles",
+    "calls",
+    "creator",
+    "drama",
+    "liar",
+    "news",
+    "nick",
+    "over",
+    "recent",
+    "reviewing",
+    "tweets"
+   ]
+  },
+  "2944459037@177": {
+   "title": "Jynxzi Reacts To Chat Spat \ud83d\ude2d",
+   "source": "jynxzi",
+   "post_utc": "2026-12-01 08:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "crop43",
+    "test": "layout"
+   },
+   "council": {
+    "trend": 0.19,
+    "study": 0.25,
+    "analytics": 0.55,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "2944963551@457": {
+   "title": "CaseOh Is Left Speechless \ud83d\ude31",
+   "source": "caseoh",
+   "post_utc": "2026-12-01 11:00",
+   "recipe": {
+    "length": 20,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "length"
+   },
+   "council": {
+    "trend": 0.33,
+    "study": 0.25,
+    "analytics": 0.61,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -2576,8 +3064,8 @@
   "@TheDiaryOfACEO": "UCGq-a57w-aPwyi3pW7XLiHw"
  },
  "review": {
-  "at": "2026-11-24 05:06",
-  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-11-24_0506/report.md",
+  "at": "2026-12-01 00:07",
+  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-12-01_0007/report.md",
   "lessons": {
    "titles": [
     "Creator name first, then a bet or question in plain verbs, and never the result. Add a named guest or celebrity when one exists.",
@@ -2601,72 +3089,92 @@
     "Confirm that scheduled clips actually go public. After 48h, judge on 3s retention and Shorts-feed share, and check Studio for limits or duplicate-content flags."
    ]
   },
-  "typical_views": 2.2,
-  "feed_tested": "1 of 6",
+  "typical_views": 2.9,
+  "feed_tested": "3 of 8",
   "make_more": [
-   "quote title (Creator: \"line\") (title): 6 clips, 3 got a real feed test, typically 7 views, 1.9x our typical clip, 33% stayed past the swipe",
-   "Twitch clip (found by): 10 clips, 4 got a real feed test, typically 6 views, 1.8x our typical clip, 39% stayed past the swipe",
-   "Jynxzi (creator): 13 clips, 4 got a real feed test, typically 5 views, 1.6x our typical clip, 43% stayed past the swipe",
-   "20-30s (length): 19 clips, 6 got a real feed test, typically 4 views, 1.4x our typical clip, 34% stayed past the swipe",
-   "over 45s (length): 12 clips, typically 237 views, 2.6x our typical TikTok clip (on TikTok)",
-   "late night (10pm-6am ET) (post time): 11 clips, typically 198 views, 2.2x our typical TikTok clip (on TikTok)",
-   "Kai Cenat (creator): 5 clips, typically 225 views, 2.1x our typical TikTok clip (on TikTok)",
-   "says what happens (title): 18 clips, typically 131 views, 1.7x our typical TikTok clip (on TikTok)",
-   "question (hook): 14 clips, typically 134 views, 1.7x our typical TikTok clip (on TikTok)",
-   "Jynxzi (creator): 10 clips, typically 126 views, 1.6x our typical TikTok clip (on TikTok)",
-   "viewer timestamp comments (found by): 15 clips, typically 104 views, 1.4x our typical TikTok clip (on TikTok)"
+   "Jynxzi (creator): 15 clips, 6 got a real feed test, typically 7 views, 1.8x our typical clip, 42% stayed past the swipe",
+   "quote title (Creator: \"line\") (title): 6 clips, 3 got a real feed test, typically 7 views, 1.7x our typical clip, 33% stayed past the swipe",
+   "Twitch clip (found by): 11 clips, 4 got a real feed test, typically 6 views, 1.6x our typical clip, 42% stayed past the swipe",
+   "chat spike (found by): 13 clips, 5 got a real feed test, typically 5 views, 1.3x our typical clip, 33% stayed past the swipe",
+   "31-45s (length): 13 clips, 3 got a real feed test, typically 4 views, 1.3x our typical clip, 50% stayed past the swipe",
+   "says what happens (hook): 27 clips, 7 got a real feed test, typically 4 views, 1.3x our typical clip, 49% stayed past the swipe",
+   "over 45s (length): 12 clips, typically 237 views, 3.3x our typical TikTok clip (on TikTok)",
+   "Kai Cenat (creator): 5 clips, typically 225 views, 2.5x our typical TikTok clip (on TikTok)",
+   "question (hook): 14 clips, typically 134 views, 2.2x our typical TikTok clip (on TikTok)",
+   "viewer timestamp comments (found by): 15 clips, typically 104 views, 1.8x our typical TikTok clip (on TikTok)",
+   "says what happens (title): 19 clips, typically 101 views, 1.8x our typical TikTok clip (on TikTok)",
+   "late night (10pm-6am ET) (post time): 13 clips, typically 87 views, 1.5x our typical TikTok clip (on TikTok)",
+   "Jynxzi (creator): 11 clips, typically 81 views, 1.4x our typical TikTok clip (on TikTok)",
+   "stake or challenge (hook): 3 clips, typically 90 views, 1.3x our typical TikTok clip (on TikTok)"
   ],
   "make_less": [
-   "Kai Cenat (creator): 14 clips, 0 got a real feed test, typically 0 views, 0.5x our typical clip, 53% stayed past the swipe",
-   "31-45s (length): 8 clips, 0 got a real feed test, typically 1 views, 0.7x our typical clip, 48% stayed past the swipe",
-   "viewer timestamp comments (found by): 31 clips, 3 got a real feed test, typically 1 views, 0.8x our typical clip, 63% stayed past the swipe",
-   "stock reaction (Goes Crazy, Can't Believe...) (title): 11 clips, 2 got a real feed test, typically 1 views, 0.8x our typical clip, 33% stayed past the swipe",
+   "Kai Cenat (creator): 13 clips, 0 got a real feed test, typically 0 views, 0.5x our typical clip, 43% stayed past the swipe",
+   "stock reaction (Goes Crazy, Can't Believe...) (title): 11 clips, 2 got a real feed test, typically 1 views, 0.7x our typical clip, 33% stayed past the swipe",
+   "over 45s (length): 23 clips, 4 got a real feed test, typically 2 views, 0.8x our typical clip, 66% stayed past the swipe",
+   "generic tease (WAIT FOR IT...) (hook): 7 clips, 2 got a real feed test, typically 2 views, 0.8x our typical clip, 32% stayed past the swipe",
+   "viewer timestamp comments (found by): 35 clips, 5 got a real feed test, typically 2 views, 0.8x our typical clip, 57% stayed past the swipe",
    "afternoon (noon-5pm ET) (post time): 3 clips, typically 0 views, 0.1x our typical TikTok clip (on TikTok)",
-   "20-30s (length): 13 clips, typically 15 views, 0.3x our typical TikTok clip (on TikTok)",
-   "Stable Ronaldo (creator): 3 clips, typically 15 views, 0.5x our typical TikTok clip (on TikTok)",
-   "chat spike (found by): 5 clips, typically 34 views, 0.6x our typical TikTok clip (on TikTok)",
-   "says what happens (hook): 8 clips, typically 41 views, 0.7x our typical TikTok clip (on TikTok)",
-   "quote title (Creator: \"line\") (title): 7 clips, typically 40 views, 0.7x our typical TikTok clip (on TikTok)",
-   "IShowSpeed (creator): 8 clips, typically 48 views, 0.8x our typical TikTok clip (on TikTok)",
-   "Twitch clip (found by): 7 clips, typically 50 views, 0.8x our typical TikTok clip (on TikTok)"
+   "generic tease (WAIT FOR IT...) (hook): 3 clips, typically 2 views, 0.2x our typical TikTok clip (on TikTok)",
+   "20-30s (length): 15 clips, typically 10 views, 0.3x our typical TikTok clip (on TikTok)",
+   "under 12h (stream age at post): 3 clips, typically 6 views, 0.4x our typical TikTok clip (on TikTok)",
+   "chat spike (found by): 6 clips, typically 18 views, 0.5x our typical TikTok clip (on TikTok)",
+   "Stable Ronaldo (creator): 3 clips, typically 15 views, 0.6x our typical TikTok clip (on TikTok)",
+   "quote title (Creator: \"line\") (title): 8 clips, typically 25 views, 0.6x our typical TikTok clip (on TikTok)",
+   "says what happens (hook): 9 clips, typically 27 views, 0.6x our typical TikTok clip (on TikTok)",
+   "Twitch clip (found by): 8 clips, typically 30 views, 0.7x our typical TikTok clip (on TikTok)"
   ],
   "source_score": {
-   "ishowspeed": 1.16,
-   "stableronaldo": 1.01,
-   "twitch_dinah": 1.21,
-   "caseoh": 1.97,
-   "jynxzi": 1.55,
+   "theburntpeanut": 1.12,
+   "jynxzi": 1.78,
+   "ishowspeed": 1.09,
+   "stableronaldo": 0.91,
+   "twitch_dinah": 1.2,
+   "caseoh": 1.83,
    "kai_cenat": 0.5,
-   "xqc": 0.75,
-   "n3on": 0.75,
-   "adin_ross": 0.89
+   "xqc": 0.71,
+   "n3on": 0.71,
+   "adin_ross": 0.85
   },
   "hour_score": {
-   "5": 1.13,
-   "1": 0.7,
-   "8": 1.12,
-   "18": 0.72,
-   "22": 1.44,
-   "6": 0.99,
-   "17": 1.22,
-   "21": 1.27,
-   "4": 0.69,
-   "2": 0.7
+   "22": 1.54,
+   "8": 1.07,
+   "6": 1.62,
+   "5": 1.03,
+   "1": 0.64,
+   "18": 0.67,
+   "17": 1.11,
+   "21": 0.89,
+   "4": 0.72,
+   "2": 0.63
   },
   "levers": {
    "found by": {
-    "Twitch clip": 1.82,
-    "chat spike": 1.08,
-    "viewer timestamp comments": 0.79
+    "Twitch clip": 1.59,
+    "chat spike": 1.35,
+    "viewer timestamp comments": 0.77
    },
    "stream age at post": {
-    "over 48h": 1.15,
-    "12-48h": 1.0,
-    "under 12h": 0.84
+    "12-48h": 1.05,
+    "over 48h": 1.0,
+    "under 12h": 0.91
    }
   },
-  "length_hint": 25,
+  "length_hint": 35,
   "clips": [
+   {
+    "title": "Speed Listens To The 2011 Jupiter Incident \ud83d\ude2d",
+    "views": 152,
+    "avg_viewed": 59.85,
+    "stayed": 0.4934210526315789,
+    "verdict": null
+   },
+   {
+    "title": "Jynxzi Raids AngryGingers After Ending His GTA 6 Stream \ud83d\ude2d",
+    "views": 102,
+    "avg_viewed": 48.44,
+    "stayed": 0.37623762376237624,
+    "verdict": null
+   },
    {
     "title": "Jynxzi Wins Gamer Of The Year At The Streamer Awards \ud83c\udfc6\ud83d\udd25",
     "views": 57,
@@ -2675,10 +3183,10 @@
     "verdict": null
    },
    {
-    "title": "Speed Gets Invited To Cook Up Dubstep With Frost Children \ud83c\udfa7",
-    "views": 52,
-    "avg_viewed": 37.38,
-    "stayed": 0.6346153846153846,
+    "title": "Jynxzi Tries Double Flanking In Legends Division \ud83d\ude2d",
+    "views": 38,
+    "avg_viewed": 48.78,
+    "stayed": 0.34375,
     "verdict": null
    },
    {
@@ -2693,27 +3201,6 @@
     "views": 28,
     "avg_viewed": 70.69,
     "stayed": 0.5,
-    "verdict": null
-   },
-   {
-    "title": "Jynxzi Didn't See This Coming At Biggest Announcement Ever \ud83d\ude31",
-    "views": 20,
-    "avg_viewed": 42.12,
-    "stayed": 0.5,
-    "verdict": null
-   },
-   {
-    "title": "Speed And Derek Jeter Can't Believe It \ud83d\udd25",
-    "views": 20,
-    "avg_viewed": 65.39,
-    "stayed": 0.5,
-    "verdict": null
-   },
-   {
-    "title": "CaseOh: \"Crazy Viewer\" \ud83d\ude2d",
-    "views": 17,
-    "avg_viewed": 69.68,
-    "stayed": 0.47058823529411764,
     "verdict": null
    },
    {
@@ -2736,19 +3223,56 @@
     "avg_viewed": 23.62,
     "stayed": 0.4,
     "verdict": null
+   },
+   {
+    "title": "Speed Hears Dubstep And Instantly Starts Vibing \ud83d\ude02",
+    "views": 11,
+    "avg_viewed": 119.28,
+    "stayed": 0.7,
+    "verdict": null
    }
   ]
  },
  "own_results": [
   {
+   "title": "Peanut Finds Out If Lucia Got In \ud83d\udeaa\ud83d\udc40",
+   "views": 5,
+   "lift": 2.5
+  },
+  {
+   "title": "Jynxzi Tries Double Flanking In Legends Division \ud83d\ude2d",
+   "views": 38,
+   "lift": 19.0
+  },
+  {
+   "title": "Speed Listens To The 2011 Jupiter Incident \ud83d\ude2d",
+   "views": 148,
+   "lift": 74.0
+  },
+  {
+   "title": "Speed Asks Usain Bolt If He Can Go Pro \ud83c\udfc3\u26a1",
+   "views": 3,
+   "lift": 1.5
+  },
+  {
+   "title": "Speed Crashes GTA 6 Before Saving \ud83d\ude2d",
+   "views": 2,
+   "lift": 1.0
+  },
+  {
+   "title": "Jynxzi Raids AngryGingers After Ending His GTA 6 Stream \ud83d\ude2d",
+   "views": 102,
+   "lift": 51.0
+  },
+  {
    "title": "Speed Overwrites His 98% GTA 6 Save File \ud83d\udc80\ud83d\ude2d",
-   "views": 0,
-   "lift": 0.0
+   "views": 2,
+   "lift": 1.0
   },
   {
    "title": "Speed Finishes GTA 6 After 52 Hours Awake \ud83d\ude2d",
    "views": 3,
-   "lift": 3.0
+   "lift": 1.5
   },
   {
    "title": "Speed Reacts To Bag In GTA 6 \ud83d\ude2d",
@@ -2762,13 +3286,13 @@
   },
   {
    "title": "Dinah Starts The Stream Laughing Uncontrollably \ud83d\ude2d\ud83d\ude02",
-   "views": 6,
-   "lift": 6.0
+   "views": 7,
+   "lift": 3.5
   },
   {
    "title": "CaseOh Get Jump Scared Mid Game \ud83d\ude2d",
    "views": 16,
-   "lift": 16.0
+   "lift": 8.0
   },
   {
    "title": "Ronaldo Locks In During Exterminauts Interview \ud83d\udc80",
@@ -2778,17 +3302,17 @@
   {
    "title": "Ronaldo Watches His Smooth Emily Interview \ud83d\ude2d",
    "views": 3,
-   "lift": 3.0
+   "lift": 1.5
   },
   {
    "title": "Jynxzi Wins Gamer Of The Year At The Streamer Awards \ud83c\udfc6\ud83d\udd25",
    "views": 57,
-   "lift": 57.0
+   "lift": 28.5
   },
   {
    "title": "Jynxzi: \"Evan Burger\" \ud83d\ude31",
    "views": 9,
-   "lift": 9.0
+   "lift": 4.5
   },
   {
    "title": "Kai Cenat Goes Crazy \ud83d\udd25",
@@ -2797,8 +3321,8 @@
   },
   {
    "title": "Jynxzi Didn't See This Coming At Biggest Announcement Ever \ud83d\ude31",
-   "views": 20,
-   "lift": 20.0
+   "views": 22,
+   "lift": 11.0
   },
   {
    "title": "Kai Cenat Didn't See This Coming \ud83d\ude31",
@@ -2818,12 +3342,12 @@
   {
    "title": "CaseOh: \"Crazy Viewer\" \ud83d\ude2d",
    "views": 17,
-   "lift": 17.0
+   "lift": 8.5
   },
   {
    "title": "Ronaldo: \"Laiys. Says Word\" \ud83d\ude31",
    "views": 28,
-   "lift": 28.0
+   "lift": 14.0
   },
   {
    "title": "xQc Can't Believe He Pulled This Off At X Presses Lang \ud83d\udd25",
@@ -2833,62 +3357,32 @@
   {
    "title": "Speed And Derek Jeter Go Crazy \ud83d\udd25",
    "views": 4,
-   "lift": 4.0
+   "lift": 2.0
   },
   {
    "title": "Speed And Derek Jeter Can't Believe It \ud83d\udd25",
    "views": 20,
-   "lift": 20.0
+   "lift": 10.0
   },
   {
    "title": "Kai Cenat Is Left Speechless At Was Shook From Ai \ud83d\ude31",
    "views": 1,
-   "lift": 1.0
+   "lift": 0.5
   },
   {
    "title": "Jynxzi Can't Believe What Just Happened \ud83d\ude2d",
    "views": 2,
-   "lift": 2.0
+   "lift": 1.0
   },
   {
    "title": "Jynxzi: \"What Is It?\" \ud83d\udd25",
    "views": 31,
-   "lift": 31.0
+   "lift": 15.5
   },
   {
    "title": "N3on: \"Face Each Other?\" \ud83d\udd25",
    "views": 0,
    "lift": 0.0
-  },
-  {
-   "title": "Speed Can't Believe The Look On Her Face \ud83d\ude2d",
-   "views": 0,
-   "lift": 0.0
-  },
-  {
-   "title": "Kai Cenat Can't Believe Chat Failed Again \ud83d\ude2d",
-   "views": 1,
-   "lift": 1.0
-  },
-  {
-   "title": "Jynxzi: \"Chat What's My Kd?\" \ud83d\udd25",
-   "views": 1,
-   "lift": 1.0
-  },
-  {
-   "title": "Speed Can't Believe The Cops Are Outside \ud83e\udd28",
-   "views": 2,
-   "lift": 2.0
-  },
-  {
-   "title": "Speed Can't Believe Vinny Just Robbed His Uncle's Store \ud83d\ude2d",
-   "views": 2,
-   "lift": 2.0
-  },
-  {
-   "title": "Jynxzi Plays For $1000 And Goes Off \ud83d\udd25",
-   "views": 2,
-   "lift": 2.0
   }
  ],
  "tiktok": {
@@ -2896,219 +3390,6 @@
   "mode": "inbox"
  },
  "chat_spikes": {
-  "HyidbGBr7lE": [],
-  "9aPR9UXI1kY": [],
-  "esFGDLr8rSQ": [
-   {
-    "t": 179,
-    "ratio": 6.4,
-    "msgs": 268,
-    "sample": [
-     "Yo ",
-     "W",
-     "W",
-     "Yo",
-     "yoo"
-    ]
-   },
-   {
-    "t": 4464,
-    "ratio": 5.3,
-    "msgs": 180,
-    "sample": [
-     "Ps5 bro lmaoooo",
-     "w",
-     "me pls bro",
-     "Bro pls I\u2019m broke",
-     "W"
-    ]
-   },
-   {
-    "t": 22309,
-    "ratio": 5.3,
-    "msgs": 98,
-    "sample": [
-     "w",
-     "what after san andreas",
-     "Yo "
-    ]
-   },
-   {
-    "t": 17899,
-    "ratio": 5.1,
-    "msgs": 55,
-    "sample": [
-     "REALLY DONATED $50 TO BE READ ONCE IN YOUR LIFE LMFAO MAKING THE RICH RICHER",
-     "W YKOREOO",
-     "W yk",
-     "W!!",
-     "w yk"
-    ]
-   },
-   {
-    "t": 8099,
-    "ratio": 4.9,
-    "msgs": 67,
-    "sample": [
-     "W",
-     "w",
-     "W",
-     "w",
-     "Bro i genuinely thought someone was knocking on my window with my headphones on"
-    ]
-   },
-   {
-    "t": 14544,
-    "ratio": 4.8,
-    "msgs": 77,
-    "sample": [
-     "BIG W",
-     "nah lol ",
-     "nah",
-     "Nah",
-     " Nah"
-    ]
-   }
-  ],
-  "AaMF4bAqxO8": [
-   {
-    "t": 36754,
-    "ratio": 8.0,
-    "msgs": 57,
-    "sample": [
-     "W",
-     "w",
-     "W",
-     "SPAM W",
-     "W"
-    ]
-   },
-   {
-    "t": 104,
-    "ratio": 5.6,
-    "msgs": 120,
-    "sample": [
-     "yo yoy yo",
-     "Yooo",
-     "yooooo",
-     "yo twitch",
-     "yoo"
-    ]
-   },
-   {
-    "t": 28259,
-    "ratio": 4.8,
-    "msgs": 128,
-    "sample": [
-     "bro",
-     "Jersey baby!!!!",
-     "What are the giveaway rules"
-    ]
-   },
-   {
-    "t": 12084,
-    "ratio": 4.5,
-    "msgs": 22,
-    "sample": [
-     "W KAI",
-     "ww"
-    ]
-   },
-   {
-    "t": 16714,
-    "ratio": 4.5,
-    "msgs": 19,
-    "sample": [
-     "Yooooo"
-    ]
-   }
-  ],
-  "6dhayer-a90": [
-   {
-    "t": 37264,
-    "ratio": 25.2,
-    "msgs": 235,
-    "sample": [
-     "Yo",
-     "yo",
-     "Yooo",
-     "Yo",
-     "yo"
-    ]
-   },
-   {
-    "t": 1029,
-    "ratio": 7.5,
-    "msgs": 98,
-    "sample": [
-     "L",
-     "l",
-     "L",
-     "go team!!!",
-     "W"
-    ]
-   },
-   {
-    "t": 39599,
-    "ratio": 6.7,
-    "msgs": 97,
-    "sample": [
-     "bro was in the middle of a good MOVIE :popcorn::movie_camera:",
-     "Hurry up bro "
-    ]
-   },
-   {
-    "t": 22664,
-    "ratio": 5.9,
-    "msgs": 63,
-    "sample": [
-     "LMAOOO",
-     "AYOOOOOO",
-     "Best game oat lmaoo",
-     "????",
-     "lmaooooo wtff"
-    ]
-   },
-   {
-    "t": 16834,
-    "ratio": 5.6,
-    "msgs": 51,
-    "sample": [
-     "wtf",
-     "L",
-     "lmao",
-     "Smoked lil bro "
-    ]
-   },
-   {
-    "t": 18899,
-    "ratio": 4.9,
-    "msgs": 40,
-    "sample": [
-     "W 50",
-     "W",
-     "W",
-     "W",
-     "w hotdogs "
-    ]
-   }
-  ],
-  "S03_jU1mvVc": [],
-  "4ppcVRKoG30": [],
-  "jJ-zWCw85qA": [
-   {
-    "t": 989,
-    "ratio": 3.5,
-    "msgs": 121,
-    "sample": [
-     "w",
-     "w",
-     "w serena",
-     "w",
-     "WW"
-    ]
-   }
-  ],
   "6LB7vibQ5q0": [
    {
     "t": 31149,
@@ -4212,18 +4493,288 @@
      "W"
     ]
    }
+  ],
+  "91c96JtcIFg": [],
+  "aOOi7njlTEc": [
+   {
+    "t": 19954,
+    "ratio": 15.6,
+    "msgs": 31,
+    "sample": [
+     "w",
+     "w",
+     "w",
+     "ww",
+     "w"
+    ]
+   },
+   {
+    "t": 20354,
+    "ratio": 12.7,
+    "msgs": 29,
+    "sample": [
+     "l",
+     "l",
+     "l",
+     "l",
+     "l"
+    ]
+   },
+   {
+    "t": 16929,
+    "ratio": 8.6,
+    "msgs": 34,
+    "sample": [
+     "L",
+     "L",
+     "L",
+     "w",
+     "w"
+    ]
+   },
+   {
+    "t": 13854,
+    "ratio": 8.4,
+    "msgs": 63,
+    "sample": [
+     "w",
+     "W bossman fr ",
+     "w",
+     "w",
+     "w"
+    ]
+   },
+   {
+    "t": 18949,
+    "ratio": 8.4,
+    "msgs": 37,
+    "sample": [
+     "w",
+     "w",
+     "w",
+     "w",
+     "w"
+    ]
+   },
+   {
+    "t": 6629,
+    "ratio": 7.3,
+    "msgs": 34,
+    "sample": [
+     "w",
+     "w",
+     "W",
+     "W",
+     "W"
+    ]
+   }
+  ],
+  "oDbeULQ-RQw": [
+   {
+    "t": 13594,
+    "ratio": 9.2,
+    "msgs": 32,
+    "sample": [
+     "w",
+     "W",
+     "w",
+     "w",
+     "WWW"
+    ]
+   },
+   {
+    "t": 18144,
+    "ratio": 8.8,
+    "msgs": 23,
+    "sample": [
+     "w",
+     "w",
+     "w",
+     "w",
+     "w"
+    ]
+   },
+   {
+    "t": 14374,
+    "ratio": 8.4,
+    "msgs": 41,
+    "sample": [
+     "w",
+     "w",
+     "w",
+     "w",
+     "w"
+    ]
+   },
+   {
+    "t": 679,
+    "ratio": 8.3,
+    "msgs": 45,
+    "sample": [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ]
+   },
+   {
+    "t": 12624,
+    "ratio": 7.3,
+    "msgs": 31,
+    "sample": [
+     "yo",
+     "W",
+     "yo",
+     "yo",
+     "w"
+    ]
+   }
+  ],
+  "UuJUZhyPiu8": [
+   {
+    "t": 5834,
+    "ratio": 5.0,
+    "msgs": 49,
+    "sample": [
+     "LMAO",
+     "mate bro",
+     "LMAOOOOOOO",
+     "WTF",
+     "mate broooooo"
+    ]
+   },
+   {
+    "t": 2704,
+    "ratio": 4.4,
+    "msgs": 42,
+    "sample": [
+     "What\u2019s the dc ",
+     "w",
+     "w",
+     "w",
+     "w"
+    ]
+   },
+   {
+    "t": 694,
+    "ratio": 4.2,
+    "msgs": 25,
+    "sample": [
+     "Ww",
+     "Www",
+     "Ww",
+     "BRO YOUSHOULDVE DONE BARATIE",
+     "W"
+    ]
+   },
+   {
+    "t": 2924,
+    "ratio": 3.8,
+    "msgs": 44,
+    "sample": [
+     "W",
+     "W",
+     "W",
+     "W",
+     "Www"
+    ]
+   },
+   {
+    "t": 6119,
+    "ratio": 3.2,
+    "msgs": 69,
+    "sample": [
+     "LMAOOOOOO",
+     "ww",
+     "ww",
+     "ww",
+     "ww"
+    ]
+   }
+  ],
+  "TsONJysVFQI": [],
+  "VUajzF1PgI8": [],
+  "1pZ37rwHKuA": [],
+  "b-jLc8ikZoM": [
+   {
+    "t": 18699,
+    "ratio": 21.2,
+    "msgs": 150,
+    "sample": [
+     "crazy",
+     "W",
+     "W",
+     "W",
+     "W"
+    ]
+   },
+   {
+    "t": 3544,
+    "ratio": 13.9,
+    "msgs": 213,
+    "sample": [
+     "L",
+     "L",
+     "l",
+     "L",
+     "L"
+    ]
+   },
+   {
+    "t": 3849,
+    "ratio": 10.3,
+    "msgs": 64,
+    "sample": [
+     "w",
+     "w",
+     "w",
+     "w",
+     "w"
+    ]
+   },
+   {
+    "t": 9414,
+    "ratio": 10.1,
+    "msgs": 75,
+    "sample": [
+     "L",
+     "L",
+     "L",
+     "L",
+     "L"
+    ]
+   },
+   {
+    "t": 5229,
+    "ratio": 8.5,
+    "msgs": 71,
+    "sample": [
+     "L",
+     "L",
+     "L",
+     "L",
+     "L"
+    ]
+   },
+   {
+    "t": 6089,
+    "ratio": 7.9,
+    "msgs": 83,
+    "sample": [
+     "bro",
+     "L",
+     "l",
+     "l",
+     "l"
+    ]
+   }
   ]
  },
  "edit": {
   "stats": {
    "length": {
     "30": [
-     0.405,
-     2.303,
-     0.0,
-     0.405,
-     2.197,
-     2.803,
      -0.693,
      -0.693,
      -0.693,
@@ -4237,21 +4788,23 @@
      0.407,
      -1.184,
      -1.165,
-     -2.059
+     -2.059,
+     -1.155,
+     -3.65,
+     2.259,
+     2.384,
+     0.68,
+     1.091
     ],
     "20": [
      -0.693
+    ],
+    "45": [
+     0.21
     ]
    },
    "punch": {
     "0.14": [
-     -0.693,
-     0.405,
-     2.303,
-     0.0,
-     0.405,
-     2.197,
-     2.803,
      -0.693,
      -0.693,
      -0.693,
@@ -4264,7 +4817,14 @@
      0.407,
      -1.184,
      -1.165,
-     -2.059
+     -2.059,
+     -1.155,
+     -3.65,
+     2.259,
+     0.21,
+     2.384,
+     0.68,
+     1.091
     ],
     "0.2": [
      -1.138
@@ -4272,13 +4832,6 @@
    },
    "beat": {
     "normal": [
-     -0.693,
-     -0.693,
-     -0.693,
-     0.405,
-     2.303,
-     0.0,
-     0.405,
      2.197,
      -0.693,
      -0.693,
@@ -4291,7 +4844,14 @@
      0.407,
      -1.184,
      -1.165,
-     -2.059
+     -2.059,
+     -1.155,
+     -3.65,
+     2.259,
+     0.21,
+     2.384,
+     0.68,
+     1.091
     ],
     "slow": [
      2.803
@@ -4303,11 +4863,6 @@
    },
    "caption_words": {
     "3": [
-     -0.693,
-     -0.693,
-     0.405,
-     2.303,
-     0.0,
      0.405,
      2.197,
      2.803,
@@ -4322,24 +4877,25 @@
      -1.138,
      0.033,
      -1.165,
-     -2.059
+     -2.059,
+     2.259,
+     0.21,
+     2.384,
+     0.68,
+     1.091
     ],
     "2": [
      -0.693,
      -0.693,
      -0.693,
      0.407,
-     -1.184
+     -1.184,
+     -1.155,
+     -3.65
     ]
    },
    "gap": {
     "0.6": [
-     0.405,
-     2.303,
-     0.0,
-     0.405,
-     2.197,
-     2.803,
      -0.693,
      -0.693,
      -0.693,
@@ -4353,21 +4909,25 @@
      0.407,
      -1.184,
      -1.165,
-     -2.059
+     -2.059,
+     -1.155,
+     -3.65,
+     2.259,
+     0.21,
+     2.384,
+     0.68
     ],
     "1.0": [
      -0.693,
      -0.693,
      -0.693
+    ],
+    "0.35": [
+     1.091
     ]
    },
    "layout": {
     "face34": [
-     0.405,
-     2.303,
-     0.0,
-     0.405,
-     2.197,
      2.803,
      -0.693,
      -0.693,
@@ -4382,7 +4942,16 @@
      0.407,
      -1.184,
      -1.165,
-     -2.059
+     -2.059,
+     -1.155,
+     -3.65,
+     2.259,
+     0.21,
+     1.091
+    ],
+    "crop43": [
+     2.384,
+     0.68
     ]
    },
    "narrate": {
@@ -4432,7 +5001,14 @@
    "gS8kyRfLsQ0",
    "Cl8ZNmNqzpk",
    "UPjA5ZOmJB4",
-   "Y_GVl1ZZRwg"
+   "Y_GVl1ZZRwg",
+   "THLyzo4ljyU",
+   "4w3kpLYuzLs",
+   "LIGWXAzP5-8",
+   "5uGaBQK6cLE",
+   "-7KL9oBjx9E",
+   "-PJJ2ooNzEk",
+   "qzOjXSuxUy8"
   ],
   "best": {
    "length": 30,
@@ -4448,11 +5024,11 @@
  },
  "council": {
   "weights": {
-   "trend": 0.65,
-   "study": 0.468,
-   "analytics": 0.917,
-   "live": 1.45,
-   "script": 0.765,
+   "trend": 0.608,
+   "study": 0.391,
+   "analytics": 1.041,
+   "live": 1.399,
+   "script": 0.825,
    "audience": 0.5
   }
  },
