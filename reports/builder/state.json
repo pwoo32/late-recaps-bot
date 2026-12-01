@@ -2,20 +2,20 @@
  "source_weight": {
   "jynxzi": 2.99,
   "kai_cenat": 0.31,
-  "ishowspeed": 1.13,
-  "stableronaldo": 0.86,
+  "ishowspeed": 1.08,
+  "stableronaldo": 0.82,
   "caseoh": 2.99
  },
  "slot_weight": {
-  "2": 1.08,
-  "21": 0.49,
-  "8": 1.1,
+  "2": 1.05,
+  "21": 0.41,
+  "8": 1.06,
   "4": 0.31,
-  "22": 1.24,
+  "22": 1.34,
   "17": 2.99,
   "6": 2.99,
   "1": 0.31,
-  "5": 1.64
+  "5": 1.58
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -179,7 +179,10 @@
   "2940685431@313",
   "2943681257@174",
   "2943501338@31",
-  "2943687503@26"
+  "2943687503@26",
+  "2945599426@52",
+  "2944459037@177",
+  "2944963551@457"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -2973,6 +2976,86 @@
     "script": 0.6,
     "audience": 0.5
    }
+  },
+  "2945599426@52": {
+   "title": "xQc Calls Out Nick Eh 30 Over News Drama \ud83d\ude2d",
+   "source": "xqc",
+   "post_utc": "2026-12-01 04:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 0.07,
+    "study": 0.25,
+    "analytics": 0.53,
+    "live": 0.19,
+    "script": 0.35,
+    "audience": 0.5
+   },
+   "video_id": "eU-EwbsaCuQ",
+   "words": [
+    "articles",
+    "calls",
+    "creator",
+    "drama",
+    "liar",
+    "news",
+    "nick",
+    "over",
+    "recent",
+    "reviewing",
+    "tweets"
+   ]
+  },
+  "2944459037@177": {
+   "title": "Jynxzi Reacts To Chat Spat \ud83d\ude2d",
+   "source": "jynxzi",
+   "post_utc": "2026-12-01 08:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "crop43",
+    "test": "layout"
+   },
+   "council": {
+    "trend": 0.19,
+    "study": 0.25,
+    "analytics": 0.55,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "2944963551@457": {
+   "title": "CaseOh Is Left Speechless \ud83d\ude31",
+   "source": "caseoh",
+   "post_utc": "2026-12-01 11:00",
+   "recipe": {
+    "length": 20,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "length"
+   },
+   "council": {
+    "trend": 0.33,
+    "study": 0.25,
+    "analytics": 0.61,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -3152,14 +3235,19 @@
  },
  "own_results": [
   {
+   "title": "Peanut Finds Out If Lucia Got In \ud83d\udeaa\ud83d\udc40",
+   "views": 5,
+   "lift": 2.5
+  },
+  {
    "title": "Jynxzi Tries Double Flanking In Legends Division \ud83d\ude2d",
-   "views": 32,
-   "lift": 16.0
+   "views": 38,
+   "lift": 19.0
   },
   {
    "title": "Speed Listens To The 2011 Jupiter Incident \ud83d\ude2d",
-   "views": 147,
-   "lift": 73.5
+   "views": 148,
+   "lift": 74.0
   },
   {
    "title": "Speed Asks Usain Bolt If He Can Go Pro \ud83c\udfc3\u26a1",
@@ -3173,13 +3261,13 @@
   },
   {
    "title": "Jynxzi Raids AngryGingers After Ending His GTA 6 Stream \ud83d\ude2d",
-   "views": 101,
-   "lift": 50.5
+   "views": 102,
+   "lift": 51.0
   },
   {
    "title": "Speed Overwrites His 98% GTA 6 Save File \ud83d\udc80\ud83d\ude2d",
-   "views": 0,
-   "lift": 0.0
+   "views": 2,
+   "lift": 1.0
   },
   {
    "title": "Speed Finishes GTA 6 After 52 Hours Awake \ud83d\ude2d",
@@ -3295,11 +3383,6 @@
    "title": "N3on: \"Face Each Other?\" \ud83d\udd25",
    "views": 0,
    "lift": 0.0
-  },
-  {
-   "title": "Speed Can't Believe The Look On Her Face \ud83d\ude2d",
-   "views": 0,
-   "lift": 0.0
   }
  ],
  "tiktok": {
@@ -3307,20 +3390,6 @@
   "mode": "inbox"
  },
  "chat_spikes": {
-  "jJ-zWCw85qA": [
-   {
-    "t": 989,
-    "ratio": 3.5,
-    "msgs": 121,
-    "sample": [
-     "w",
-     "w",
-     "w serena",
-     "w",
-     "WW"
-    ]
-   }
-  ],
   "6LB7vibQ5q0": [
    {
     "t": 31149,
@@ -4626,7 +4695,81 @@
   ],
   "TsONJysVFQI": [],
   "VUajzF1PgI8": [],
-  "1pZ37rwHKuA": []
+  "1pZ37rwHKuA": [],
+  "b-jLc8ikZoM": [
+   {
+    "t": 18699,
+    "ratio": 21.2,
+    "msgs": 150,
+    "sample": [
+     "crazy",
+     "W",
+     "W",
+     "W",
+     "W"
+    ]
+   },
+   {
+    "t": 3544,
+    "ratio": 13.9,
+    "msgs": 213,
+    "sample": [
+     "L",
+     "L",
+     "l",
+     "L",
+     "L"
+    ]
+   },
+   {
+    "t": 3849,
+    "ratio": 10.3,
+    "msgs": 64,
+    "sample": [
+     "w",
+     "w",
+     "w",
+     "w",
+     "w"
+    ]
+   },
+   {
+    "t": 9414,
+    "ratio": 10.1,
+    "msgs": 75,
+    "sample": [
+     "L",
+     "L",
+     "L",
+     "L",
+     "L"
+    ]
+   },
+   {
+    "t": 5229,
+    "ratio": 8.5,
+    "msgs": 71,
+    "sample": [
+     "L",
+     "L",
+     "L",
+     "L",
+     "L"
+    ]
+   },
+   {
+    "t": 6089,
+    "ratio": 7.9,
+    "msgs": 83,
+    "sample": [
+     "bro",
+     "L",
+     "l",
+     "l",
+     "l"
+    ]
+   }
+  ]
  },
  "edit": {
   "stats": {

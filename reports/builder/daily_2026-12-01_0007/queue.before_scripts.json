@@ -1,0 +1,251 @@
+[
+ {
+  "id": 1,
+  "source": "xqc",
+  "creator": "xQc",
+  "platform": "twitch",
+  "video_id": "2945599426",
+  "video_title": "liar",
+  "url": "https://www.twitch.tv/videos/2945599426?t=0h26m23s",
+  "moment": "26:23",
+  "start": 1563,
+  "end": 1593,
+  "rank": 6.68,
+  "signal": "Twitch clip, 3,352 views (1,725/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "liar"
+  ],
+  "stream_age_h": 1.9,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 0.07,
+   "study": 0.25,
+   "analytics": 0.53,
+   "live": 0.19,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.07,
+    "why": "xQc clips pull 3,386 views/hour this week, down 40% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with xQc"
+   },
+   "analytics": {
+    "score": 0.53,
+    "why": "xQc clips spread 0.7x our typical clip; no clear premise, may be visual-only; stream is 2h old (fresh)"
+   },
+   "live": {
+    "score": 0.19,
+    "why": "Twitch clip at 1,725/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"xQc At Liar 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-01T00:07:56Z",
+  "council_why": "xQc's 'liar' clip has a high live scout score and is from a streamer whose clips typically perform well, despite a slight drop in trend.",
+  "post_utc": "2026-12-01 04:00",
+  "post_local": "Mon 11:00 PM ET",
+  "title": "xQc liar 🤯",
+  "hook": "LIAR",
+  "context": "xQc live, liar",
+  "take": "xQc had no idea what was about to happen.",
+  "summary": "xQc live: liar",
+  "tiktok_caption": "xQc in liar.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "xQc live, liar\n\nFull stream by xQc: https://www.twitch.tv/videos/2945599426?t=0h26m23s\nGo support xQc, all credit to them.\n\n#xqc #ishowspeed #shorts #edit #kaicenat",
+  "key": "2945599426@52",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 2,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "twitch",
+  "video_id": "2944459037",
+  "video_title": ".",
+  "url": "https://www.twitch.tv/videos/2944459037?t=1h28m58s",
+  "moment": "1:28:58",
+  "start": 5318,
+  "end": 5348,
+  "rank": 25.73,
+  "signal": "Twitch clip, 5,753 views (195/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "."
+  ],
+  "stream_age_h": 29.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "crop43",
+   "test": "layout"
+  },
+  "council": {
+   "trend": 0.19,
+   "study": 0.25,
+   "analytics": 0.55,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.19,
+    "why": "Jynxzi clips pull 7,713 views/hour this week, up 18% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.55,
+    "why": "Jynxzi clips spread 1.8x our typical clip; no clear premise, may be visual-only; stream is 30h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 195/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Jynxzi Didn't See This Coming 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-01T00:07:56Z",
+  "council_why": "Jynxzi's 'didn't see this coming' clip has a strong analytics reviewer score and a recent stream, indicating potential for high views.",
+  "post_utc": "2026-12-01 08:00",
+  "post_local": "Tue 03:00 AM ET",
+  "title": "Jynxzi 🤯",
+  "hook": "JYNXZI LOST IT",
+  "context": "Jynxzi live, .",
+  "take": "This is why chat can't stop clipping Jynxzi.",
+  "summary": "Jynxzi live: .",
+  "tiktok_caption": "Jynxzi in ..",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Jynxzi live, .\n\nFull stream by Jynxzi: https://www.twitch.tv/videos/2944459037?t=1h28m58s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #ishowspeed #shorts #edit #kaicenat",
+  "key": "2944459037@177",
+  "permission": "fan clipping tolerated; check for a Whop campaign"
+ },
+ {
+  "id": 3,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2944963551",
+  "video_title": "Caseoh died",
+  "url": "https://www.twitch.tv/videos/2944963551?t=3h48m43s",
+  "moment": "3:48:43",
+  "start": 13710,
+  "end": 13730,
+  "rank": 34.04,
+  "signal": "Twitch clip, 3,711 views (215/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Caseoh died"
+  ],
+  "stream_age_h": 17.2,
+  "spike": false,
+  "recipe": {
+   "length": 20,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "length"
+  },
+  "council": {
+   "trend": 0.33,
+   "study": 0.25,
+   "analytics": 0.61,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.33,
+    "why": "CaseOh clips pull 209,207 views/hour this week"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.61,
+    "why": "CaseOh clips spread 1.8x our typical clip; no clear premise, may be visual-only; stream is 17h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 215/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh Is Left Speechless 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-01T00:07:56Z",
+  "council_why": "CaseOh's 'CaseOh died' clip has a high analytics reviewer score and a high trend researcher score, suggesting it could perform well.",
+  "post_utc": "2026-12-01 11:00",
+  "post_local": "Tue 06:00 AM ET",
+  "title": "CaseOh Caseoh died 🤯",
+  "hook": "CASEOH DIED",
+  "context": "CaseOh live, Caseoh died",
+  "take": "Nobody in the room saw this coming.",
+  "summary": "CaseOh live: Caseoh died",
+  "tiktok_caption": "CaseOh in Caseoh died.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "CaseOh live, Caseoh died\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2944963551?t=3h48m43s\nGo support CaseOh, all credit to them.\n\n#caseoh #ishowspeed #shorts #edit #kaicenat",
+  "key": "2944963551@457",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ }
+]
