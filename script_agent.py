@@ -261,10 +261,13 @@ Title pattern: the creator's name first, then exactly what happens in plain, pun
 for (the names here are placeholders, never copy them): "<Creator> Crashes Out After <Person> Scores Again 😭". No questions, no hashtags, no ALL-CAPS words, no clickbait the
 clip doesn't deliver.
 
-When a clip is tied to news people will look up (an award, a win or record, an announcement, a famous guest, a
-collab, a big game or tournament), put that event or guest in the title in the words people would search for it, as
-in "<Creator> Wins <Award> At The <Event>". Our only Short to pass 50 views did exactly this and got most of its
-views from outside the Shorts feed.
+Most of our views come from YouTube search, not the Shorts feed: across our 14 tested Shorts (Nov 2026) 85% of views
+came from search and 13% from the feed. Our winners named the exact thing people typed: "2011 Jupiter Incident",
+"AngryGingers", "Gamer Of The Year At The Streamer Awards". So every title must contain the most searchable specific
+thing in the clip, in the words a fan would type into the search bar: the guest's or other streamer's name, the
+event, the game and mode, the lore, the bet, the item, as in "<Creator> Wins <Award> At The <Event>". Put the same
+words in the description's first sentence and in the tags. A title with only the creator and a vague verb gets
+found by nobody.
 
 Use the stream title, the viewer comments and the transcript together to work out what actually happens in each clip.
 Use only what they support. Don't invent names, scores or events. If what happens is unclear, name the specific
