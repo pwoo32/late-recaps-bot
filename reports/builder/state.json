@@ -3064,8 +3064,8 @@
   "@TheDiaryOfACEO": "UCGq-a57w-aPwyi3pW7XLiHw"
  },
  "review": {
-  "at": "2026-12-01 00:07",
-  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-12-01_0007/report.md",
+  "at": "2026-12-01 05:14",
+  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-12-01_0514/report.md",
   "lessons": {
    "titles": [
     "Creator name first, then a bet or question in plain verbs, and never the result. Add a named guest or celebrity when one exists.",
@@ -3090,7 +3090,7 @@
    ]
   },
   "typical_views": 2.9,
-  "feed_tested": "3 of 8",
+  "feed_tested": "3 of 7",
   "make_more": [
    "Jynxzi (creator): 15 clips, 6 got a real feed test, typically 7 views, 1.8x our typical clip, 42% stayed past the swipe",
    "quote title (Creator: \"line\") (title): 6 clips, 3 got a real feed test, typically 7 views, 1.7x our typical clip, 33% stayed past the swipe",
@@ -3387,7 +3387,17 @@
  ],
  "tiktok": {
   "enabled": true,
-  "mode": "inbox"
+  "mode": "inbox",
+  "stalled": {
+   "since": "2026-11-14",
+   "checked": "2026-12-01 05:14",
+   "views": [
+    0,
+    0,
+    0
+   ],
+   "dead_run": 11
+  }
  },
  "chat_spikes": {
   "6LB7vibQ5q0": [
