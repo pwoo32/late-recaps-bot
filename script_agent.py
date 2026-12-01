@@ -14,6 +14,8 @@ and writes, per clip:
 - context:      the setup line shown for the first 3 seconds
 - narrator:     the line the AI voice says over the opening (saved as `take`, which cut narrates)
 - payoff:       the channel's closing verdict or question, said over the held last frame after the moment
+- aside:        the pause-and-explain beat: the video freezes right after `aside_after` (a line in the transcript)
+                and the narrator explains who/what/why in one short aside
 - description:  a short summary, the credit/link to the full stream, and hashtags
 - tags:         YouTube tags for the upload
 
@@ -72,6 +74,7 @@ SCHEMA = {
         "type": "object",
         "properties": {"index": {"type": "integer"}, "title": {"type": "string"}, "hook": {"type": "string"},
                        "context": {"type": "string"}, "narrator": {"type": "string"}, "payoff": {"type": "string"},
+                       "aside_after": {"type": "string"}, "aside": {"type": "string"},
                        "description": {"type": "string"},
                        "tiktok_caption": {"type": "string"},
                        "hashtags": {"type": "array", "items": {"type": "string"}},
@@ -227,8 +230,10 @@ def build_prompt(clips, pb, niche):
         blocks.append("\n".join(b))
 
     return f"""You are the script writer for a YouTube Shorts clip channel in the {NICHES[niche]['label']} niche.
-Each clip is a 20-60 second cut from a creator's livestream, with the channel's own narrator voice over the first
-seconds and again at the end, over a held last frame. YouTube only shows a clip in the Shorts feed when it adds
+Each clip is a 25-40 second cut from a creator's livestream, told as a short story in the channel's own narrator
+voice: a line over the first seconds, a pause-and-explain aside in the middle, and a verdict at the end over a held
+last frame. Our only Shorts to pass 30 views (152, 102, 57 and 38 views) each told a specific story a stranger could
+follow: what led up to it, who's involved and why it matters. Clips with no story got 0-5 views. YouTube only shows a clip in the Shorts feed when it adds
 something of its own to the stream footage, so the narrator lines are the most important thing you write: they are
 the channel's commentary, not filler. You write everything that gets uploaded with it.
 
@@ -288,6 +293,15 @@ For every clip write:
 - payoff: one sentence (8-20 words) the narrator says after the moment, over the frozen last frame: the channel's
   verdict, a call on who was right, or a specific question viewers will want to argue about. It must refer to what
   happened in THIS clip and must not be a fill-in line like "rate it out of ten". No "like and subscribe", no emoji.
+- aside_after and aside: the pause-and-explain beat, the channel's signature edit. The video freezes for about
+  three seconds right after a line in the clip and the narrator cuts in with one short aside (6-14 words) that
+  tells the viewer something they need for the rest of the clip to land: who that person is, what that line means,
+  the running bit, the history, or a sharp call on what's about to happen. Think of a friend leaning over and
+  pausing the video to explain. aside_after is the exact words (3-6 in a row) from the transcript the freeze comes
+  right after; copy them exactly as the transcript has them. Pick a line in the middle of the clip, after the
+  opening seconds and before the payoff, ideally the setup line right before the reaction. It must add something
+  new, never repeat the narrator or payoff line, never describe what's on screen and never spoil the payoff. If
+  there is no transcript, or no spot where a pause helps, leave both empty.
 - description: 1-2 plain sentences for the YouTube description saying what happens and who's in it, with the names
   people search for. Describe the clip itself; don't mention viewers, chat or comments. No hashtags, no links (the
   credit and link are added for you).
@@ -302,7 +316,7 @@ Clips:
 """ + "\n\n".join(blocks) + """
 
 Return only JSON: {"clips": [{"index": 0, "title": "...", "hook": "...", "context": "...", "narrator": "...",
-"payoff": "...", "description": "...", "tiktok_caption": "...", "hashtags": ["#..."], "tags": ["..."]}, ...]} with one entry per clip."""
+"payoff": "...", "aside_after": "...", "aside": "...", "description": "...", "tiktok_caption": "...", "hashtags": ["#..."], "tags": ["..."]}, ...]} with one entry per clip."""
 
 
 def parse_json(text):
@@ -457,6 +471,8 @@ def _api(prompt):
         context: str
         narrator: str
         payoff: str
+        aside_after: str = ""
+        aside: str = ""
         description: str
         tiktok_caption: str
         hashtags: list[str]
@@ -513,6 +529,8 @@ def to_scripts(out, clips, pb, writer):
                         "context": clean(s.get("context"), 140),
                         "take": re.sub(r"[#@]\w+", "", s.get("narrator") or s.get("take") or "").strip(),
                         "payoff": re.sub(r"[#@]\w+", "", s.get("payoff") or "").strip(),
+                        "aside": re.sub(r"[#@]\w+", "", s.get("aside") or "").strip(),
+                        "aside_after": (s.get("aside_after") or "").strip().strip('"'),
                         "summary": re.sub(r"https?://\S+|#[A-Za-z]\w*", "", s.get("description") or "").strip()[:600],
                         "tiktok_caption": clean(s.get("tiktok_caption") or s.get("title"), 180),
                         "hashtags": ["#" + re.sub(r"\W", "", h).lower() for h in s.get("hashtags") or [] if re.sub(r"\W", "", h)][:3],
@@ -601,7 +619,7 @@ def ungrounded(clip, script):
 def stock(clip, script):
     """True when the model fell back on a line that could go on any clip (reads as reposted filler to YouTube)."""
     import originality
-    phrase = originality.stock_phrase(*(script.get(k) for k in ("title", "hook", "take", "payoff")))
+    phrase = originality.stock_phrase(*(script.get(k) for k in ("title", "hook", "take", "payoff", "aside")))
     if phrase:
         print(f"  [{clip.get('id')}] model script uses the stock line \"{phrase}\"; using the free writer")
     return bool(phrase)
@@ -688,6 +706,7 @@ def save(qdir, queue):
                   f"- **Context line (first 3s):** {c['context']}",
                   f"- **Narrator:** {c['take']}",
                   f"- **Payoff:** {c.get('payoff') or '(none)'}",
+                  f"- **Pause-and-explain:** " + (f"after \"{c['aside_after']}\": {c['aside']}" if c.get("aside") else "(none)"),
                   f"- **TikTok caption:** {c.get('tiktok_caption', '')}",
                   f"- **Tags:** {', '.join(c.get('upload_tags', []))}",
                   f"- **Written by:** {c.get('writer', 'template')} from {c.get('script_source', 'comments')}"

@@ -158,6 +158,12 @@ python channel_builder.py run --publish  # the whole day hands-off: refresh repo
   the opening and a payoff line (our verdict or a question for the comments) over a held last frame after the moment.
   That voice is what makes a stream cut our own clip instead of a reupload. Pass `--voiceover file.m4a` to use your own
   opening take.
+- Pause-and-explain (Dec 2026): in the middle of the clip the picture freezes for about 3 seconds right after a
+  line the writer picks (`aside_after`, quoted from the transcript), a yellow PAUSE tag and our line appear, and the
+  narrator explains who that is, what the line means or the history behind it (`aside`), then the clip carries on.
+  It makes each Short a story told in our voice rather than a stream cut with a line at each end, which is what
+  YouTube's Oct 2026 update counts as storytelling. Skipped (the clip renders as before) when the quoted line isn't
+  in the transcript or falls inside the opening line or the last 2.5 seconds; the cut log says which.
 - Originality and copyright gate (`originality.py`, Nov 2026, after 47 Shorts sat at a median of 1 view and one got a
   Content ID claim). Moments are never cut from a creator's edited main-channel videos (only stream VODs and
   Twitch/Kick clips), music moments rank last, a stream that earned a claim is never clipped again, and at most 2

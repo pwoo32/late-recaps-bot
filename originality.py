@@ -134,7 +134,7 @@ def same_moment(clip, state, days=21):
 def clip_problems(clip, posted, speech=None, transcript="", state=None):
     """Reasons this clip adds too little of our own or risks a claim (empty list = fine)."""
     out = []
-    phrase = stock_phrase(clip.get("title"), clip.get("hook"), clip.get("take"), clip.get("payoff"))
+    phrase = stock_phrase(clip.get("title"), clip.get("hook"), clip.get("take"), clip.get("payoff"), clip.get("aside"))
     if phrase:
         out.append(f"originality: stock line \"{phrase}\" could go on any clip; the script needs something specific to this one")
     if norm_title(clip.get("title")) in posted:
@@ -148,7 +148,7 @@ def clip_problems(clip, posted, speech=None, transcript="", state=None):
         out.append("originality: no narrator line, so nothing of the channel's own is added")
     elif len(take.split()) < MIN_TAKE_WORDS:
         out.append(f"originality: the narrator's take is only {len(take.split())} words; it needs a real opinion or context")
-    tv = TEMPLATE_VO.search(" ".join([take, clip.get("payoff") or ""]))
+    tv = TEMPLATE_VO.search(" ".join([take, clip.get("payoff") or "", clip.get("aside") or ""]))
     if tv:
         out.append(f"originality: template narration (\"{tv.group(0)}\"); YouTube counts template voice-overs as adding nothing")
     if clip.get("writer") in ("free", "template") and not os.environ.get("ALLOW_TEMPLATE_NARRATION"):

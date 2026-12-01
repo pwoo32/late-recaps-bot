@@ -944,7 +944,7 @@ def caption_chunks(words, size=3):
     return chunks
 
 
-def write_ass(path, words, hook, context, length, offset=0.0, size=3, payoff=None):
+def write_ass(path, words, hook, context, length, offset=0.0, size=3, payoff=None, aside=None):
     """Captions: 1-3 word chunks, big with a heavy outline, the word being spoken in yellow; hook pinned top;
     context line for the first 3.5s. The hook sits 250px down so TikTok's "Following | For You" tabs and the
     YouTube Shorts top bar don't cover it."""
@@ -959,6 +959,8 @@ Style: Cap,Arial,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100
 Style: Hook,Arial,74,&H0000E5FF,&H00FFFFFF,&H00000000,&HB4000000,-1,0,0,0,100,100,0,0,3,18,0,8,60,60,250,1
 Style: Ctx,Arial,44,&H00FFFFFF,&H00FFFFFF,&H00000000,&HB4000000,0,0,0,0,100,100,0,0,3,12,0,8,80,80,345,1
 Style: Pay,Arial,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&HB4000000,-1,0,0,0,100,100,0,0,3,16,0,5,90,90,0,1
+Style: Asd,Arial,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&HC8000000,-1,0,0,0,100,100,0,0,3,16,0,2,90,90,560,1
+Style: Tag,Arial,46,&H00000000,&H00FFFFFF,&H0000E5FF,&H0000E5FF,-1,0,0,0,100,100,3,0,3,12,0,2,90,90,760,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -970,6 +972,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         ev.append(f"Dialogue: 1,{ass_time(0)},{ass_time(min(3.5, length))},Ctx,,0,0,0,,{ass_escape(context)}")
     if payoff and payoff[0]:  # our closing line, shown over the held last frame while the narrator says it
         ev.append(f"Dialogue: 1,{ass_time(payoff[1])},{ass_time(length)},Pay,,0,0,0,,{ass_escape(payoff[0])}")
+    if aside and aside[0]:  # the pause-and-explain beat: a tag and our line over the frozen frame
+        ev.append(f"Dialogue: 2,{ass_time(aside[1])},{ass_time(aside[2])},Tag,,0,0,0,,PAUSE")
+        ev.append(f"Dialogue: 2,{ass_time(aside[1])},{ass_time(aside[2])},Asd,,0,0,0,,{ass_escape(aside[0])}")
     for chunk, nxt in caption_chunks(words, size):
         texts = [ass_escape(c["word"].strip().upper()) for c in chunk]
         chunk_end = min((nxt["start"] if nxt else chunk[-1]["end"] + 0.3) + offset, length)
@@ -977,9 +982,34 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             s = max(w["start"] + offset, 0) if j else max(chunk[0]["start"] + offset, 0)
             e = min(chunk[j + 1]["start"] + offset, chunk_end) if j + 1 < len(chunk) else chunk_end
             line = " ".join(r"{\c&H00E5FF&}" + t + r"{\c&HFFFFFF&}" if k == j else t for k, t in enumerate(texts) if t)
+            if aside and aside[0] and s < aside[1] < e:  # clear the captions off the frozen frame
+                e = aside[1]
             if e > s and line:
                 ev.append(f"Dialogue: 0,{ass_time(s)},{ass_time(e)},Cap,,0,0,0,,{line}")
     Path(path).write_text(head + "\n".join(ev) + "\n", encoding="utf-8")
+
+
+def _tok(s):
+    return re.sub(r"[^a-z0-9']+", "", (s or "").lower().replace("’", "'"))
+
+
+def find_phrase(words, phrase):
+    """Index of the last word of `phrase` in the whisper words (the spot the aside freezes after), or None. Tries
+    the whole phrase, then its last 3 words, since the writer can misquote the start of a line."""
+    want = [t for t in (_tok(x) for x in (phrase or "").split()) if t]
+    have = [_tok(w["word"]) for w in words]
+    for n in ([len(want), 3] if len(want) > 3 else [len(want)]):
+        part = want[-n:]
+        if len(part) < 2:
+            continue
+        hits = [i + n - 1 for i in range(len(have) - n + 1) if have[i:i + n] == part]
+        if hits:
+            return hits[0]
+    return None
+
+
+ASIDE_MIN_GAP = 0.6   # seconds between the end of the opening narrator line and the freeze
+ASIDE_TAIL = 2.5      # never freeze in the last seconds of the clip: the payoff line owns the ending
 
 
 def dead_air(words, length, gap=0.6, pad=0.15):
@@ -1327,6 +1357,9 @@ def cmd_cut(args):
     speech = originality.speech_share(words, length) if words else None  # measured before jump cuts remove silence
     # Avatar/VTuber streamers have no real face to track, so their sources.py entry can pin a wide gameplay frame.
     layout = args.layout or SOURCES.get(clip.get("source"), {}).get("layout") or recipe["layout"]
+    aside_i = find_phrase(words, clip.get("aside_after")) if words and clip.get("aside") else None
+    if clip.get("aside") and aside_i is None:
+        print(f"Pause-and-explain skipped: \"{clip.get('aside_after')}\" isn't in the transcript.")
     keep = dead_air(words, length, gap=recipe["gap"]) if words and not plain else [(0.0, length)]
     if len(keep) > 1:
         words = [dict(w, start=retime(w["start"], keep), end=retime(w["end"], keep)) for w in words]
@@ -1338,12 +1371,31 @@ def cmd_cut(args):
     # The channel's own voice is what makes a stream cut a clip rather than a reupload: a setup line over the
     # opening and, after the moment lands, a payoff line (our verdict or question) over the held last frame, so the
     # take never talks over the moment itself. Always on unless --no-narrate.
-    voices, tail = [], 0.0
+    voices, tail, freeze = [], 0.0, None
     if has_audio and not getattr(args, "no_narrate", False):
         if not args.voiceover and clip.get("take"):
             args.voiceover = narrate(clip["take"], base, args.voice)
         if args.voiceover:
             voices.append((args.voiceover, 0.25))
+        # The pause-and-explain beat (the channel's signature edit): the picture freezes right after a line and our
+        # narrator explains who/what/why before the clip carries on. Commentary woven into the story, not just
+        # bolted onto the ends, is what YouTube's Oct 2026 Shorts update counts as the channel's own storytelling.
+        if aside_i is not None:
+            at = words[aside_i]["end"] + 0.05
+            opening = (0.25 + audio_seconds(args.voiceover)) if args.voiceover else 0.0
+            if opening + ASIDE_MIN_GAP <= at <= length - ASIDE_TAIL:
+                said = narrate(clip["aside"], base.with_name(base.name + "_aside"), args.voice)
+                if said:
+                    hold_s = audio_seconds(said) + 0.5
+                    freeze = (at, hold_s)
+                    voices.append((said, at + 0.2))
+                    words = [dict(w, start=w["start"] + hold_s, end=w["end"] + hold_s) if w["start"] >= at else w
+                             for w in words]
+                    cuts = [c + hold_s if c >= at else c for c in cuts]
+                    length += hold_s
+                    print(f"Pause-and-explain at {at:.1f}s for {hold_s:.1f}s: {clip['aside']}")
+            else:
+                print(f"Pause-and-explain skipped: its spot ({at:.1f}s) overlaps the opening line or the ending.")
         if clip.get("payoff"):
             pay = narrate(clip["payoff"], base.with_name(base.name + "_payoff"), args.voice)
             if pay:
@@ -1352,7 +1404,8 @@ def cmd_cut(args):
         release_voice()  # free the voice model's RAM before ffmpeg renders (runner OOM, Nov 6-11)
     ass = base.with_suffix(".ass")
     write_ass(ass, words, clip["hook"], clip["context"], length + tail, size=recipe["caption_words"],
-              payoff=(clip.get("payoff"), length) if tail else None)
+              payoff=(clip.get("payoff"), length) if tail else None,
+              aside=(clip["aside"], freeze[0], freeze[0] + freeze[1]) if freeze else None)
 
     n = len(keep)
     if n > 1:
@@ -1367,6 +1420,14 @@ def cmd_cut(args):
         vin, ain = "[src]", "[srca]"
     else:
         src, vin, ain = "", "[0:v]", "[0:a]"
+    if freeze:  # hold the frame at the aside's spot (stream audio silent) while our narrator talks, then carry on
+        fa, fd = freeze
+        src += (f"{vin}fps=30,split[fz0][fz1];[fz0]trim=0:{fa:.3f},setpts=PTS-STARTPTS,"
+                f"tpad=stop_mode=clone:stop_duration={fd:.3f}[fza];[fz1]trim={fa:.3f},setpts=PTS-STARTPTS[fzb];"
+                f"[fza][fzb]concat=n=2:v=1:a=0[fzv];"
+                f"{ain}asplit[fy0][fy1];[fy0]atrim=0:{fa:.3f},asetpts=PTS-STARTPTS,apad=pad_dur={fd:.3f}[fya];"
+                f"[fy1]atrim={fa:.3f},asetpts=PTS-STARTPTS[fyb];[fya][fyb]concat=n=2:v=0:a=1[fyv];")
+        vin, ain = "[fzv]", "[fyv]"
 
     # 9:16: blurred full-frame background + the stream cropped/scaled big in the middle. face34 (default)
     # is a tall 3:4 crop that follows the streamer's face and fills three quarters of the screen.
@@ -1383,7 +1444,8 @@ def cmd_cut(args):
     fg += f",scale={fw}:{fh}"
     if not plain:
         lo, hi = tuner.BEATS.get(recipe["beat"], (1.5, 2.5))
-        z = zoom_expr(zoom_beats(words, cuts, lo, hi, recipe["caption_words"]), length, punch=recipe["punch"])
+        beat_cuts = cuts + ([freeze[0], freeze[0] + freeze[1]] if freeze else [])  # punch in on the pause, out on resume
+        z = zoom_expr(zoom_beats(words, beat_cuts, lo, hi, recipe["caption_words"]), length, punch=recipe["punch"])
         fg += f",scale=w='2*trunc({fw}*({z})/2)':h='2*trunc({fh}*({z})/2)':eval=frame,crop={fw}:{fh}"
     vf = (src + f"{vin}split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,gblur=sigma=40,"
           f"eq=brightness=-0.12[bg];[b]{fg}[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,"
@@ -1407,7 +1469,7 @@ def cmd_cut(args):
         af += "[s]" + "".join(f"[vo{i}]" for i in range(1, len(voices) + 1)) + \
               f"amix=inputs={len(voices) + 1}:duration=first:normalize=0[aud]"
         cmd += ["-filter_complex", vf + ";" + af, "-map", "[v]", "-map", "[aud]"]
-    elif n > 1 and has_audio:
+    elif (n > 1 or freeze) and has_audio:
         cmd += ["-filter_complex", vf, "-map", "[v]", "-map", ain]
     else:
         cmd += ["-filter_complex", vf, "-map", "[v]", "-map", "0:a?"]
@@ -1418,7 +1480,8 @@ def cmd_cut(args):
     meta = base.with_suffix(".txt")
     meta.write_text(f"TITLE\n{clip['title']}\n\nDESCRIPTION\n{clip['description']}\n\nPOST AT\n{clip['post_local']} "
                     f"({clip['post_utc']} UTC)\n" + (f"\nSPEECH\n{speech}\n" if speech is not None else "") +
-                    f"\nVOICES\n{len(voices)}\n" + (f"\nTRANSCRIPT\n{''.join(w['word'] for w in words).strip()}\n" if words else ""), encoding="utf-8")
+                    f"\nVOICES\n{len(voices)}\n" +
+                    (f"\nPAUSE-AND-EXPLAIN\n{freeze[0]:.1f}s, {freeze[1]:.1f}s: {clip['aside']}\n" if freeze else "") + (f"\nTRANSCRIPT\n{''.join(w['word'] for w in words).strip()}\n" if words else ""), encoding="utf-8")
     print(f"Done. Video: {out}\nTitle/description: {meta}")
     return out
 

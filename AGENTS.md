@@ -14,7 +14,8 @@ Codex or any paid service is needed for the daily run.
 
 YouTube's Oct 1 2026 Shorts update cuts feed reach for channels that mostly re-upload other creators' footage. It
 names template edits and voice-over that only describes the screen as adding nothing. Every Short must carry a real
-take of our own: context the viewer lacks plus an opinion, a joke or a prediction. The publish gate
+take of our own: context the viewer lacks plus an opinion, a joke or a prediction. Each Short also carries a mid-clip pause-and-explain beat
+(freeze frame + narrator aside, `aside`/`aside_after` in the script) so the commentary runs through the story. The publish gate
 (`originality.py` via `channel_builder.clip_problem`) holds clips that don't. **Do not weaken it to get clips
 posted.** If clips are being held, fix the writer (usually a missing or failing `GEMINI_API_KEY`) or the clip pick.
 
@@ -29,7 +30,7 @@ posted.** If clips are being held, fix the writer (usually a missing or failing 
 | `free_writer.py` | No-model fallback writer. Its narration is template-based, so the gate holds those clips for YouTube |
 | `originality.py` | Reused-content and copyright checks (template narration, stock lines, music, short clips, repeats) |
 | `tuner.py` | A/B tests edit settings (length, zoom, captions) and keeps the winners |
-| `review_agent.py` | Finds what makes our clips spread (feed tests, creators, hooks, titles, length, timing) from YouTube Analytics and `reports/tiktok_stats.csv`, and feeds creator/hour/length weights and make-more/less findings into `reports/builder/state.json` |
+| `review_agent.py` | Finds what makes our clips spread (feed tests, where views come from, creators, hooks, titles, length, timing) from YouTube Analytics and `reports/tiktok_stats.csv`, and feeds creator/hour/length weights and make-more/less findings into `reports/builder/state.json` |
 | `tiktok_upload.py`, `tiktok_caption.py`, `meta_upload.py` | Cross-posting |
 | `sources.py` | Creators we clip, where their footage lives, and `crowd` (saturation penalty) |
 | `agent.py`, `channel_agent.py`, `niches.py` | Trend scan and channel study reports |

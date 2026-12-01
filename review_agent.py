@@ -335,7 +335,7 @@ def metrics(v):
          "avp": a.get("averageViewPercentage"), "avd": a.get("averageViewDuration"),
          "shares": a.get("shares"),
          "stayed": (a["engagedViews"] / a["views"]) if a.get("engagedViews") is not None and a.get("views") else None,
-         "hold_3s": None, "end": None, "feed_share": None, "drop_s": None}
+         "hold_3s": None, "end": None, "feed_share": None, "drop_s": None, "traffic": None}
     curve, secs = v.get("curve") or [], v["seconds"] or 30
     if curve:
         m["hold_3s"] = watch_at(curve, min(3 / secs, 1))
@@ -344,7 +344,38 @@ def metrics(v):
     t = v.get("traffic") or {}
     if sum(t.values()):
         m["feed_share"] = t.get("SHORTS", 0) / sum(t.values())
+        m["traffic"] = {k: round(n / sum(t.values()), 3) for k, n in sorted(t.items(), key=lambda kv: -kv[1]) if n}
     return m
+
+
+TRAFFIC_LABEL = {"SHORTS": "Shorts feed", "YT_SEARCH": "YouTube search", "YT_CHANNEL": "our channel page",
+                 "YT_OTHER_PAGE": "other YouTube pages", "RELATED_VIDEO": "suggested videos", "EXT_URL": "outside links",
+                 "NO_LINK_OTHER": "direct or unknown", "SUBSCRIBER": "subscribers", "PLAYLIST": "playlists",
+                 "NOTIFICATION": "notifications", "HASHTAGS": "hashtag pages", "SOUND_PAGE": "sound pages",
+                 "END_SCREEN": "end screens", "SHORTS_CONTENT_LINKS": "related-video links in Shorts"}
+
+
+def traffic_section(settled):
+    """Where the views on our tested clips came from. Nov 2026: our winners got 80-90% of their views outside the
+    Shorts feed, so knowing whether that's search (people looking the moment up) or something else decides whether
+    titles should chase search terms or feed hooks."""
+    rows = [(v, m) for v, m in settled if m.get("traffic") and m["views"] >= TESTED_VIEWS]
+    if not rows:
+        return []
+    total = defaultdict(float)
+    for v, m in rows:
+        for k, x in m["traffic"].items():
+            total[k] += x * m["views"]
+    views = sum(total.values()) or 1
+    L = ["## Where views come from", "",
+         f"- Across {len(rows)} tested clips: " + ", ".join(
+             f"{TRAFFIC_LABEL.get(k, k.lower().replace('_', ' '))} {n / views:.0%}"
+             for k, n in sorted(total.items(), key=lambda kv: -kv[1])[:5])]
+    search = total.get("YT_SEARCH", 0) / views
+    if search >= 0.25:
+        L.append("- Search brings a big share: people look these moments up, so titles that name the event, guest or "
+                 "game in the words people search keep paying off after the feed stops.")
+    return L + [""]
 
 
 def drop_second(curve, secs):
@@ -893,7 +924,10 @@ def clip_lines(v, m, d, r, typical):
         nums.append(f"{m['stayed']:.0%} stayed past the swipe")
     if m["drop_s"] is not None:
         nums.append(f"biggest drop at {m['drop_s']:.0f}s")
-    if m["feed_share"] is not None:
+    if m["traffic"]:
+        nums.append("views from " + ", ".join(f"{TRAFFIC_LABEL.get(k, k.lower().replace('_', ' '))} {x:.0%}"
+                                               for k, x in list(m["traffic"].items())[:3]))
+    elif m["feed_share"] is not None:
         nums.append(f"{m['feed_share']:.0%} from the Shorts feed")
     if m["shares"]:
         nums.append(f"{m['shares']:.0f} share{'s' if m['shares'] != 1 else ''}")
@@ -968,6 +1002,7 @@ def write_report(out_dir, data, vids, ms, diags, typical, findings, weeks, tt, l
         L.append("- No tested clip has swipe data yet" + ("." if data["analytics"] else ": run `python review_agent.py auth`."))
     L.append("")
 
+    L += traffic_section(settled)
     L += ["## Clips worth a look", ""]
     ranked = sorted([(v, m, d) for v, m, d in zip(vids, ms, diags) if v["privacy"] == "public" and v["age_h"] >= SETTLED_H
                      and m["views"] >= TESTED_VIEWS], key=lambda x: -x[1]["views"])
