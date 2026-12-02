@@ -1,0 +1,345 @@
+[
+ {
+  "id": 1,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2945860555",
+  "video_title": "Who's outside?",
+  "url": "https://www.twitch.tv/videos/2945860555?t=1h20m3s",
+  "moment": "1:20:03",
+  "start": 4797,
+  "end": 4827,
+  "rank": 18.89,
+  "signal": "Twitch clip, 3,220 views (112/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Who's outside?"
+  ],
+  "stream_age_h": 28.6,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 0.2,
+   "study": 0.25,
+   "analytics": 0.76,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.2,
+    "why": "CaseOh clips pull 167,117 views/hour this week, down 20% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.76,
+    "why": "CaseOh clips spread 1.8x our typical clip; has a spoken premise (bet/question/challenge); stream is 29h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 112/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At Who's Outside? 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-02T09:03:14Z",
+  "council_why": "TheBurntPeanut at 2:07:59 of 'Legendary play!!!!' has a high trend score and a clear, engaging premise, making it likely to attract views.",
+  "post_utc": "2026-12-02 13:00",
+  "post_local": "Wed 08:00 AM ET",
+  "title": "CaseOh Forgets Who He Invited Over Mid Game 😭",
+  "hook": "INVITED A STRANGER OVER MID GAME",
+  "context": "CaseOh plays a horror game about an unexpected visitor.",
+  "take": "He completely panicked over a knocked door before remembering he literally invited the character over five seconds ago.",
+  "summary": "CaseOh plays a horror game where a surprise guest knocks at the door, only to realize he was the one who invited Horikawa over.",
+  "tiktok_caption": "CaseOh completely forgot he invited Horikawa over mid game.",
+  "hashtags": [
+   "#shorts",
+   "#caseoh",
+   "#streamer"
+  ],
+  "tags": [
+   "CaseOh",
+   "CaseOh funny moments",
+   "CaseOh horror game",
+   "CaseOh stream clips",
+   "CaseOh reaction",
+   "Horikawa",
+   "CaseOh game play",
+   "twitch clips"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "CaseOh plays a horror game where a surprise guest knocks at the door, only to realize he was the one who invited Horikawa over.\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2945860555?t=1h20m3s\nGo support CaseOh, all credit to them.\n\n#shorts #caseoh #streamer",
+  "key": "2945860555@160",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "If you cannot keep track of your own story guests mid game, the jump scares are entirely self inflicted.",
+  "aside": "He just let the stranger in before asking who he actually was.",
+  "aside_after": "come on in thanks",
+  "script_source": "transcript",
+  "upload_tags": [
+   "CaseOh",
+   "CaseOh funny moments",
+   "CaseOh horror game",
+   "CaseOh stream clips",
+   "CaseOh reaction",
+   "Horikawa",
+   "CaseOh game play",
+   "twitch clips",
+   "caseoh",
+   "case oh",
+   "shorts"
+  ],
+  "youtube_id": "diY1wVX0djk"
+ },
+ {
+  "id": 2,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "EDX3lihPePU",
+  "video_title": "12 HOURS STRAIGHT OF THE NEW RAINBOW SIX SIEGE SEASON",
+  "url": "https://www.youtube.com/watch?v=EDX3lihPePU&t=5439s",
+  "moment": "1:30:39",
+  "start": 5433,
+  "end": 5463,
+  "rank": 66.46,
+  "signal": "chat went 8.4x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "w",
+   "w",
+   "w"
+  ],
+  "stream_age_h": 4.6,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.77,
+   "live": 0.55,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Jynxzi clips pull 47,086 views/hour this week, up 507% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.77,
+    "why": "Jynxzi clips spread 1.8x our typical clip; chat spike moments do 1.4x; no clear premise, may be visual-only; stream is 5h old (fresh)"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 8.4x"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Jynxzi At 12 Hours Straight 🔥\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-02T09:03:14Z",
+  "council_why": "Jynxzi at 1:30:39 of '12 HOURS STRAIGHT OF THE NEW RAINBOW SIX SIEGE SEASON' has a strong chat spike and a fresh stream, which could drive views.",
+  "post_utc": "2026-12-02 17:00",
+  "post_local": "Wed 12:00 PM ET",
+  "title": "Jynxzi Tries The New Siege Season 🏆",
+  "hook": "12 HOUR SIEGE MARATHON CLIMAX",
+  "context": "Jynxzi is deep into a 12-hour Rainbow Six Siege season launch.",
+  "take": "Playing Rainbow Six Siege for twelve hours straight will either break your focus or turn you completely unstoppable.",
+  "summary": "Jynxzi hits a clutch play during his 12-hour stream for the new Rainbow Six Siege season.",
+  "tiktok_caption": "Jynxzi locked in during a 12 hour Rainbow Six Siege marathon.",
+  "hashtags": [
+   "#shorts",
+   "#jynxzi",
+   "#jynxzifunnymoments"
+  ],
+  "tags": [
+   "Jynxzi",
+   "Jynxzi Rainbow Six Siege",
+   "Jynxzi R6",
+   "Jynxzi clutch",
+   "Jynxzi stream",
+   "Rainbow Six Siege",
+   "R6 Siege",
+   "Jynxzi clips"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Jynxzi hits a clutch play during his 12-hour stream for the new Rainbow Six Siege season.\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=EDX3lihPePU&t=5439s\nGo support Jynxzi, all credit to them.\n\n#shorts #jynxzi #jynxzifunnymoments",
+  "key": "EDX3lihPePU@181",
+  "permission": "fan clipping tolerated; check for a Whop campaign",
+  "payoff": "That pull is why Jynxzi stays locked in for marathons despite the chat spam.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "Jynxzi",
+   "Jynxzi Rainbow Six Siege",
+   "Jynxzi R6",
+   "Jynxzi clutch",
+   "Jynxzi stream",
+   "Rainbow Six Siege",
+   "R6 Siege",
+   "Jynxzi clips",
+   "jynxzi",
+   "shorts"
+  ]
+ },
+ {
+  "id": 3,
+  "source": "theburntpeanut",
+  "creator": "TheBurntPeanut",
+  "platform": "twitch",
+  "video_id": "2942763661",
+  "video_title": "red mist!",
+  "url": "https://www.twitch.tv/videos/2942763661?t=3h5m24s",
+  "moment": "3:05:24",
+  "start": 11118,
+  "end": 11148,
+  "rank": 8.99,
+  "signal": "Twitch clip, 1,289 views (13/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "red mist!"
+  ],
+  "stream_age_h": 101.6,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.35,
+   "layout": "face34",
+   "test": "gap"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.34,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Peanut clips pull 6,253 views/hour this week, up 12506% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Peanut"
+   },
+   "analytics": {
+    "score": 0.34,
+    "why": "Peanut clips spread 1.1x our typical clip; no clear premise, may be visual-only; stream is 102h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 13/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Peanut At Red Mist 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-02T09:03:14Z",
+  "council_why": "TheBurntPeanut at 3:05:24 of 'red mist!' has a high trend score and a clear, engaging premise, making it a strong contender for views.",
+  "post_utc": "2026-12-02 10:00",
+  "post_local": "Wed 05:00 AM ET",
+  "title": "Peanut Reacts To Red Mist 😱",
+  "hook": "PEANUT FACES RED MIST",
+  "context": "Peanut comes across an intense red mist moment in game.",
+  "take": "Going into high-stakes gameplay unprepared usually leads to moments that leave streamer audio completely broken.",
+  "summary": "TheBurntPeanut gets caught off guard by the red mist event live on stream.",
+  "tiktok_caption": "Peanut couldn't handle what happened during red mist.",
+  "hashtags": [
+   "#shorts",
+   "#streamer",
+   "#edit"
+  ],
+  "tags": [
+   "TheBurntPeanut",
+   "Peanut stream",
+   "Peanut clips",
+   "Peanut red mist",
+   "red mist",
+   "TheBurntPeanut clips",
+   "twitch highlights",
+   "gaming clips"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "TheBurntPeanut gets caught off guard by the red mist event live on stream.\n\nFull stream by TheBurntPeanut: https://www.twitch.tv/videos/2942763661?t=3h5m24s\nGo support TheBurntPeanut, all credit to them.\n\n#shorts #streamer #edit #theburntpeanut #burntpeanut",
+  "key": "2942763661@370",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Peanut learned the hard way that missing key details in game causes instant panic.",
+  "aside": "Viewers immediately timestamped the exact line that triggered the crash.",
+  "aside_after": "red mist",
+  "script_source": "comments",
+  "upload_tags": [
+   "TheBurntPeanut",
+   "Peanut stream",
+   "Peanut clips",
+   "Peanut red mist",
+   "red mist",
+   "TheBurntPeanut clips",
+   "twitch highlights",
+   "gaming clips",
+   "theburntpeanut",
+   "burnt peanut",
+   "the burnt peanut",
+   "peanut",
+   "shorts"
+  ]
+ }
+]

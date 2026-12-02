@@ -1,0 +1,253 @@
+[
+ {
+  "id": 1,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2945860555",
+  "video_title": "Who's outside?",
+  "url": "https://www.twitch.tv/videos/2945860555?t=1h20m3s",
+  "moment": "1:20:03",
+  "start": 4797,
+  "end": 4827,
+  "rank": 18.89,
+  "signal": "Twitch clip, 3,220 views (112/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Who's outside?"
+  ],
+  "stream_age_h": 28.6,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 0.2,
+   "study": 0.25,
+   "analytics": 0.76,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.2,
+    "why": "CaseOh clips pull 167,117 views/hour this week, down 20% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.76,
+    "why": "CaseOh clips spread 1.8x our typical clip; has a spoken premise (bet/question/challenge); stream is 29h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 112/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At Who's Outside? 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-02T09:03:14Z",
+  "council_why": "TheBurntPeanut at 2:07:59 of 'Legendary play!!!!' has a high trend score and a clear, engaging premise, making it likely to attract views.",
+  "post_utc": "2026-12-02 13:00",
+  "post_local": "Wed 08:00 AM ET",
+  "title": "CaseOh Who's outside 🤯",
+  "hook": "WHO'S OUTSIDE",
+  "context": "CaseOh live, Who's outside?",
+  "take": "CaseOh really thought this was a good idea.",
+  "summary": "CaseOh live: Who's outside?",
+  "tiktok_caption": "CaseOh in Who's outside?.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "CaseOh live, Who's outside?\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2945860555?t=1h20m3s\nGo support CaseOh, all credit to them.\n\n#caseoh #shorts #ishowspeed #edit #kaicenat",
+  "key": "2945860555@160",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 2,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "EDX3lihPePU",
+  "video_title": "12 HOURS STRAIGHT OF THE NEW RAINBOW SIX SIEGE SEASON",
+  "url": "https://www.youtube.com/watch?v=EDX3lihPePU&t=5439s",
+  "moment": "1:30:39",
+  "start": 5433,
+  "end": 5463,
+  "rank": 66.46,
+  "signal": "chat went 8.4x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "w",
+   "w",
+   "w"
+  ],
+  "stream_age_h": 4.6,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.77,
+   "live": 0.55,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Jynxzi clips pull 47,086 views/hour this week, up 507% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.77,
+    "why": "Jynxzi clips spread 1.8x our typical clip; chat spike moments do 1.4x; no clear premise, may be visual-only; stream is 5h old (fresh)"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 8.4x"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Jynxzi At 12 Hours Straight 🔥\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-02T09:03:14Z",
+  "council_why": "Jynxzi at 1:30:39 of '12 HOURS STRAIGHT OF THE NEW RAINBOW SIX SIEGE SEASON' has a strong chat spike and a fresh stream, which could drive views.",
+  "post_utc": "2026-12-02 17:00",
+  "post_local": "Wed 12:00 PM ET",
+  "title": "Jynxzi w 🤯",
+  "hook": "W",
+  "context": "Jynxzi live, 12 HOURS STRAIGHT OF THE NEW RAINBOW SIX SIEGE SEASON",
+  "take": "Jynxzi really thought this was a good idea.",
+  "summary": "Jynxzi live: 12 HOURS STRAIGHT OF THE NEW RAINBOW SIX SIEGE SEASON",
+  "tiktok_caption": "Jynxzi in 12 HOURS STRAIGHT OF THE NEW RAINBOW SIX SIEGE SEASON.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Jynxzi live, 12 HOURS STRAIGHT OF THE NEW RAINBOW SIX SIEGE SEASON\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=EDX3lihPePU&t=5439s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #shorts #ishowspeed #edit #kaicenat",
+  "key": "EDX3lihPePU@181",
+  "permission": "fan clipping tolerated; check for a Whop campaign"
+ },
+ {
+  "id": 3,
+  "source": "theburntpeanut",
+  "creator": "TheBurntPeanut",
+  "platform": "twitch",
+  "video_id": "2942763661",
+  "video_title": "red mist!",
+  "url": "https://www.twitch.tv/videos/2942763661?t=3h5m24s",
+  "moment": "3:05:24",
+  "start": 11118,
+  "end": 11148,
+  "rank": 8.99,
+  "signal": "Twitch clip, 1,289 views (13/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "red mist!"
+  ],
+  "stream_age_h": 101.6,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.35,
+   "layout": "face34",
+   "test": "gap"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.34,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Peanut clips pull 6,253 views/hour this week, up 12506% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Peanut"
+   },
+   "analytics": {
+    "score": 0.34,
+    "why": "Peanut clips spread 1.1x our typical clip; no clear premise, may be visual-only; stream is 102h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 13/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Peanut At Red Mist 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-02T09:03:14Z",
+  "council_why": "TheBurntPeanut at 3:05:24 of 'red mist!' has a high trend score and a clear, engaging premise, making it a strong contender for views.",
+  "post_utc": "2026-12-02 10:00",
+  "post_local": "Wed 05:00 AM ET",
+  "title": "Peanut red mist 🤯",
+  "hook": "RED MIST",
+  "context": "TheBurntPeanut live, red mist!",
+  "take": "Keep your eyes on Peanut right here.",
+  "summary": "TheBurntPeanut live: red mist!",
+  "tiktok_caption": "Peanut in red mist!.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "TheBurntPeanut live, red mist!\n\nFull stream by TheBurntPeanut: https://www.twitch.tv/videos/2942763661?t=3h5m24s\nGo support TheBurntPeanut, all credit to them.\n\n#theburntpeanut #burntpeanut #shorts #ishowspeed #edit #kaicenat",
+  "key": "2942763661@370",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ }
+]

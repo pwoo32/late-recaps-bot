@@ -1,0 +1,294 @@
+{
+ "study_run": "channels_streamer_2026-12-02_0902",
+ "median_seconds": 30,
+ "length": [
+  {
+   "bucket": "0-15s",
+   "videos": 49,
+   "channels": 5,
+   "median_views": 792303,
+   "median_lift": 0.93
+  },
+  {
+   "bucket": "15-30s",
+   "videos": 205,
+   "channels": 10,
+   "median_views": 1091811,
+   "median_lift": 1.05
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 185,
+   "channels": 10,
+   "median_views": 1163334,
+   "median_lift": 1.0
+  },
+  {
+   "bucket": "45-60s",
+   "videos": 52,
+   "channels": 4,
+   "median_views": 3750068,
+   "median_lift": 0.97
+  }
+ ],
+ "cadence_median": 1.2,
+ "cadence_p75": 2.355,
+ "top_hours": [
+  [
+   4,
+   5.367634288929113
+  ],
+  [
+   13,
+   2.1096193580178606
+  ],
+  [
+   6,
+   1.9663520689939817
+  ],
+  [
+   14,
+   1.7886614769935147
+  ]
+ ],
+ "hashtags": [
+  [
+   "#shorts",
+   125
+  ],
+  [
+   "#ishowspeed",
+   103
+  ],
+  [
+   "#edit",
+   95
+  ],
+  [
+   "#kaicenat",
+   59
+  ],
+  [
+   "#jynxzi",
+   51
+  ],
+  [
+   "#jynxzifunnymoments",
+   50
+  ],
+  [
+   "#rakai",
+   42
+  ],
+  [
+   "#gta6",
+   33
+  ],
+  [
+   "#ray",
+   31
+  ],
+  [
+   "#streamer",
+   27
+  ],
+  [
+   "#usa",
+   26
+  ],
+  [
+   "#fortnite",
+   13
+  ]
+ ],
+ "hooks": [
+  [
+   "kai tried to",
+   2
+  ],
+  [
+   "they laughed at",
+   2
+  ],
+  [
+   "jynxzi reacts to",
+   2
+  ]
+ ],
+ "title_chars": 37,
+ "title_cmp": {
+  "emoji": [
+   0.9,
+   0.84
+  ],
+  "question": [
+   0.01,
+   0.04
+  ],
+  "exclaim": [
+   0.24,
+   0.26
+  ],
+  "number": [
+   0.14,
+   0.12
+  ],
+  "quote": [
+   0.05,
+   0.08
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.0
+  ]
+ },
+ "sources": [
+  [
+   "speed",
+   43
+  ],
+  [
+   "kai cenat",
+   31
+  ],
+  [
+   "ishowspeed",
+   30
+  ],
+  [
+   "perfect",
+   5
+  ]
+ ],
+ "winners": [
+  {
+   "title": "She Was Waiting For This Day\ud83e\udd76\ud83d\ude02",
+   "views": 21442664,
+   "lift": 323.6,
+   "seconds": 47,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Jeffy Knows Ball Fr\ud83d\ude02\ud83d\ude02",
+   "views": 20454078,
+   "lift": 308.7,
+   "seconds": 23,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "iShowSpeed's Most Expensive Gift Ever\u2764\ufe0f\u200d\ud83e\ude79\u2764\ufe0f\u200d\ud83e\ude79",
+   "views": 15508718,
+   "lift": 234.0,
+   "seconds": 51,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Gave The Gift To The Right Person\u2764\ufe0f\u200d\ud83e\ude79\u2764\ufe0f\u200d\ud83e\ude79",
+   "views": 14097543,
+   "lift": 212.8,
+   "seconds": 56,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Kai Turned Into Michael Jackson \ud83e\udd23\ud83d\udcc0",
+   "views": 19885787,
+   "lift": 171.9,
+   "seconds": 27,
+   "channel": "CelebStream"
+  },
+  {
+   "title": "iShowSpeed Spread Love Even After All That\ud83d\udcaf\u2764\ufe0f\u200d\ud83e\ude79",
+   "views": 10219226,
+   "lift": 154.2,
+   "seconds": 46,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Bro Can't Hide from Chat\ud83d\ude02\ud83d\ude02",
+   "views": 8343970,
+   "lift": 125.9,
+   "seconds": 26,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "iShowSpeed Got \"5 Star Skill Moves\"\ud83d\udc80\ud83d\ude2d",
+   "views": 7149493,
+   "lift": 107.9,
+   "seconds": 24,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Rakai Forget Tota Is From BRAZIL \ud83c\udde7\ud83c\uddf7\ud83e\udd76",
+   "views": 11829293,
+   "lift": 102.3,
+   "seconds": 35,
+   "channel": "CelebStream"
+  },
+  {
+   "title": "Henry a Real One For That\ud83d\udc96\ud83d\udcaf",
+   "views": 6501903,
+   "lift": 98.1,
+   "seconds": 42,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Fanum Forgot Ray Had Been In The Taiwanese Military \ud83d\udc80\ud83e\udd76",
+   "views": 8375030,
+   "lift": 72.4,
+   "seconds": 32,
+   "channel": "CelebStream"
+  },
+  {
+   "title": "Tota, Rakai and Ray Are Too Good \u26bd\ud83c\udfc0\ud83c\udfc8",
+   "views": 5237733,
+   "lift": 45.3,
+   "seconds": 25,
+   "channel": "CelebStream"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "Nexxo Recaps",
+   "age_months": 10.7,
+   "median_views": 3803094,
+   "views_30d": 33304138,
+   "uploads_per_day": 0.74
+  },
+  {
+   "name": "\u26a1\ufe0fUNIKPLUG\u26a1\ufe0f",
+   "age_months": 5.6,
+   "median_views": 26790,
+   "views_30d": 26712899,
+   "uploads_per_day": 0.81
+  },
+  {
+   "name": "Stream Rush",
+   "age_months": 6.7,
+   "median_views": 52873,
+   "views_30d": 21862764,
+   "uploads_per_day": 0.87
+  },
+  {
+   "name": "MouseCenat",
+   "age_months": 3.1,
+   "median_views": 34722,
+   "views_30d": 17272848,
+   "uploads_per_day": 0.6
+  },
+  {
+   "name": "Official Gonta ",
+   "age_months": 0.3,
+   "median_views": 757088,
+   "views_30d": 10234247,
+   "uploads_per_day": 0.89
+  },
+  {
+   "name": "Insomnia Clipz",
+   "age_months": 5.5,
+   "median_views": 3582,
+   "views_30d": 8536059,
+   "uploads_per_day": 0.87
+  }
+ ],
+ "benchmark_median_views": 30756
+}
