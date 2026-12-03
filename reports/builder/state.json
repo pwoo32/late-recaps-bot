@@ -2,21 +2,22 @@
  "source_weight": {
   "jynxzi": 2.99,
   "kai_cenat": 0.31,
-  "ishowspeed": 1.03,
-  "stableronaldo": 0.77,
+  "ishowspeed": 1.02,
+  "stableronaldo": 0.76,
   "caseoh": 2.99,
-  "xqc": 1.3
+  "xqc": 1.58
  },
  "slot_weight": {
-  "2": 1.02,
-  "21": 0.34,
-  "8": 1.02,
-  "4": 0.39,
-  "22": 1.44,
+  "2": 1.01,
+  "21": 0.32,
+  "8": 1.01,
+  "4": 0.43,
+  "22": 1.46,
   "17": 2.99,
   "6": 2.99,
   "1": 0.31,
-  "5": 1.53
+  "5": 1.52,
+  "13": 1.8
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -189,7 +190,10 @@
   "2944963551@243",
   "2945860555@160",
   "EDX3lihPePU@181",
-  "2942763661@370"
+  "2942763661@370",
+  "nOi0TmZw6uM@7",
+  "2946779841@93",
+  "clip_01M8QFKD0TMFWWY0K4NG2NW25F@0"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -3218,6 +3222,92 @@
     "script": 0.35,
     "audience": 0.5
    }
+  },
+  "nOi0TmZw6uM@7": {
+   "title": "Speed Announces Dream Comeback \ud83c\udf89",
+   "source": "ishowspeed",
+   "post_utc": "2026-12-03 14:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 0.84,
+    "study": 1.0,
+    "analytics": 0.68,
+    "live": 0.34,
+    "script": 1.0,
+    "audience": 0.5
+   },
+   "video_id": "1R7QD2800g8",
+   "words": [
+    "announcement",
+    "announces",
+    "back",
+    "changes",
+    "childhood",
+    "comeback",
+    "dream",
+    "giving",
+    "huge",
+    "life",
+    "massive",
+    "niche",
+    "past",
+    "pikachu",
+    "proud",
+    "reference",
+    "revealed"
+   ]
+  },
+  "2946779841@93": {
+   "title": "CaseOh Reacts to HES ALIVE Mystery \ud83d\ude31",
+   "source": "caseoh",
+   "post_utc": "2026-12-03 22:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 2,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "caption_words"
+   },
+   "council": {
+    "trend": 0.22,
+    "study": 0.25,
+    "analytics": 0.74,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "clip_01M8QFKD0TMFWWY0K4NG2NW25F@0": {
+   "title": "N3on: \"Fousey Dumps Bottle of Water on N3on\" \ud83d\ude31",
+   "source": "n3on",
+   "post_utc": "2026-12-03 17:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.35,
+    "layout": "face34",
+    "test": "gap"
+   },
+   "council": {
+    "trend": 0.87,
+    "study": 0.25,
+    "analytics": 0.29,
+    "live": 0.1,
+    "script": 0.6,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -3399,14 +3489,19 @@
  },
  "own_results": [
   {
+   "title": "CaseOh Forgets Who He Invited Over Mid Game \ud83d\ude2d",
+   "views": 9,
+   "lift": 4.5
+  },
+  {
    "title": "Jynxzi Reacts To Unexpected GTA Footage \ud83d\ude2d",
-   "views": 21,
-   "lift": 10.5
+   "views": 26,
+   "lift": 13.0
   },
   {
    "title": "xQc Calls Out Nick Eh 30 Over News Drama \ud83d\ude2d",
-   "views": 7,
-   "lift": 3.5
+   "views": 8,
+   "lift": 4.0
   },
   {
    "title": "Lacy Regrets Buying A $38 Drone \ud83d\ude2d",
@@ -3425,8 +3520,8 @@
   },
   {
    "title": "Speed Listens To The 2011 Jupiter Incident \ud83d\ude2d",
-   "views": 148,
-   "lift": 74.0
+   "views": 149,
+   "lift": 74.5
   },
   {
    "title": "Speed Asks Usain Bolt If He Can Go Pro \ud83c\udfc3\u26a1",
@@ -3465,8 +3560,8 @@
   },
   {
    "title": "Dinah Starts The Stream Laughing Uncontrollably \ud83d\ude2d\ud83d\ude02",
-   "views": 7,
-   "lift": 3.5
+   "views": 8,
+   "lift": 4.0
   },
   {
    "title": "CaseOh Get Jump Scared Mid Game \ud83d\ude2d",
@@ -3542,11 +3637,6 @@
    "title": "Speed And Derek Jeter Can't Believe It \ud83d\udd25",
    "views": 20,
    "lift": 10.0
-  },
-  {
-   "title": "Kai Cenat Is Left Speechless At Was Shook From Ai \ud83d\ude31",
-   "views": 1,
-   "lift": 0.5
   }
  ],
  "tiktok": {
@@ -3564,8 +3654,6 @@
   }
  },
  "chat_spikes": {
-  "hmfQoGeKkMw": [],
-  "YqdjrrYR_VQ": [],
   "2H3Dq2N0mv8": [],
   "Kush1FqnhbU": [],
   "uGSJvEfax_c": [
@@ -4888,7 +4976,9 @@
      "L vaper"
     ]
    }
-  ]
+  ],
+  "nOi0TmZw6uM": [],
+  "abL_jautDYI": []
  },
  "edit": {
   "stats": {

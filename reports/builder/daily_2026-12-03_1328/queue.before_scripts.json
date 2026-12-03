@@ -1,0 +1,253 @@
+[
+ {
+  "id": 1,
+  "source": "ishowspeed",
+  "creator": "IShowSpeed",
+  "platform": "youtube",
+  "video_id": "nOi0TmZw6uM",
+  "video_title": "HUGE ANNOUNCEMENT.",
+  "url": "https://www.youtube.com/watch?v=nOi0TmZw6uM&t=235s",
+  "moment": "3:55",
+  "start": 229,
+  "end": 259,
+  "rank": 20.1,
+  "signal": "8 timestamp comments, 25 likes",
+  "signals": [
+   "comments"
+  ],
+  "quotes": [
+   "Speed is back to the past was giving me childhood",
+   "that pikachu in the back",
+   "Proud of you!!!! ( Niche reference )"
+  ],
+  "stream_age_h": 21.0,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 0.84,
+   "study": 1.0,
+   "analytics": 0.68,
+   "live": 0.34,
+   "script": 1.0,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.84,
+    "why": "Speed clips pull 1,268,465 views/hour this week, up 19% since the last scan; matches what's viral now: jupiter"
+   },
+   "study": {
+    "score": 1.0,
+    "why": "7 of the top channels' breakout Shorts are Speed clips; Speed is in 77 of their recent titles"
+   },
+   "analytics": {
+    "score": 0.68,
+    "why": "Speed clips spread 1.1x our typical clip; viewer timestamp comments moments do 0.8x; no clear premise, may be visual-only; news people search for (announcement), like our only 50+ view Short; stream is 21h old"
+   },
+   "live": {
+    "score": 0.34,
+    "why": "8 timestamp comments, 25 likes"
+   },
+   "script": {
+    "score": 1.0,
+    "why": "draft title: \"Speed And Jupiter Go Crazy 🔥\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-03T13:28:35Z",
+  "council_why": "Speed's clips are currently the most viral, with a significant increase in views and a strong presence in top channels' Shorts. The clear premise and the high spread rate make it highly likely to get a large number of views.",
+  "post_utc": "2026-12-03 14:00",
+  "post_local": "Thu 09:00 AM ET",
+  "title": "Speed Speed is back to the past was 🤯",
+  "hook": "SPEED IS BACK TO THE PAST WAS GIVING ME ",
+  "context": "IShowSpeed live, HUGE ANNOUNCEMENT.",
+  "take": "This is why chat can't stop clipping Speed.",
+  "summary": "IShowSpeed live: HUGE ANNOUNCEMENT.",
+  "tiktok_caption": "Speed in HUGE ANNOUNCEMENT..",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "IShowSpeed live, HUGE ANNOUNCEMENT.\n\nFull stream by IShowSpeed: https://www.youtube.com/watch?v=nOi0TmZw6uM&t=235s\nGo support IShowSpeed, all credit to them.\n\n#ishowspeed #speed #edit #shorts #kaicenat",
+  "key": "nOi0TmZw6uM@7",
+  "permission": "fan clipping is widespread and tolerated; no official paid program found (Oct 2026)"
+ },
+ {
+  "id": 2,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2946779841",
+  "video_title": "HES ALIVE????",
+  "url": "https://www.twitch.tv/videos/2946779841?t=0h46m36s",
+  "moment": "46:36",
+  "start": 2790,
+  "end": 2820,
+  "rank": 20.38,
+  "signal": "Twitch clip, 3,505 views (104/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "HES ALIVE????"
+  ],
+  "stream_age_h": 33.7,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 0.22,
+   "study": 0.25,
+   "analytics": 0.74,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.22,
+    "why": "CaseOh clips pull 162,726 views/hour this week"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.74,
+    "why": "CaseOh clips spread 1.8x our typical clip; has a spoken premise (bet/question/challenge); stream is 34h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 104/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At HES Alive???? 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-03T13:28:35Z",
+  "council_why": "CaseOh's clip has a clear and engaging premise, and the stream is still relatively fresh, which could drive more views. The high spread rate and the fact that it's not from a top channel make it a strong contender.",
+  "post_utc": "2026-12-03 22:00",
+  "post_local": "Thu 05:00 PM ET",
+  "title": "CaseOh HES ALIVE 🤯",
+  "hook": "HES ALIVE",
+  "context": "CaseOh live, HES ALIVE????",
+  "take": "This is why chat can't stop clipping CaseOh.",
+  "summary": "CaseOh live: HES ALIVE????",
+  "tiktok_caption": "CaseOh in HES ALIVE????.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "CaseOh live, HES ALIVE????\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2946779841?t=0h46m36s\nGo support CaseOh, all credit to them.\n\n#caseoh #ishowspeed #edit #shorts #kaicenat",
+  "key": "2946779841@93",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 3,
+  "source": "n3on",
+  "creator": "N3on",
+  "platform": "kick_clip",
+  "video_id": "clip_01M8QFKD0TMFWWY0K4NG2NW25F",
+  "video_title": "Fousey dumps bottle of water on N3ON",
+  "url": "https://kick.com/n3on/clips/clip_01M8QFKD0TMFWWY0K4NG2NW25F",
+  "moment": "0:00",
+  "start": 0,
+  "end": 35,
+  "rank": 7.28,
+  "signal": "Twitch clip, 209 views (3/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Fousey dumps bottle of water on N3ON"
+  ],
+  "stream_age_h": 61.1,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.35,
+   "layout": "face34",
+   "test": "gap"
+  },
+  "council": {
+   "trend": 0.87,
+   "study": 0.25,
+   "analytics": 0.29,
+   "live": 0.1,
+   "script": 0.6,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.87,
+    "why": "N3on clips pull 2,431 views/hour this week, up 359% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with N3on"
+   },
+   "analytics": {
+    "score": 0.29,
+    "why": "N3on clips spread 0.7x our typical clip; no clear premise, may be visual-only; stream is 61h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 3/h"
+   },
+   "script": {
+    "score": 0.6,
+    "why": "draft title: \"N3on: \"Fousey Dumps Bottle of Water on N3on\" 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-03T13:28:35Z",
+  "council_why": "N3on's clip, while not from a top channel, has a clear and relatable premise, and the high spread rate suggests it could perform well. The fact that it's from a creator with a growing presence also adds to its potential.",
+  "post_utc": "2026-12-03 17:00",
+  "post_local": "Thu 12:00 PM ET",
+  "title": "N3on Fousey dumps bottle of water o 🤯",
+  "hook": "FOUSEY DUMPS BOTTLE OF WATER ON N3ON",
+  "context": "N3on live, Fousey dumps bottle of water on N3ON",
+  "take": "This is why chat can't stop clipping N3on.",
+  "summary": "N3on live: Fousey dumps bottle of water on N3ON",
+  "tiktok_caption": "N3on in Fousey dumps bottle of water on N3ON.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "N3on live, Fousey dumps bottle of water on N3ON\n\nFull stream by N3on: https://kick.com/n3on/clips/clip_01M8QFKD0TMFWWY0K4NG2NW25F\nGo support N3on, all credit to them.\n\n#n3on #ishowspeed #edit #shorts #kaicenat",
+  "key": "clip_01M8QFKD0TMFWWY0K4NG2NW25F@0",
+  "permission": "official paid clipping program via his Discord (creatordb.app, 2026)"
+ }
+]
