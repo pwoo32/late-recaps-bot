@@ -1,0 +1,3359 @@
+{
+ "channel": {
+  "id": "UCbK9EejOk5UVzI_l8F3f8kA",
+  "title": "Late Recaps",
+  "subs": 1,
+  "views": 706,
+  "videos": 67
+ },
+ "typical_views": 2.9864515223801846,
+ "feed_tests": [
+  {
+   "from": "2026-11-24T13:27:53.352446+00:00",
+   "to": "2026-12-01T13:27:53.352446+00:00",
+   "n": 7,
+   "tested": 3,
+   "views": 229,
+   "best": "Speed Listens To The 2011 Jupiter Incident 😭",
+   "best_views": 149
+  },
+  {
+   "from": "2026-11-17T13:27:53.352446+00:00",
+   "to": "2026-11-24T13:27:53.352446+00:00",
+   "n": 7,
+   "tested": 1,
+   "views": 117,
+   "best": "Jynxzi Raids AngryGingers After Ending His GTA 6 Stream 😭",
+   "best_views": 102
+  },
+  {
+   "from": "2026-11-10T13:27:53.352446+00:00",
+   "to": "2026-11-17T13:27:53.352446+00:00",
+   "n": 5,
+   "tested": 2,
+   "views": 85,
+   "best": "Jynxzi Wins Gamer Of The Year At The Streamer Awards 🏆🔥",
+   "best_views": 57
+  }
+ ],
+ "findings": [
+  {
+   "factor": "creator",
+   "value": "Jynxzi",
+   "n": 16,
+   "platform": "YouTube",
+   "tested": 7,
+   "views": 7.4687672990734235,
+   "stayed": 0.4102410913431586,
+   "stayed_n": 14,
+   "mult": 1.8861022431600651,
+   "best": "Jynxzi Raids AngryGingers After Ending His GTA 6 Stream 😭"
+  },
+  {
+   "factor": "creator",
+   "value": "CaseOh",
+   "n": 2,
+   "platform": "YouTube",
+   "tested": 2,
+   "views": 16.4928556845359,
+   "stayed": 0.5477941176470589,
+   "stayed_n": 2,
+   "mult": 1.8067983713804094,
+   "best": "CaseOh: \"Crazy Viewer\" 😭"
+  },
+  {
+   "factor": "creator",
+   "value": "Dinah",
+   "n": 1,
+   "platform": "YouTube",
+   "tested": 0,
+   "views": 8.000000000000002,
+   "stayed": 0.42857142857142855,
+   "stayed_n": 1,
+   "mult": 1.2257841617299783,
+   "best": "Dinah Starts The Stream Laughing Uncontrollably 😭😂"
+  },
+  {
+   "factor": "creator",
+   "value": "TheBurntPeanut",
+   "n": 1,
+   "platform": "YouTube",
+   "tested": 0,
+   "views": 5.0,
+   "stayed": 0.4,
+   "stayed_n": 1,
+   "mult": 1.1076210245324225,
+   "best": "Peanut Finds Out If Lucia Got In 🚪👀"
+  },
+  {
+   "factor": "creator",
+   "value": "IShowSpeed",
+   "n": 21,
+   "platform": "YouTube",
+   "tested": 5,
+   "views": 3.2965971349511745,
+   "stayed": 0.5143199034202495,
+   "stayed_n": 17,
+   "mult": 1.0677531932567366,
+   "best": "Speed Listens To The 2011 Jupiter Incident 😭"
+  },
+  {
+   "factor": "creator",
+   "value": "Stable Ronaldo",
+   "n": 4,
+   "platform": "YouTube",
+   "tested": 1,
+   "views": 2.281818034911291,
+   "stayed": 0.41666666666666663,
+   "stayed_n": 2,
+   "mult": 0.8948088926828417,
+   "best": "Ronaldo: \"Laiys. Says Word\" 😱"
+  },
+  {
+   "factor": "creator",
+   "value": "xQc",
+   "n": 2,
+   "platform": "YouTube",
+   "tested": 0,
+   "views": 2.0,
+   "stayed": 1.0,
+   "stayed_n": 1,
+   "mult": 0.8925116773853686,
+   "best": "xQc Calls Out Nick Eh 30 Over News Drama 😭"
+  },
+  {
+   "factor": "creator",
+   "value": "Adin Ross",
+   "n": 1,
+   "platform": "YouTube",
+   "tested": 0,
+   "views": 1.0,
+   "stayed": 1.0,
+   "stayed_n": 1,
+   "mult": 0.8416099806177126,
+   "best": "Adin Watches YK Osiris Hang On Against Deshae 😭🥊"
+  },
+  {
+   "factor": "creator",
+   "value": "Lacy",
+   "n": 1,
+   "platform": "YouTube",
+   "tested": 0,
+   "views": 0.0,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 0.7077068157431827,
+   "best": "Lacy Regrets Buying A $38 Drone 😭"
+  },
+  {
+   "factor": "creator",
+   "value": "N3on",
+   "n": 1,
+   "platform": "YouTube",
+   "tested": 0,
+   "views": 0.0,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 0.7077068157431827,
+   "best": "N3on: \"Face Each Other?\" 🔥"
+  },
+  {
+   "factor": "creator",
+   "value": "Kai Cenat",
+   "n": 13,
+   "platform": "YouTube",
+   "tested": 0,
+   "views": 0.4656419399149174,
+   "stayed": 0.4333333333333333,
+   "stayed_n": 5,
+   "mult": 0.4435280947736404,
+   "best": "Kai Cenat Can't Believe Pooh Shiesty Bro Snapping 🧐😭"
+  },
+  {
+   "factor": "found by",
+   "value": "Twitch clip",
+   "n": 14,
+   "platform": "YouTube",
+   "tested": 5,
+   "views": 5.887244982418591,
+   "stayed": 0.44366363770388534,
+   "stayed_n": 11,
+   "mult": 1.56875277453417,
+   "best": "Jynxzi Wins Gamer Of The Year At The Streamer Awards 🏆🔥"
+  },
+  {
+   "factor": "found by",
+   "value": "chat spike",
+   "n": 13,
+   "platform": "YouTube",
+   "tested": 5,
+   "views": 4.569971774857443,
+   "stayed": 0.3282112882881883,
+   "stayed_n": 9,
+   "mult": 1.3122876363093887,
+   "best": "Jynxzi Raids AngryGingers After Ending His GTA 6 Stream 😭"
+  },
+  {
+   "factor": "found by",
+   "value": "viewer timestamp comments",
+   "n": 35,
+   "platform": "YouTube",
+   "tested": 5,
+   "views": 1.9431090365856423,
+   "stayed": 0.5656988204782322,
+   "stayed_n": 24,
+   "mult": 0.7561771675171826,
+   "best": "Speed Listens To The 2011 Jupiter Incident 😭"
+  },
+  {
+   "factor": "found by",
+   "value": "Kick clip",
+   "n": 1,
+   "platform": "YouTube",
+   "tested": 0,
+   "views": 0.0,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 0.7077068157431827,
+   "best": "xQc Can't Believe He Pulled This Off At X Presses Lang 🔥"
+  },
+  {
+   "factor": "stream age at post",
+   "value": "over 48h",
+   "n": 17,
+   "platform": "YouTube",
+   "tested": 3,
+   "views": 3.413198530222986,
+   "stayed": 0.4015625,
+   "stayed_n": 16,
+   "mult": 1.0902897545308894,
+   "best": "Jynxzi Reacts To Unexpected GTA Footage 😭"
+  },
+  {
+   "factor": "stream age at post",
+   "value": "12-48h",
+   "n": 31,
+   "platform": "YouTube",
+   "tested": 9,
+   "views": 2.9157680593880517,
+   "stayed": 0.5507507693337167,
+   "stayed_n": 19,
+   "mult": 0.9838208424292393,
+   "best": "Speed Listens To The 2011 Jupiter Incident 😭"
+  },
+  {
+   "factor": "stream age at post",
+   "value": "under 12h",
+   "n": 15,
+   "platform": "YouTube",
+   "tested": 3,
+   "views": 2.686273913346422,
+   "stayed": 0.5024120759414877,
+   "stayed_n": 9,
+   "mult": 0.9368446832240899,
+   "best": "Jynxzi Raids AngryGingers After Ending His GTA 6 Stream 😭"
+  },
+  {
+   "factor": "hook",
+   "value": "says what happens",
+   "n": 28,
+   "platform": "YouTube",
+   "tested": 8,
+   "views": 4.333880489478375,
+   "stayed": 0.48355772370588823,
+   "stayed_n": 21,
+   "mult": 1.3008254925709293,
+   "best": "Speed Listens To The 2011 Jupiter Incident 😭"
+  },
+  {
+   "factor": "hook",
+   "value": "stake or challenge",
+   "n": 8,
+   "platform": "YouTube",
+   "tested": 1,
+   "views": 2.7314306536014445,
+   "stayed": 0.52046783625731,
+   "stayed_n": 6,
+   "mult": 0.9530576925529963,
+   "best": "Jynxzi Wins Gamer Of The Year At The Streamer Awards 🏆🔥"
+  },
+  {
+   "factor": "hook",
+   "value": "question",
+   "n": 20,
+   "platform": "YouTube",
+   "tested": 4,
+   "views": 2.157440496708967,
+   "stayed": 0.5116332750108842,
+   "stayed_n": 14,
+   "mult": 0.8164984799750704,
+   "best": "Jynxzi: \"What Is It?\" 🔥"
+  },
+  {
+   "factor": "hook",
+   "value": "generic tease (WAIT FOR IT...)",
+   "n": 7,
+   "platform": "YouTube",
+   "tested": 2,
+   "views": 1.6113283077736558,
+   "stayed": 0.3235294117647059,
+   "stayed_n": 3,
+   "mult": 0.7436909432790743,
+   "best": "Jynxzi Didn't See This Coming At Biggest Announcement Ever 😱"
+  },
+  {
+   "factor": "title",
+   "value": "quote title (Creator: \"line\")",
+   "n": 6,
+   "platform": "YouTube",
+   "tested": 3,
+   "views": 7.3299375629464745,
+   "stayed": 0.3253004427577483,
+   "stayed_n": 5,
+   "mult": 1.634444479694351,
+   "best": "Jynxzi: \"What Is It?\" 🔥"
+  },
+  {
+   "factor": "title",
+   "value": "says what happens",
+   "n": 46,
+   "platform": "YouTube",
+   "tested": 10,
+   "views": 3.076423692162839,
+   "stayed": 0.5389233662734929,
+   "stayed_n": 33,
+   "mult": 1.0211731595125042,
+   "best": "Speed Listens To The 2011 Jupiter Incident 😭"
+  },
+  {
+   "factor": "title",
+   "value": "stock reaction (Goes Crazy, Can't Believe...)",
+   "n": 11,
+   "platform": "YouTube",
+   "tested": 2,
+   "views": 1.4292781235894156,
+   "stayed": 0.3333333333333333,
+   "stayed_n": 6,
+   "mult": 0.677619025062649,
+   "best": "Jynxzi Didn't See This Coming At Biggest Announcement Ever 😱"
+  },
+  {
+   "factor": "length",
+   "value": "31-45s",
+   "n": 14,
+   "platform": "YouTube",
+   "tested": 3,
+   "views": 4.462932657070521,
+   "stayed": 0.519637886449032,
+   "stayed_n": 10,
+   "mult": 1.2962573663553638,
+   "best": "Speed Listens To The 2011 Jupiter Incident 😭"
+  },
+  {
+   "factor": "length",
+   "value": "20-30s",
+   "n": 22,
+   "platform": "YouTube",
+   "tested": 7,
+   "views": 3.7025822367191212,
+   "stayed": 0.32276790172775394,
+   "stayed_n": 17,
+   "mult": 1.1564847822790356,
+   "best": "Jynxzi Wins Gamer Of The Year At The Streamer Awards 🏆🔥"
+  },
+  {
+   "factor": "length",
+   "value": "under 20s",
+   "n": 4,
+   "platform": "YouTube",
+   "tested": 1,
+   "views": 2.6628415014847064,
+   "stayed": 0.4019607843137255,
+   "stayed_n": 2,
+   "mult": 0.9527731460803237,
+   "best": "CaseOh: \"Crazy Viewer\" 😭"
+  },
+  {
+   "factor": "length",
+   "value": "over 45s",
+   "n": 23,
+   "platform": "YouTube",
+   "tested": 4,
+   "views": 1.8513932091409995,
+   "stayed": 0.661574569221628,
+   "stayed_n": 15,
+   "mult": 0.7434683326472679,
+   "best": "Jynxzi Explains Why Hearing Wins In Rainbow Six 🎧"
+  },
+  {
+   "factor": "post time",
+   "value": "morning (6am-noon ET)",
+   "n": 2,
+   "platform": "YouTube",
+   "tested": 1,
+   "views": 10.31370849898476,
+   "stayed": 0.3279569892473118,
+   "stayed_n": 2,
+   "mult": 1.5177750139092274,
+   "best": "Jynxzi: \"What Is It?\" 🔥"
+  },
+  {
+   "factor": "post time",
+   "value": "late night (10pm-6am ET)",
+   "n": 31,
+   "platform": "YouTube",
+   "tested": 7,
+   "views": 2.9548680185740825,
+   "stayed": 0.5109119405337893,
+   "stayed_n": 21,
+   "mult": 0.9927738194475477,
+   "best": "Jynxzi Raids AngryGingers After Ending His GTA 6 Stream 😭"
+  },
+  {
+   "factor": "post time",
+   "value": "evening (5-10pm ET)",
+   "n": 23,
+   "platform": "YouTube",
+   "tested": 5,
+   "views": 2.88732665607062,
+   "stayed": 0.44095752098848073,
+   "stayed_n": 16,
+   "mult": 0.9779717999445804,
+   "best": "Speed Listens To The 2011 Jupiter Incident 😭"
+  },
+  {
+   "factor": "post time",
+   "value": "afternoon (noon-5pm ET)",
+   "n": 7,
+   "platform": "YouTube",
+   "tested": 2,
+   "views": 2.3295218070729695,
+   "stayed": 0.5941176470588235,
+   "stayed_n": 5,
+   "mult": 0.8815699206881036,
+   "best": "Speed And Derek Jeter Can't Believe It 🔥"
+  },
+  {
+   "factor": "creator",
+   "value": "Kai Cenat",
+   "n": 5,
+   "platform": "TikTok",
+   "tested": 5,
+   "views": 224.5796661169756,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 2.688398981862583,
+   "best": "Kai Cenat Tells A Guest He's A Rose Boy 🌹😭"
+  },
+  {
+   "factor": "creator",
+   "value": "Jynxzi",
+   "n": 11,
+   "platform": "TikTok",
+   "tested": 8,
+   "views": 80.8419645109074,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 1.563025931950449,
+   "best": "Jynxzi Wins Gamer Of The Year At The Streamer Awards 🏆🔥"
+  },
+  {
+   "factor": "creator",
+   "value": "IShowSpeed",
+   "n": 8,
+   "platform": "TikTok",
+   "tested": 6,
+   "views": 48.45998260062569,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 1.0482583691265894,
+   "best": "Speed Takes A Family Photo At His Movie Premiere 📸"
+  },
+  {
+   "factor": "creator",
+   "value": "Stable Ronaldo",
+   "n": 3,
+   "platform": "TikTok",
+   "tested": 1,
+   "views": 15.09449292765462,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 0.5892283744391364,
+   "best": "Ronaldo: \"Laiys. Says Word\" 😱"
+  },
+  {
+   "factor": "creator",
+   "value": "CaseOh",
+   "n": 1,
+   "platform": "TikTok",
+   "tested": 0,
+   "views": 0.0,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 0.3832414737076155,
+   "best": "CaseOh: \"Over Here\" 😱"
+  },
+  {
+   "factor": "creator",
+   "value": "xQc",
+   "n": 1,
+   "platform": "TikTok",
+   "tested": 0,
+   "views": 0.0,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 0.3832414737076155,
+   "best": "xQc Calls Out Nick Eh 30 Over News Drama 😭"
+  },
+  {
+   "factor": "creator",
+   "value": "Lacy",
+   "n": 1,
+   "platform": "TikTok",
+   "tested": 0,
+   "views": 0.0,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 0.3832414737076155,
+   "best": "Lacy Goes Off 🔥"
+  },
+  {
+   "factor": "found by",
+   "value": "viewer timestamp comments",
+   "n": 15,
+   "platform": "TikTok",
+   "tested": 13,
+   "views": 104.43994947209278,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 1.9834107496545212,
+   "best": "Jynxzi Explains Why Hearing Wins In Rainbow Six 🎧"
+  },
+  {
+   "factor": "found by",
+   "value": "Twitch clip",
+   "n": 9,
+   "platform": "TikTok",
+   "tested": 4,
+   "views": 20.213180820261996,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 0.5563804353438867,
+   "best": "Ronaldo: \"Laiys. Says Word\" 😱"
+  },
+  {
+   "factor": "found by",
+   "value": "chat spike",
+   "n": 6,
+   "platform": "TikTok",
+   "tested": 3,
+   "views": 18.192356667336945,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 0.5554933633410969,
+   "best": "Jynxzi: \"What Is It?\" 🔥"
+  },
+  {
+   "factor": "stream age at post",
+   "value": "over 48h",
+   "n": 2,
+   "platform": "TikTok",
+   "tested": 2,
+   "views": 304.97385509222835,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 2.1273048478443672,
+   "best": "Kai Cenat Can't Believe Chat Failed Again 😭"
+  },
+  {
+   "factor": "stream age at post",
+   "value": "12-48h",
+   "n": 24,
+   "platform": "TikTok",
+   "tested": 17,
+   "views": 57.801876851842295,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 1.2353940520473903,
+   "best": "Ronaldo: \"Laiys. Says Word\" 😱"
+  },
+  {
+   "factor": "stream age at post",
+   "value": "under 12h",
+   "n": 4,
+   "platform": "TikTok",
+   "tested": 1,
+   "views": 3.331473541335987,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 0.2580649096474976,
+   "best": "Jynxzi: \"Chat What's My Kd?\" 🔥"
+  },
+  {
+   "factor": "hook",
+   "value": "question",
+   "n": 14,
+   "platform": "TikTok",
+   "tested": 12,
+   "views": 134.37814153618262,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 2.4171429675383176,
+   "best": "Ronaldo: \"Laiys. Says Word\" 😱"
+  },
+  {
+   "factor": "hook",
+   "value": "stake or challenge",
+   "n": 4,
+   "platform": "TikTok",
+   "tested": 2,
+   "views": 28.56104279573873,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 0.7733007513582031,
+   "best": "Jynxzi Wins Gamer Of The Year At The Streamer Awards 🏆🔥"
+  },
+  {
+   "factor": "hook",
+   "value": "says what happens",
+   "n": 9,
+   "platform": "TikTok",
+   "tested": 5,
+   "views": 26.526163392616056,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 0.6764360847838914,
+   "best": "Jynxzi Explains Why Hearing Wins In Rainbow Six 🎧"
+  },
+  {
+   "factor": "hook",
+   "value": "generic tease (WAIT FOR IT...)",
+   "n": 3,
+   "platform": "TikTok",
+   "tested": 1,
+   "views": 1.7144176165949063,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 0.24198215254167774,
+   "best": "Speed At Revealing MY NEW Fortnite 😱"
+  },
+  {
+   "factor": "title",
+   "value": "says what happens",
+   "n": 20,
+   "platform": "TikTok",
+   "tested": 16,
+   "views": 80.27118256420623,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 1.6293827627698976,
+   "best": "Jynxzi Wins Gamer Of The Year At The Streamer Awards 🏆🔥"
+  },
+  {
+   "factor": "title",
+   "value": "quote title (Creator: \"line\")",
+   "n": 8,
+   "platform": "TikTok",
+   "tested": 4,
+   "views": 24.90782008382247,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 0.6549880344307695,
+   "best": "Ronaldo: \"Laiys. Says Word\" 😱"
+  },
+  {
+   "factor": "title",
+   "value": "stock reaction (Goes Crazy, Can't Believe...)",
+   "n": 2,
+   "platform": "TikTok",
+   "tested": 0,
+   "views": 0.7320508075688772,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 0.2685222350461833,
+   "best": "Speed Gets Emotional With Callie ❤️"
+  },
+  {
+   "factor": "length",
+   "value": "over 45s",
+   "n": 12,
+   "platform": "TikTok",
+   "tested": 12,
+   "views": 237.2073043031317,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 3.704043380874173,
+   "best": "Jynxzi Explains Why Hearing Wins In Rainbow Six 🎧"
+  },
+  {
+   "factor": "length",
+   "value": "31-45s",
+   "n": 1,
+   "platform": "TikTok",
+   "tested": 1,
+   "views": 2138.000000000001,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 2.606304762812831,
+   "best": "Jynxzi Wins Gamer Of The Year At The Streamer Awards 🏆🔥"
+  },
+  {
+   "factor": "length",
+   "value": "under 20s",
+   "n": 1,
+   "platform": "TikTok",
+   "tested": 1,
+   "views": 301.0,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 1.5976227538335495,
+   "best": "Jynxzi: \"Evan Burger\" 😱"
+  },
+  {
+   "factor": "length",
+   "value": "20-30s",
+   "n": 16,
+   "platform": "TikTok",
+   "tested": 6,
+   "views": 8.508266041785214,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 0.26340516017632326,
+   "best": "Ronaldo: \"Laiys. Says Word\" 😱"
+  },
+  {
+   "factor": "post time",
+   "value": "morning (6am-noon ET)",
+   "n": 1,
+   "platform": "TikTok",
+   "tested": 1,
+   "views": 457.00000000000017,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 1.772918905048361,
+   "best": "Jynxzi: \"What Is It?\" 🔥"
+  },
+  {
+   "factor": "post time",
+   "value": "evening (5-10pm ET)",
+   "n": 12,
+   "platform": "TikTok",
+   "tested": 9,
+   "views": 67.64811029645375,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 1.3690360183739172,
+   "best": "Jynxzi Wins Gamer Of The Year At The Streamer Awards 🏆🔥"
+  },
+  {
+   "factor": "post time",
+   "value": "late night (10pm-6am ET)",
+   "n": 14,
+   "platform": "TikTok",
+   "tested": 10,
+   "views": 62.96181913911981,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 1.3035818848426521,
+   "best": "Ronaldo: \"Laiys. Says Word\" 😱"
+  },
+  {
+   "factor": "post time",
+   "value": "afternoon (noon-5pm ET)",
+   "n": 3,
+   "platform": "TikTok",
+   "tested": 0,
+   "views": 0.0,
+   "stayed": null,
+   "stayed_n": 0,
+   "mult": 0.14687402716958498,
+   "best": "Ronaldo: \"Jynxzi Just Exposed Me\" 💀😭"
+  }
+ ],
+ "steer": {
+  "source_score": {
+   "jynxzi": 1.89,
+   "xqc": 0.89,
+   "lacy": 0.71,
+   "theburntpeanut": 1.11,
+   "ishowspeed": 1.07,
+   "stableronaldo": 0.89,
+   "twitch_dinah": 1.23,
+   "caseoh": 1.81,
+   "kai_cenat": 0.5,
+   "n3on": 0.71,
+   "adin_ross": 0.84
+  },
+  "hour_score": {
+   "6": 1.96,
+   "4": 0.74,
+   "22": 1.51,
+   "8": 1.06,
+   "5": 1.01,
+   "1": 0.63,
+   "18": 0.66,
+   "17": 1.09,
+   "21": 0.87,
+   "2": 0.62
+  },
+  "length_hint": 35,
+  "levers": {
+   "found by": {
+    "Twitch clip": 1.57,
+    "chat spike": 1.31,
+    "viewer timestamp comments": 0.76
+   },
+   "stream age at post": {
+    "over 48h": 1.09,
+    "12-48h": 0.98,
+    "under 12h": 0.94
+   }
+  },
+  "make_more": [
+   "Jynxzi (creator): 16 clips, 7 got a real feed test, typically 7 views, 1.9x our typical clip, 41% stayed past the swipe",
+   "quote title (Creator: \"line\") (title): 6 clips, 3 got a real feed test, typically 7 views, 1.6x our typical clip, 33% stayed past the swipe",
+   "Twitch clip (found by): 14 clips, 5 got a real feed test, typically 6 views, 1.6x our typical clip, 44% stayed past the swipe",
+   "chat spike (found by): 13 clips, 5 got a real feed test, typically 5 views, 1.3x our typical clip, 33% stayed past the swipe",
+   "says what happens (hook): 28 clips, 8 got a real feed test, typically 4 views, 1.3x our typical clip, 48% stayed past the swipe",
+   "31-45s (length): 14 clips, 3 got a real feed test, typically 4 views, 1.3x our typical clip, 52% stayed past the swipe",
+   "over 45s (length): 12 clips, typically 237 views, 3.7x our typical TikTok clip (on TikTok)",
+   "Kai Cenat (creator): 5 clips, typically 225 views, 2.7x our typical TikTok clip (on TikTok)",
+   "question (hook): 14 clips, typically 134 views, 2.4x our typical TikTok clip (on TikTok)",
+   "viewer timestamp comments (found by): 15 clips, typically 104 views, 2.0x our typical TikTok clip (on TikTok)",
+   "says what happens (title): 20 clips, typically 80 views, 1.6x our typical TikTok clip (on TikTok)",
+   "Jynxzi (creator): 11 clips, typically 81 views, 1.6x our typical TikTok clip (on TikTok)",
+   "evening (5-10pm ET) (post time): 12 clips, typically 68 views, 1.4x our typical TikTok clip (on TikTok)",
+   "late night (10pm-6am ET) (post time): 14 clips, typically 63 views, 1.3x our typical TikTok clip (on TikTok)"
+  ],
+  "make_less": [
+   "Kai Cenat (creator): 13 clips, 0 got a real feed test, typically 0 views, 0.4x our typical clip, 43% stayed past the swipe",
+   "stock reaction (Goes Crazy, Can't Believe...) (title): 11 clips, 2 got a real feed test, typically 1 views, 0.7x our typical clip, 33% stayed past the swipe",
+   "over 45s (length): 23 clips, 4 got a real feed test, typically 2 views, 0.7x our typical clip, 66% stayed past the swipe",
+   "generic tease (WAIT FOR IT...) (hook): 7 clips, 2 got a real feed test, typically 2 views, 0.7x our typical clip, 32% stayed past the swipe",
+   "viewer timestamp comments (found by): 35 clips, 5 got a real feed test, typically 2 views, 0.8x our typical clip, 57% stayed past the swipe",
+   "afternoon (noon-5pm ET) (post time): 3 clips, typically 0 views, 0.1x our typical TikTok clip (on TikTok)",
+   "generic tease (WAIT FOR IT...) (hook): 3 clips, typically 2 views, 0.2x our typical TikTok clip (on TikTok)",
+   "under 12h (stream age at post): 4 clips, typically 3 views, 0.3x our typical TikTok clip (on TikTok)",
+   "20-30s (length): 16 clips, typically 9 views, 0.3x our typical TikTok clip (on TikTok)",
+   "chat spike (found by): 6 clips, typically 18 views, 0.6x our typical TikTok clip (on TikTok)",
+   "Twitch clip (found by): 9 clips, typically 20 views, 0.6x our typical TikTok clip (on TikTok)",
+   "Stable Ronaldo (creator): 3 clips, typically 15 views, 0.6x our typical TikTok clip (on TikTok)",
+   "quote title (Creator: \"line\") (title): 8 clips, typically 25 views, 0.7x our typical TikTok clip (on TikTok)",
+   "says what happens (hook): 9 clips, typically 27 views, 0.7x our typical TikTok clip (on TikTok)",
+   "stake or challenge (hook): 4 clips, typically 29 views, 0.8x our typical TikTok clip (on TikTok)"
+  ]
+ },
+ "clips": [
+  {
+   "id": "diY1wVX0djk",
+   "title": "CaseOh Forgets Who He Invited Over Mid Game 😭",
+   "age_h": 24.5,
+   "privacy": "public",
+   "seconds": 38,
+   "source": "caseoh",
+   "features": {
+    "creator": "CaseOh",
+    "title": "says what happens",
+    "length": "31-45s",
+    "post time": "morning (6am-noon ET)",
+    "hook": "says what happens",
+    "stream age at post": "12-48h",
+    "found by": "Twitch clip"
+   },
+   "views": 9,
+   "vph": 0.3680901313889992,
+   "like_rate": 0.0,
+   "avp": null,
+   "avd": null,
+   "shares": null,
+   "stayed": null,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": null,
+   "drop_s": null,
+   "traffic": null,
+   "findings": []
+  },
+  {
+   "id": "NE4zrgEbR5Q",
+   "title": "Jynxzi Reacts To Unexpected GTA Footage 😭",
+   "age_h": 55.5,
+   "privacy": "public",
+   "seconds": 29,
+   "source": "jynxzi",
+   "features": {
+    "creator": "Jynxzi",
+    "title": "says what happens",
+    "length": "20-30s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "says what happens",
+    "stream age at post": "over 48h",
+    "found by": "Twitch clip"
+   },
+   "views": 26,
+   "vph": 0.46886759321808474,
+   "like_rate": 0.0,
+   "avp": 106.47999999999999,
+   "avd": 30,
+   "shares": 0,
+   "stayed": 0.3333333333333333,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "hook",
+     "text": "Only 33% stayed past the swipe. Open on the reaction or the stake, not the setup, and make the hook promise the payoff."
+    },
+    {
+     "kind": "good",
+     "text": "106% average view: keep this length and pacing."
+    },
+    {
+     "kind": "reach",
+     "text": "Only 0% of its views came from the Shorts feed, so the feed tried it and stopped. Watch the swipe rate on the next clips like it."
+    },
+    {
+     "kind": "good",
+     "text": "7x our typical clip: make more like this."
+    }
+   ]
+  },
+  {
+   "id": "eU-EwbsaCuQ",
+   "title": "xQc Calls Out Nick Eh 30 Over News Drama 😭",
+   "age_h": 57.5,
+   "privacy": "public",
+   "seconds": 33,
+   "source": "xqc",
+   "features": {
+    "creator": "xQc",
+    "title": "says what happens",
+    "length": "31-45s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "stake or challenge",
+    "stream age at post": "under 12h",
+    "found by": "Twitch clip"
+   },
+   "views": 8,
+   "vph": 0.1392259964570567,
+   "like_rate": 0.0,
+   "avp": 33.64,
+   "avd": 11,
+   "shares": 0,
+   "stayed": 1.0,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (8 views in 2 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "ONRKeb6Jrro",
+   "title": "Lacy Regrets Buying A $38 Drone 😭",
+   "age_h": 81.5,
+   "privacy": "public",
+   "seconds": 28,
+   "source": "lacy",
+   "features": {
+    "creator": "Lacy",
+    "title": "says what happens",
+    "length": "20-30s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "question",
+    "stream age at post": "12-48h",
+    "found by": "Twitch clip"
+   },
+   "views": 0,
+   "vph": 0.0,
+   "like_rate": null,
+   "avp": null,
+   "avd": null,
+   "shares": null,
+   "stayed": null,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": null,
+   "drop_s": null,
+   "traffic": null,
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (0 views in 3 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "-PJJ2ooNzEk",
+   "title": "Peanut Finds Out If Lucia Got In 🚪👀",
+   "age_h": 111.5,
+   "privacy": "public",
+   "seconds": 35,
+   "source": "theburntpeanut",
+   "features": {
+    "creator": "TheBurntPeanut",
+    "title": "says what happens",
+    "length": "31-45s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "question",
+    "stream age at post": "over 48h",
+    "found by": "Twitch clip"
+   },
+   "views": 5,
+   "vph": 0.044862505423212504,
+   "like_rate": 0.0,
+   "avp": 73.23,
+   "avd": 25,
+   "shares": 0,
+   "stayed": 0.4,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (5 views in 5 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "qzOjXSuxUy8",
+   "title": "Jynxzi Tries Double Flanking In Legends Division 😭",
+   "age_h": 135.5,
+   "privacy": "public",
+   "seconds": 34,
+   "source": "jynxzi",
+   "features": {
+    "creator": "Jynxzi",
+    "title": "says what happens",
+    "length": "31-45s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "says what happens",
+    "stream age at post": "12-48h",
+    "found by": "chat spike"
+   },
+   "views": 38,
+   "vph": 0.28054119528969684,
+   "like_rate": 0.0,
+   "avp": 49.66,
+   "avd": 16,
+   "shares": 0,
+   "stayed": 0.34210526315789475,
+   "hold_3s": 1.0769,
+   "end": 0.3846,
+   "feed_share": 0.15789473684210525,
+   "drop_s": 2.4,
+   "traffic": {
+    "YT_SEARCH": 0.842,
+    "SHORTS": 0.158
+   },
+   "findings": [
+    {
+     "kind": "hook",
+     "text": "Only 34% stayed past the swipe; the biggest drop is at 2s. Open on the reaction or the stake, not the setup, and make the hook promise the payoff."
+    },
+    {
+     "kind": "length",
+     "text": "Watched 50% on average: trim dead air and end on the punchline."
+    },
+    {
+     "kind": "reach",
+     "text": "Only 16% of its views came from the Shorts feed, so the feed tried it and stopped. Watch the swipe rate on the next clips like it."
+    },
+    {
+     "kind": "good",
+     "text": "10x our typical clip: make more like this."
+    }
+   ]
+  },
+  {
+   "id": "-7KL9oBjx9E",
+   "title": "Speed Listens To The 2011 Jupiter Incident 😭",
+   "age_h": 157.5,
+   "privacy": "public",
+   "seconds": 37,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "says what happens",
+    "length": "31-45s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "says what happens",
+    "stream age at post": "12-48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 149,
+   "vph": 0.9463022520647815,
+   "like_rate": 0.013422818791946308,
+   "avp": 57.85,
+   "avd": 21,
+   "shares": 0,
+   "stayed": 0.4864864864864865,
+   "hold_3s": 0.9856999999999999,
+   "end": 0.3,
+   "feed_share": 0.1554054054054054,
+   "drop_s": 2.2,
+   "traffic": {
+    "YT_SEARCH": 0.824,
+    "SHORTS": 0.155,
+    "YT_OTHER_PAGE": 0.014,
+    "EXT_URL": 0.007
+   },
+   "findings": [
+    {
+     "kind": "hook",
+     "text": "Only 49% stayed past the swipe; the biggest drop is at 2s. Open on the reaction or the stake, not the setup, and make the hook promise the payoff."
+    },
+    {
+     "kind": "length",
+     "text": "Watched 58% on average: trim dead air and end on the punchline."
+    },
+    {
+     "kind": "reach",
+     "text": "Only 16% of its views came from the Shorts feed, so the feed tried it and stopped. Watch the swipe rate on the next clips like it."
+    },
+    {
+     "kind": "good",
+     "text": "38x our typical clip: make more like this."
+    }
+   ]
+  },
+  {
+   "id": "5uGaBQK6cLE",
+   "title": "Speed Asks Usain Bolt If He Can Go Pro 🏃⚡",
+   "age_h": 191.5,
+   "privacy": "public",
+   "seconds": 46,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "morning (6am-noon ET)",
+    "hook": "question",
+    "stream age at post": "over 48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 3,
+   "vph": 0.01566984405279533,
+   "like_rate": 0.0,
+   "avp": 6.800000000000001,
+   "avd": 3,
+   "shares": 0,
+   "stayed": 0.3333333333333333,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (3 views in 8 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "4w3kpLYuzLs",
+   "title": "Speed Crashes GTA 6 Before Saving 😭",
+   "age_h": 221.5,
+   "privacy": "public",
+   "seconds": 30,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "says what happens",
+    "length": "20-30s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "says what happens",
+    "stream age at post": "over 48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 2,
+   "vph": 0.009031158402607696,
+   "like_rate": 0.0,
+   "avp": 0,
+   "avd": 0,
+   "shares": 0,
+   "stayed": 0.0,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (2 views in 9 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "LIGWXAzP5-8",
+   "title": "Jynxzi Raids AngryGingers After Ending His GTA 6 Stream 😭",
+   "age_h": 223.5,
+   "privacy": "public",
+   "seconds": 33,
+   "source": "jynxzi",
+   "features": {
+    "creator": "Jynxzi",
+    "title": "says what happens",
+    "length": "31-45s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "says what happens",
+    "stream age at post": "under 12h",
+    "found by": "chat spike"
+   },
+   "views": 102,
+   "vph": 0.45647686990108727,
+   "like_rate": 0.0,
+   "avp": 48.44,
+   "avd": 15,
+   "shares": 0,
+   "stayed": 0.37254901960784315,
+   "hold_3s": 1.0263,
+   "end": 0.18420000000000003,
+   "feed_share": 0.09803921568627451,
+   "drop_s": 26.4,
+   "traffic": {
+    "YT_SEARCH": 0.902,
+    "SHORTS": 0.098
+   },
+   "findings": [
+    {
+     "kind": "hook",
+     "text": "Only 37% stayed past the swipe; the biggest drop is at 26s. Open on the reaction or the stake, not the setup, and make the hook promise the payoff."
+    },
+    {
+     "kind": "length",
+     "text": "Watched 48% on average: trim dead air and end on the punchline."
+    },
+    {
+     "kind": "reach",
+     "text": "Only 10% of its views came from the Shorts feed, so the feed tried it and stopped. Watch the swipe rate on the next clips like it."
+    },
+    {
+     "kind": "good",
+     "text": "26x our typical clip: make more like this."
+    }
+   ]
+  },
+  {
+   "id": "THLyzo4ljyU",
+   "title": "Speed Overwrites His 98% GTA 6 Save File 💀😭",
+   "age_h": 255.5,
+   "privacy": "public",
+   "seconds": 32,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "says what happens",
+    "length": "31-45s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "stake or challenge",
+    "stream age at post": "12-48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 2,
+   "vph": 0.007829057575544566,
+   "like_rate": 0.0,
+   "avp": 97.19,
+   "avd": 31,
+   "shares": 0,
+   "stayed": 0.5,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (2 views in 11 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "Y_GVl1ZZRwg",
+   "title": "Speed Finishes GTA 6 After 52 Hours Awake 😭",
+   "age_h": 272.5,
+   "privacy": "public",
+   "seconds": 33,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "says what happens",
+    "length": "31-45s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "stake or challenge",
+    "stream age at post": "12-48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 3,
+   "vph": 0.011010993542061389,
+   "like_rate": 0.0,
+   "avp": 8.39,
+   "avd": 2,
+   "shares": 0,
+   "stayed": 0.6666666666666666,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (3 views in 11 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "UPjA5ZOmJB4",
+   "title": "Speed Reacts To Bag In GTA 6 😭",
+   "age_h": 296.5,
+   "privacy": "public",
+   "seconds": 31,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "says what happens",
+    "length": "31-45s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "stake or challenge",
+    "stream age at post": "under 12h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 0,
+   "vph": 0.0,
+   "like_rate": null,
+   "avp": null,
+   "avd": null,
+   "shares": null,
+   "stayed": null,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": null,
+   "drop_s": null,
+   "traffic": null,
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (0 views in 12 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "Cl8ZNmNqzpk",
+   "title": "Ronaldo Has An Instant Reaction On Stream 😭",
+   "age_h": 324.5,
+   "privacy": "public",
+   "seconds": 35,
+   "source": "stableronaldo",
+   "features": {
+    "creator": "Stable Ronaldo",
+    "title": "says what happens",
+    "length": "31-45s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "says what happens",
+    "stream age at post": "12-48h",
+    "found by": "Twitch clip"
+   },
+   "views": 0,
+   "vph": 0.0,
+   "like_rate": null,
+   "avp": null,
+   "avd": null,
+   "shares": null,
+   "stayed": null,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": null,
+   "drop_s": null,
+   "traffic": null,
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (0 views in 14 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "gS8kyRfLsQ0",
+   "title": "Dinah Starts The Stream Laughing Uncontrollably 😭😂",
+   "age_h": 341.5,
+   "privacy": "public",
+   "seconds": 31,
+   "source": "twitch_dinah",
+   "features": {
+    "creator": "Dinah",
+    "title": "says what happens",
+    "length": "31-45s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "says what happens",
+    "stream age at post": "under 12h",
+    "found by": "Twitch clip"
+   },
+   "views": 8,
+   "vph": 0.023428959722162558,
+   "like_rate": 0.0,
+   "avp": 76.07,
+   "avd": 23,
+   "shares": 0,
+   "stayed": 0.42857142857142855,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "EXT_URL": 0.857,
+    "YT_SEARCH": 0.143
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (8 views in 14 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "sjENCYgL-j0",
+   "title": "CaseOh Get Jump Scared Mid Game 😭",
+   "age_h": 392.5,
+   "privacy": "public",
+   "seconds": 22,
+   "source": "caseoh",
+   "features": {
+    "creator": "CaseOh",
+    "title": "says what happens",
+    "length": "20-30s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "says what happens",
+    "stream age at post": "over 48h",
+    "found by": "Twitch clip"
+   },
+   "views": 16,
+   "vph": 0.04076941166939237,
+   "like_rate": 0.0625,
+   "avp": 54.620000000000005,
+   "avd": 12,
+   "shares": 0,
+   "stayed": 0.625,
+   "hold_3s": 1,
+   "end": 0.3,
+   "feed_share": 0.25,
+   "drop_s": 5.5,
+   "traffic": {
+    "YT_SEARCH": 0.688,
+    "SHORTS": 0.25,
+    "PLAYLIST": 0.062
+   },
+   "findings": [
+    {
+     "kind": "length",
+     "text": "Most viewers leave at 6s of 22s: end the clip there or move the payoff earlier."
+    },
+    {
+     "kind": "length",
+     "text": "Watched 55% on average: trim dead air and end on the punchline."
+    },
+    {
+     "kind": "reach",
+     "text": "Only 25% of its views came from the Shorts feed, so the feed tried it and stopped. Watch the swipe rate on the next clips like it."
+    },
+    {
+     "kind": "good",
+     "text": "4x our typical clip: make more like this."
+    }
+   ]
+  },
+  {
+   "id": "bRLS8bfwXqk",
+   "title": "Ronaldo Locks In During Exterminauts Interview 💀",
+   "age_h": 427.1,
+   "privacy": "public",
+   "seconds": 21,
+   "source": "stableronaldo",
+   "features": {
+    "creator": "Stable Ronaldo",
+    "title": "says what happens",
+    "length": "20-30s",
+    "post time": "afternoon (noon-5pm ET)",
+    "hook": "says what happens",
+    "stream age at post": "12-48h",
+    "found by": "Twitch clip"
+   },
+   "views": 0,
+   "vph": 0.0,
+   "like_rate": null,
+   "avp": null,
+   "avd": null,
+   "shares": null,
+   "stayed": null,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": null,
+   "drop_s": null,
+   "traffic": null,
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (0 views in 18 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "lyjYSkcZGzE",
+   "title": "Ronaldo Watches His Smooth Emily Interview 😭",
+   "age_h": 444.5,
+   "privacy": "public",
+   "seconds": 20,
+   "source": "stableronaldo",
+   "features": {
+    "creator": "Stable Ronaldo",
+    "title": "says what happens",
+    "length": "20-30s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "says what happens",
+    "stream age at post": "12-48h",
+    "found by": "Twitch clip"
+   },
+   "views": 3,
+   "vph": 0.006749802063176652,
+   "like_rate": 0.0,
+   "avp": 1.05,
+   "avd": 0,
+   "shares": 0,
+   "stayed": 0.3333333333333333,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (3 views in 19 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "yUTyORTf7GE",
+   "title": "Jynxzi Wins Gamer Of The Year At The Streamer Awards 🏆🔥",
+   "age_h": 471.5,
+   "privacy": "public",
+   "seconds": 29,
+   "source": "jynxzi",
+   "features": {
+    "creator": "Jynxzi",
+    "title": "says what happens",
+    "length": "20-30s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "stake or challenge",
+    "stream age at post": "12-48h",
+    "found by": "Twitch clip"
+   },
+   "views": 57,
+   "vph": 0.12090331606460053,
+   "like_rate": 0.0,
+   "avp": 55.59,
+   "avd": 16,
+   "shares": 0,
+   "stayed": 0.45614035087719296,
+   "hold_3s": 0.9231,
+   "end": 0.15380000000000002,
+   "feed_share": 0.17543859649122806,
+   "drop_s": 19.7,
+   "traffic": {
+    "YT_SEARCH": 0.789,
+    "SHORTS": 0.175,
+    "EXT_URL": 0.035
+   },
+   "findings": [
+    {
+     "kind": "hook",
+     "text": "Only 46% stayed past the swipe; the biggest drop is at 20s. Open on the reaction or the stake, not the setup, and make the hook promise the payoff."
+    },
+    {
+     "kind": "length",
+     "text": "Watched 56% on average: trim dead air and end on the punchline."
+    },
+    {
+     "kind": "reach",
+     "text": "Only 18% of its views came from the Shorts feed, so the feed tried it and stopped. Watch the swipe rate on the next clips like it."
+    },
+    {
+     "kind": "good",
+     "text": "15x our typical clip: make more like this."
+    }
+   ]
+  },
+  {
+   "id": "Dy8Y7By6jpI",
+   "title": "Jynxzi: \"Evan Burger\" 😱",
+   "age_h": 487.5,
+   "privacy": "public",
+   "seconds": 8,
+   "source": "jynxzi",
+   "features": {
+    "creator": "Jynxzi",
+    "title": "quote title (Creator: \"line\")",
+    "length": "under 20s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "says what happens",
+    "stream age at post": "over 48h",
+    "found by": "Twitch clip"
+   },
+   "views": 9,
+   "vph": 0.018463338297907268,
+   "like_rate": 0.0,
+   "avp": 106.04,
+   "avd": 8,
+   "shares": 0,
+   "stayed": 0.3333333333333333,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (9 views in 20 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "DyyT5L9dkCE",
+   "title": "Kai Cenat Goes Crazy 🔥",
+   "age_h": 557.5,
+   "privacy": "public",
+   "seconds": 12,
+   "source": "kai_cenat",
+   "features": {
+    "creator": "Kai Cenat",
+    "title": "stock reaction (Goes Crazy, Can't Believe...)",
+    "length": "under 20s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "generic tease (WAIT FOR IT...)",
+    "stream age at post": "12-48h",
+    "found by": "chat spike"
+   },
+   "views": 0,
+   "vph": 0.0,
+   "like_rate": null,
+   "avp": null,
+   "avd": null,
+   "shares": null,
+   "stayed": null,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": null,
+   "drop_s": null,
+   "traffic": null,
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (0 views in 23 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "Frwqjuv54FM",
+   "title": "Jynxzi Didn't See This Coming At Biggest Announcement Ever 😱",
+   "age_h": 581.5,
+   "privacy": "public",
+   "seconds": 30,
+   "source": "jynxzi",
+   "features": {
+    "creator": "Jynxzi",
+    "title": "stock reaction (Goes Crazy, Can't Believe...)",
+    "length": "20-30s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "generic tease (WAIT FOR IT...)",
+    "stream age at post": "12-48h",
+    "found by": "chat spike"
+   },
+   "views": 22,
+   "vph": 0.037835866411179184,
+   "like_rate": 0.0,
+   "avp": 40.08,
+   "avd": 12,
+   "shares": 0,
+   "stayed": 0.5,
+   "hold_3s": 1,
+   "end": 0.1818,
+   "feed_share": 0.2727272727272727,
+   "drop_s": 6.6,
+   "traffic": {
+    "YT_SEARCH": 0.727,
+    "SHORTS": 0.273
+   },
+   "findings": [
+    {
+     "kind": "hook",
+     "text": "Only 50% stayed past the swipe; the biggest drop is at 7s. Open on the reaction or the stake, not the setup, and make the hook promise the payoff."
+    },
+    {
+     "kind": "length",
+     "text": "Watched 40% on average: trim dead air and end on the punchline."
+    },
+    {
+     "kind": "reach",
+     "text": "Only 27% of its views came from the Shorts feed, so the feed tried it and stopped. Watch the swipe rate on the next clips like it."
+    },
+    {
+     "kind": "good",
+     "text": "6x our typical clip: make more like this."
+    }
+   ]
+  },
+  {
+   "id": "po5Kgi8PuMI",
+   "title": "Kai Cenat Didn't See This Coming 😱",
+   "age_h": 612.3,
+   "privacy": "public",
+   "seconds": 13,
+   "source": "kai_cenat",
+   "features": {
+    "creator": "Kai Cenat",
+    "title": "stock reaction (Goes Crazy, Can't Believe...)",
+    "length": "under 20s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "generic tease (WAIT FOR IT...)",
+    "stream age at post": "under 12h",
+    "found by": "chat spike"
+   },
+   "views": 0,
+   "vph": 0.0,
+   "like_rate": null,
+   "avp": null,
+   "avd": null,
+   "shares": null,
+   "stayed": null,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": null,
+   "drop_s": null,
+   "traffic": null,
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (0 views in 26 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "UzG-D-_VtH0",
+   "title": "Kai Cenat Goes Crazy 🔥",
+   "age_h": 631.0,
+   "privacy": "public",
+   "seconds": 24,
+   "source": "kai_cenat",
+   "features": {
+    "creator": "Kai Cenat",
+    "title": "stock reaction (Goes Crazy, Can't Believe...)",
+    "length": "20-30s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "generic tease (WAIT FOR IT...)",
+    "stream age at post": "under 12h",
+    "found by": "chat spike"
+   },
+   "views": 0,
+   "vph": 0.0,
+   "like_rate": null,
+   "avp": null,
+   "avd": null,
+   "shares": null,
+   "stayed": null,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": null,
+   "drop_s": null,
+   "traffic": null,
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (0 views in 26 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "GrM3WhdRMxk",
+   "title": "Kai Cenat Can't Believe What Just Happened 😱",
+   "age_h": 637.8,
+   "privacy": "public",
+   "seconds": 21,
+   "source": "kai_cenat",
+   "features": {
+    "creator": "Kai Cenat",
+    "title": "stock reaction (Goes Crazy, Can't Believe...)",
+    "length": "20-30s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "generic tease (WAIT FOR IT...)",
+    "stream age at post": "under 12h",
+    "found by": "chat spike"
+   },
+   "views": 0,
+   "vph": 0.0,
+   "like_rate": null,
+   "avp": null,
+   "avd": null,
+   "shares": null,
+   "stayed": null,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": null,
+   "drop_s": null,
+   "traffic": null,
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (0 views in 27 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "jnTt9Z_Ghhw",
+   "title": "CaseOh: \"Crazy Viewer\" 😭",
+   "age_h": 644.5,
+   "privacy": "public",
+   "seconds": 11,
+   "source": "caseoh",
+   "features": {
+    "creator": "CaseOh",
+    "title": "quote title (Creator: \"line\")",
+    "length": "under 20s",
+    "post time": "afternoon (noon-5pm ET)",
+    "hook": "generic tease (WAIT FOR IT...)",
+    "stream age at post": "under 12h",
+    "found by": "Twitch clip"
+   },
+   "views": 17,
+   "vph": 0.026378890559645395,
+   "like_rate": 0.0,
+   "avp": 69.68,
+   "avd": 7,
+   "shares": 0,
+   "stayed": 0.47058823529411764,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.11764705882352941,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 0.824,
+    "SHORTS": 0.118,
+    "YT_OTHER_PAGE": 0.059
+   },
+   "findings": [
+    {
+     "kind": "hook",
+     "text": "Only 47% stayed past the swipe. Open on the reaction or the stake, not the setup, and make the hook promise the payoff."
+    },
+    {
+     "kind": "reach",
+     "text": "Only 12% of its views came from the Shorts feed, so the feed tried it and stopped. Watch the swipe rate on the next clips like it."
+    },
+    {
+     "kind": "good",
+     "text": "5x our typical clip: make more like this."
+    }
+   ]
+  },
+  {
+   "id": "XrIA9z88oeo",
+   "title": "Ronaldo: \"Laiys. Says Word\" 😱",
+   "age_h": 653.5,
+   "privacy": "public",
+   "seconds": 24,
+   "source": "stableronaldo",
+   "features": {
+    "creator": "Stable Ronaldo",
+    "title": "quote title (Creator: \"line\")",
+    "length": "20-30s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "question",
+    "stream age at post": "12-48h",
+    "found by": "Twitch clip"
+   },
+   "views": 28,
+   "vph": 0.042849219400040994,
+   "like_rate": 0.0,
+   "avp": 70.69,
+   "avd": 16,
+   "shares": 0,
+   "stayed": 0.5,
+   "hold_3s": 1.0714,
+   "end": 0.2857,
+   "feed_share": 0.0,
+   "drop_s": 4.8,
+   "traffic": {
+    "YT_SEARCH": 0.964,
+    "SUBSCRIBER": 0.036
+   },
+   "findings": [
+    {
+     "kind": "hook",
+     "text": "Only 50% stayed past the swipe; the biggest drop is at 5s. Open on the reaction or the stake, not the setup, and make the hook promise the payoff."
+    },
+    {
+     "kind": "reach",
+     "text": "Only 0% of its views came from the Shorts feed, so the feed tried it and stopped. Watch the swipe rate on the next clips like it."
+    },
+    {
+     "kind": "good",
+     "text": "7x our typical clip: make more like this."
+    }
+   ]
+  },
+  {
+   "id": "aMNTMyi6SAs",
+   "title": "xQc Can't Believe He Pulled This Off At X Presses Lang 🔥",
+   "age_h": 677.5,
+   "privacy": "public",
+   "seconds": 37,
+   "source": "xqc",
+   "features": {
+    "creator": "xQc",
+    "title": "stock reaction (Goes Crazy, Can't Believe...)",
+    "length": "31-45s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "stake or challenge",
+    "stream age at post": "under 12h",
+    "found by": "Kick clip"
+   },
+   "views": 0,
+   "vph": 0.0,
+   "like_rate": null,
+   "avp": null,
+   "avd": null,
+   "shares": null,
+   "stayed": null,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": null,
+   "drop_s": null,
+   "traffic": null,
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (0 views in 28 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "I1VuWL5Pji0",
+   "title": "Speed And Derek Jeter Go Crazy 🔥",
+   "age_h": 681.6,
+   "privacy": "public",
+   "seconds": 24,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "says what happens",
+    "length": "20-30s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "says what happens",
+    "stream age at post": "under 12h",
+    "found by": "chat spike"
+   },
+   "views": 4,
+   "vph": 0.005868951402262502,
+   "like_rate": 0.0,
+   "avp": 99,
+   "avd": 23,
+   "shares": 0,
+   "stayed": 0.25,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (4 views in 28 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "7m3klzp0Bls",
+   "title": "Speed And Derek Jeter Can't Believe It 🔥",
+   "age_h": 688.3,
+   "privacy": "public",
+   "seconds": 20,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "stock reaction (Goes Crazy, Can't Believe...)",
+    "length": "20-30s",
+    "post time": "afternoon (noon-5pm ET)",
+    "hook": "says what happens",
+    "stream age at post": "under 12h",
+    "found by": "chat spike"
+   },
+   "views": 20,
+   "vph": 0.029058892417300634,
+   "like_rate": 0.0,
+   "avp": 65.39,
+   "avd": 13,
+   "shares": 0,
+   "stayed": 0.5,
+   "hold_3s": 0.9,
+   "end": 0.3,
+   "feed_share": 0.0,
+   "drop_s": 0.8,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "hook",
+     "text": "Only 50% stayed past the swipe; the biggest drop is at 1s. Open on the reaction or the stake, not the setup, and make the hook promise the payoff."
+    },
+    {
+     "kind": "reach",
+     "text": "Only 0% of its views came from the Shorts feed, so the feed tried it and stopped. Watch the swipe rate on the next clips like it."
+    },
+    {
+     "kind": "good",
+     "text": "5x our typical clip: make more like this."
+    }
+   ]
+  },
+  {
+   "id": "ubOFmdf5ecA",
+   "title": "Kai Cenat Is Left Speechless At Was Shook From Ai 😱",
+   "age_h": 692.5,
+   "privacy": "public",
+   "seconds": 42,
+   "source": "kai_cenat",
+   "features": {
+    "creator": "Kai Cenat",
+    "title": "stock reaction (Goes Crazy, Can't Believe...)",
+    "length": "31-45s",
+    "post time": "afternoon (noon-5pm ET)",
+    "hook": "generic tease (WAIT FOR IT...)",
+    "stream age at post": "12-48h",
+    "found by": "Twitch clip"
+   },
+   "views": 1,
+   "vph": 0.0014441372106471085,
+   "like_rate": 0.0,
+   "avp": 0,
+   "avd": 0,
+   "shares": 0,
+   "stayed": 0.0,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (1 views in 29 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "eUHjyRj5QAY",
+   "title": "Jynxzi Can't Believe What Just Happened 😭",
+   "age_h": 711.5,
+   "privacy": "public",
+   "seconds": 24,
+   "source": "jynxzi",
+   "features": {
+    "creator": "Jynxzi",
+    "title": "stock reaction (Goes Crazy, Can't Believe...)",
+    "length": "20-30s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "says what happens",
+    "stream age at post": "over 48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 2,
+   "vph": 0.0028111581993440723,
+   "like_rate": 0.0,
+   "avp": 144.48,
+   "avd": 34,
+   "shares": 0,
+   "stayed": 0.5,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (2 views in 30 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "Hrx-nQ8xhpU",
+   "title": "Jynxzi: \"What Is It?\" 🔥",
+   "age_h": 720.4,
+   "privacy": "public",
+   "seconds": 20,
+   "source": "jynxzi",
+   "features": {
+    "creator": "Jynxzi",
+    "title": "quote title (Creator: \"line\")",
+    "length": "20-30s",
+    "post time": "morning (6am-noon ET)",
+    "hook": "question",
+    "stream age at post": "12-48h",
+    "found by": "chat spike"
+   },
+   "views": 31,
+   "vph": 0.043032662581928706,
+   "like_rate": 0.0,
+   "avp": 65.44,
+   "avd": 13,
+   "shares": 0,
+   "stayed": 0.3225806451612903,
+   "hold_3s": 1.1,
+   "end": 0.3,
+   "feed_share": 0.16129032258064516,
+   "drop_s": 10.6,
+   "traffic": {
+    "YT_SEARCH": 0.839,
+    "SHORTS": 0.161
+   },
+   "findings": [
+    {
+     "kind": "hook",
+     "text": "Only 32% stayed past the swipe; the biggest drop is at 11s. Open on the reaction or the stake, not the setup, and make the hook promise the payoff."
+    },
+    {
+     "kind": "reach",
+     "text": "Only 16% of its views came from the Shorts feed, so the feed tried it and stopped. Watch the swipe rate on the next clips like it."
+    },
+    {
+     "kind": "good",
+     "text": "8x our typical clip: make more like this."
+    }
+   ]
+  },
+  {
+   "id": "bCReu9_ZtZQ",
+   "title": "N3on: \"Face Each Other?\" 🔥",
+   "age_h": 725.5,
+   "privacy": "public",
+   "seconds": 25,
+   "source": "n3on",
+   "features": {
+    "creator": "N3on",
+    "title": "quote title (Creator: \"line\")",
+    "length": "20-30s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "question",
+    "stream age at post": "under 12h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 0,
+   "vph": 0.0,
+   "like_rate": null,
+   "avp": null,
+   "avd": null,
+   "shares": null,
+   "stayed": null,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": null,
+   "drop_s": null,
+   "traffic": null,
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (0 views in 30 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "6Mmo2ERjIks",
+   "title": "Speed Can't Believe The Look On Her Face 😭",
+   "age_h": 725.5,
+   "privacy": "public",
+   "seconds": 31,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "says what happens",
+    "length": "31-45s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "says what happens",
+    "stream age at post": "12-48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 0,
+   "vph": 0.0,
+   "like_rate": null,
+   "avp": null,
+   "avd": null,
+   "shares": null,
+   "stayed": null,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": null,
+   "drop_s": null,
+   "traffic": null,
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (0 views in 30 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "L9Xb6nIoGXc",
+   "title": "Kai Cenat Can't Believe Chat Failed Again 😭",
+   "age_h": 725.5,
+   "privacy": "public",
+   "seconds": 20,
+   "source": "kai_cenat",
+   "features": {
+    "creator": "Kai Cenat",
+    "title": "says what happens",
+    "length": "20-30s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "question",
+    "stream age at post": "over 48h",
+    "found by": "chat spike"
+   },
+   "views": 1,
+   "vph": 0.0013784363212758076,
+   "like_rate": 0.0,
+   "avp": 0,
+   "avd": 0,
+   "shares": 0,
+   "stayed": 0.0,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (1 views in 30 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "J7NcAGVrUUs",
+   "title": "Jynxzi: \"Chat What's My Kd?\" 🔥",
+   "age_h": 729.3,
+   "privacy": "public",
+   "seconds": 27,
+   "source": "jynxzi",
+   "features": {
+    "creator": "Jynxzi",
+    "title": "quote title (Creator: \"line\")",
+    "length": "20-30s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "question",
+    "stream age at post": "under 12h",
+    "found by": "chat spike"
+   },
+   "views": 1,
+   "vph": 0.0013712342898695848,
+   "like_rate": 0.0,
+   "avp": 0,
+   "avd": 0,
+   "shares": 0,
+   "stayed": 0.0,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (1 views in 30 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "d1M-YQDFTaU",
+   "title": "Speed Can't Believe The Cops Are Outside 🤨",
+   "age_h": 731.5,
+   "privacy": "public",
+   "seconds": 20,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "says what happens",
+    "length": "20-30s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "says what happens",
+    "stream age at post": "over 48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 2,
+   "vph": 0.0027342845932448313,
+   "like_rate": 0.0,
+   "avp": 0,
+   "avd": 0,
+   "shares": 0,
+   "stayed": 0.0,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (2 views in 30 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "ixvja1AyEbw",
+   "title": "Speed Can't Believe Vinny Just Robbed His Uncle's Store 😭",
+   "age_h": 731.5,
+   "privacy": "public",
+   "seconds": 31,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "says what happens",
+    "length": "31-45s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "says what happens",
+    "stream age at post": "12-48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 2,
+   "vph": 0.0027342648642298935,
+   "like_rate": 0.0,
+   "avp": 30.870000000000005,
+   "avd": 9,
+   "shares": 0,
+   "stayed": 1.0,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "fix",
+     "text": "Copyright claim (blocked in 1 country): claimed Shorts get little feed reach. The builder won't clip this stream again."
+    },
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (2 views in 30 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "5cY8zJsbGvw",
+   "title": "Jynxzi Plays For $1000 And Goes Off 🔥",
+   "age_h": 731.5,
+   "privacy": "public",
+   "seconds": 25,
+   "source": "jynxzi",
+   "features": {
+    "creator": "Jynxzi",
+    "title": "stock reaction (Goes Crazy, Can't Believe...)",
+    "length": "20-30s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "stake or challenge",
+    "stream age at post": "over 48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 2,
+   "vph": 0.0027342607107893433,
+   "like_rate": 0.0,
+   "avp": 112.00000000000001,
+   "avd": 28,
+   "shares": 0,
+   "stayed": 0.5,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (2 views in 30 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "RPppa2R0pKc",
+   "title": "Kai Cenat Can't Believe Pooh Shiesty Bro Snapping 🧐😭",
+   "age_h": 735.5,
+   "privacy": "public",
+   "seconds": 27,
+   "source": "kai_cenat",
+   "features": {
+    "creator": "Kai Cenat",
+    "title": "says what happens",
+    "length": "20-30s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "says what happens",
+    "stream age at post": "over 48h",
+    "found by": "chat spike"
+   },
+   "views": 3,
+   "vph": 0.004079113777589405,
+   "like_rate": 0.0,
+   "avp": 19.43,
+   "avd": 5,
+   "shares": 0,
+   "stayed": 0.6666666666666666,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (3 views in 31 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "jXk5oswaOu4",
+   "title": "Jynxzi Can't Believe What Just Happened 😭",
+   "age_h": 735.5,
+   "privacy": "public",
+   "seconds": 24,
+   "source": "jynxzi",
+   "features": {
+    "creator": "Jynxzi",
+    "title": "stock reaction (Goes Crazy, Can't Believe...)",
+    "length": "20-30s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "stake or challenge",
+    "stream age at post": "over 48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 1,
+   "vph": 0.0013597004841053733,
+   "like_rate": 0.0,
+   "avp": 0,
+   "avd": 0,
+   "shares": 0,
+   "stayed": 0.0,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (1 views in 31 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "P2M-AXHJlOw",
+   "title": "Speed Spots Someone In The Crowd And Chases Them 🕷️😭",
+   "age_h": 750.5,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "question",
+    "stream age at post": "12-48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 1,
+   "vph": 0.0013325180692983017,
+   "like_rate": 0.0,
+   "avp": 13.4,
+   "avd": 7,
+   "shares": 0,
+   "stayed": 1.0,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (1 views in 31 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "EL06wqyVyBs",
+   "title": "Kai Cenat Shows Off The AMP House Halloween Party 🎃",
+   "age_h": 755.5,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "kai_cenat",
+   "features": {
+    "creator": "Kai Cenat",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "says what happens",
+    "stream age at post": "12-48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 0,
+   "vph": 0.0,
+   "like_rate": null,
+   "avp": null,
+   "avd": null,
+   "shares": null,
+   "stayed": null,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": null,
+   "drop_s": null,
+   "traffic": null,
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (0 views in 31 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "Ef7SUJlTI_8",
+   "title": "Speed Won't Go Down There In Spider-Man Suit 🕷️",
+   "age_h": 759.6,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "afternoon (noon-5pm ET)",
+    "hook": "question",
+    "stream age at post": "12-48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 0,
+   "vph": 0.0,
+   "like_rate": null,
+   "avp": null,
+   "avd": null,
+   "shares": null,
+   "stayed": null,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": null,
+   "drop_s": null,
+   "traffic": null,
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (0 views in 32 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "mEtPhzxRKuA",
+   "title": "Jynxzi Explains Why Hearing Wins In Rainbow Six 🎧",
+   "age_h": 773.5,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "jynxzi",
+   "features": {
+    "creator": "Jynxzi",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "says what happens",
+    "stream age at post": "12-48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 20,
+   "vph": 0.0258579643876638,
+   "like_rate": 0.0,
+   "avp": 26.96,
+   "avd": 14,
+   "shares": 0,
+   "stayed": 0.75,
+   "hold_3s": 0.6,
+   "end": 0.0667,
+   "feed_share": 0.0,
+   "drop_s": 31.8,
+   "traffic": {
+    "YT_SEARCH": 0.95,
+    "SUBSCRIBER": 0.05
+   },
+   "findings": [
+    {
+     "kind": "hook",
+     "text": "40% are gone by second 3. Start closer to the moment."
+    },
+    {
+     "kind": "length",
+     "text": "Most viewers leave at 32s of 53s: end the clip there or move the payoff earlier."
+    },
+    {
+     "kind": "length",
+     "text": "Watched 27% on average: trim dead air and end on the punchline."
+    },
+    {
+     "kind": "reach",
+     "text": "Only 0% of its views came from the Shorts feed, so the feed tried it and stopped. Watch the swipe rate on the next clips like it."
+    },
+    {
+     "kind": "good",
+     "text": "5x our typical clip: make more like this."
+    }
+   ]
+  },
+  {
+   "id": "aofHIq4a-Q8",
+   "title": "Kai Cenat Keeps Rakai Out Of The Halloween Party 🎃😭",
+   "age_h": 779.4,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "kai_cenat",
+   "features": {
+    "creator": "Kai Cenat",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "says what happens",
+    "stream age at post": "12-48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 0,
+   "vph": 0.0,
+   "like_rate": null,
+   "avp": null,
+   "avd": null,
+   "shares": null,
+   "stayed": null,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": null,
+   "drop_s": null,
+   "traffic": null,
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (0 views in 32 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "aXwQ5wo-rVs",
+   "title": "Kai Cenat Tells A Guest He's A Rose Boy 🌹😭",
+   "age_h": 784.5,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "kai_cenat",
+   "features": {
+    "creator": "Kai Cenat",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "says what happens",
+    "stream age at post": "12-48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 0,
+   "vph": 0.0,
+   "like_rate": null,
+   "avp": null,
+   "avd": null,
+   "shares": null,
+   "stayed": null,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": null,
+   "drop_s": null,
+   "traffic": null,
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (0 views in 33 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "q7Yq52iK_xE",
+   "title": "Speed Hears Dubstep And Instantly Starts Vibing 😂",
+   "age_h": 797.5,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "question",
+    "stream age at post": "12-48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 13,
+   "vph": 0.016301809643105694,
+   "like_rate": 0.07692307692307693,
+   "avp": 119.28,
+   "avd": 63,
+   "shares": 0,
+   "stayed": 0.6363636363636364,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "good",
+     "text": "119% average view: keep this length and pacing."
+    },
+    {
+     "kind": "reach",
+     "text": "Only 0% of its views came from the Shorts feed, so the feed tried it and stopped. Watch the swipe rate on the next clips like it."
+    },
+    {
+     "kind": "good",
+     "text": "4x our typical clip: make more like this."
+    }
+   ]
+  },
+  {
+   "id": "ZoyRKpMD62s",
+   "title": "Kai Cenat Rates Japanese Train Breakfast 🍳",
+   "age_h": 803.5,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "kai_cenat",
+   "features": {
+    "creator": "Kai Cenat",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "question",
+    "stream age at post": "12-48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 2,
+   "vph": 0.002489252204389145,
+   "like_rate": 0.0,
+   "avp": 5.62,
+   "avd": 2,
+   "shares": 0,
+   "stayed": 0.5,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (2 views in 33 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "BI-meeVnMVE",
+   "title": "Speed Gets a Red Card Against Cole Palmer 😭",
+   "age_h": 1024.5,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "says what happens",
+    "stream age at post": "over 48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 15,
+   "vph": 0.01464197952380301,
+   "like_rate": 0.0,
+   "avp": 23.62,
+   "avd": 12,
+   "shares": 0,
+   "stayed": 0.4,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 0.733,
+    "EXT_URL": 0.267
+   },
+   "findings": [
+    {
+     "kind": "hook",
+     "text": "Only 40% stayed past the swipe. Open on the reaction or the stake, not the setup, and make the hook promise the payoff."
+    },
+    {
+     "kind": "length",
+     "text": "Watched 24% on average: trim dead air and end on the punchline."
+    },
+    {
+     "kind": "reach",
+     "text": "Only 0% of its views came from the Shorts feed, so the feed tried it and stopped. Watch the swipe rate on the next clips like it."
+    },
+    {
+     "kind": "good",
+     "text": "4x our typical clip: make more like this."
+    }
+   ]
+  },
+  {
+   "id": "8IHtbKb9paU",
+   "title": "Adin Watches YK Osiris Hang On Against Deshae 😭🥊",
+   "age_h": 1026.9,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "adin_ross",
+   "features": {
+    "creator": "Adin Ross",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "afternoon (noon-5pm ET)",
+    "hook": "says what happens",
+    "stream age at post": "over 48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 1,
+   "vph": 0.0009738268033284269,
+   "like_rate": 0.0,
+   "avp": 10.19,
+   "avd": 5,
+   "shares": 0,
+   "stayed": 1.0,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (1 views in 43 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "wEDoM1r7Dy8",
+   "title": "Jynxzi Calls This Player Copper Off His Name Alone 😭",
+   "age_h": 1019.5,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "jynxzi",
+   "features": {
+    "creator": "Jynxzi",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "says what happens",
+    "stream age at post": "over 48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 3,
+   "vph": 0.002942753697025821,
+   "like_rate": 0.0,
+   "avp": 77.01,
+   "avd": 40,
+   "shares": 0,
+   "stayed": 0.6666666666666666,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 0.667,
+    "EXT_URL": 0.333
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (3 views in 42 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "fBGYZb4GhpM",
+   "title": "Kai Cenat Tells Ray To Stay Behind Him In Japan 😭❤️‍🩹",
+   "age_h": 976.5,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "kai_cenat",
+   "features": {
+    "creator": "Kai Cenat",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "question",
+    "stream age at post": "12-48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 0,
+   "vph": 0.0,
+   "like_rate": null,
+   "avp": null,
+   "avd": null,
+   "shares": null,
+   "stayed": null,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": null,
+   "drop_s": null,
+   "traffic": null,
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (0 views in 41 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "VPsWXlECTvY",
+   "title": "Kai Cenat Meets Japan's Most Popular Dog 🐕😭",
+   "age_h": 980.5,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "kai_cenat",
+   "features": {
+    "creator": "Kai Cenat",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "afternoon (noon-5pm ET)",
+    "hook": "question",
+    "stream age at post": "12-48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 2,
+   "vph": 0.0020398744921159037,
+   "like_rate": 0.0,
+   "avp": 4.86,
+   "avd": 2,
+   "shares": 0,
+   "stayed": 1.0,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (2 views in 41 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "SqcY4ZfXFyI",
+   "title": "Jynxzi Reads Fan Mail About The Art Of Seduction 😭📚",
+   "age_h": 971.4,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "jynxzi",
+   "features": {
+    "creator": "Jynxzi",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "says what happens",
+    "stream age at post": "over 48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 0,
+   "vph": 0.0,
+   "like_rate": null,
+   "avp": null,
+   "avd": null,
+   "shares": null,
+   "stayed": null,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": null,
+   "drop_s": null,
+   "traffic": null,
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (0 views in 40 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "EfEnV35MiRA",
+   "title": "Speed Argues He's Taller Than Everyone 😭",
+   "age_h": 832.5,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "question",
+    "stream age at post": "under 12h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 1,
+   "vph": 0.0012012633607746163,
+   "like_rate": 0.0,
+   "avp": 50.38,
+   "avd": 26,
+   "shares": 0,
+   "stayed": 1.0,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (1 views in 35 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "iHwu_lGD17w",
+   "title": "Speed Finds His Own Name On The Premiere Wall 😭",
+   "age_h": 845.5,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "says what happens",
+    "stream age at post": "under 12h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 4,
+   "vph": 0.00473120213921124,
+   "like_rate": 0.0,
+   "avp": 25.920000000000005,
+   "avd": 13,
+   "shares": 0,
+   "stayed": 0.5,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (4 views in 35 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "avg_CY5SDWA",
+   "title": "Jynxzi Pushes Through Promised Consort Radahn 😭",
+   "age_h": 849.5,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "jynxzi",
+   "features": {
+    "creator": "Jynxzi",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "says what happens",
+    "stream age at post": "over 48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 4,
+   "vph": 0.004708889394719281,
+   "like_rate": 0.0,
+   "avp": 31.819999999999997,
+   "avd": 16,
+   "shares": 0,
+   "stayed": 0.6666666666666666,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (4 views in 35 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "fAr4J59O1i4",
+   "title": "Speed Meets Two Strangers Making Dubstep 🎧😂",
+   "age_h": 832.5,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "question",
+    "stream age at post": "12-48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 17,
+   "vph": 0.020421477133168477,
+   "like_rate": 0.0,
+   "avp": 53.87,
+   "avd": 28,
+   "shares": 0,
+   "stayed": 0.47058823529411764,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "hook",
+     "text": "Only 47% stayed past the swipe. Open on the reaction or the stake, not the setup, and make the hook promise the payoff."
+    },
+    {
+     "kind": "length",
+     "text": "Watched 54% on average: trim dead air and end on the punchline."
+    },
+    {
+     "kind": "reach",
+     "text": "Only 0% of its views came from the Shorts feed, so the feed tried it and stopped. Watch the swipe rate on the next clips like it."
+    },
+    {
+     "kind": "good",
+     "text": "5x our typical clip: make more like this."
+    }
+   ]
+  },
+  {
+   "id": "bsTfKfehLEY",
+   "title": "Speed Takes A Family Photo At His Movie Premiere 📸",
+   "age_h": 821.5,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "question",
+    "stream age at post": "12-48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 2,
+   "vph": 0.0024346928146208213,
+   "like_rate": 0.0,
+   "avp": 60.980000000000004,
+   "avd": 32,
+   "shares": 0,
+   "stayed": 1.0,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (2 views in 34 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "ZonsrNShgXw",
+   "title": "Jynxzi Begs His Teammate To Get Inside 😭",
+   "age_h": 825.5,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "jynxzi",
+   "features": {
+    "creator": "Jynxzi",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "late night (10pm-6am ET)",
+    "hook": "question",
+    "stream age at post": "12-48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 0,
+   "vph": 0.0,
+   "like_rate": null,
+   "avp": null,
+   "avd": null,
+   "shares": null,
+   "stayed": null,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": null,
+   "drop_s": null,
+   "traffic": null,
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (0 views in 34 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "bj9EzdPPHxI",
+   "title": "Speed Meets Two Fans Making Dubstep 🎧😂",
+   "age_h": 808.5,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "question",
+    "stream age at post": "12-48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 0,
+   "vph": 0.0,
+   "like_rate": null,
+   "avp": null,
+   "avd": null,
+   "shares": null,
+   "stayed": null,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": null,
+   "drop_s": null,
+   "traffic": null,
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (0 views in 34 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  },
+  {
+   "id": "z6RINvtUOKY",
+   "title": "Speed Checks Who Really Won His $250,000 Giveaway 💰",
+   "age_h": 808.5,
+   "privacy": "public",
+   "seconds": 53,
+   "source": "ishowspeed",
+   "features": {
+    "creator": "IShowSpeed",
+    "title": "says what happens",
+    "length": "over 45s",
+    "post time": "evening (5-10pm ET)",
+    "hook": "question",
+    "stream age at post": "12-48h",
+    "found by": "viewer timestamp comments"
+   },
+   "views": 3,
+   "vph": 0.003710789428459494,
+   "like_rate": 0.0,
+   "avp": 0,
+   "avd": 0,
+   "shares": 0,
+   "stayed": 0.0,
+   "hold_3s": null,
+   "end": null,
+   "feed_share": 0.0,
+   "drop_s": null,
+   "traffic": {
+    "YT_SEARCH": 1.0
+   },
+   "findings": [
+    {
+     "kind": "reach",
+     "text": "The feed never tested it (3 views in 34 days). Nothing here says the clip was bad; it says YouTube didn't show it. Usually reused-content signals (a moment many channels posted, too little of our own take) or a stale stream."
+    }
+   ]
+  }
+ ],
+ "written": null,
+ "writer": null
+}
