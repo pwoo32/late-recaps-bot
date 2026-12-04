@@ -334,5 +334,26 @@
   "crowd": 1.3,
   "best_clip_vph": 3266,
   "clips_24h": 1
+ },
+ "twitch_dragonboba_vt": {
+  "name": "dragonboba_vt",
+  "short": "dragonboba_vt",
+  "niche": "streamer",
+  "twitch": "dragonboba_vt",
+  "aliases": [
+   "dragonboba_vt"
+  ],
+  "hashtags": [
+   "#dragonbobavt"
+  ],
+  "permission": "auto-added: trending on Twitch (clipping policy not checked)",
+  "campaign_cpm": null,
+  "first_seen": "2026-12-04T10:34:46+00:00",
+  "last_seen": "2026-12-04T10:34:46+00:00",
+  "trending": true,
+  "crowd_channels": 0,
+  "crowd": 1.3,
+  "best_clip_vph": 2713,
+  "clips_24h": 1
  }
 }

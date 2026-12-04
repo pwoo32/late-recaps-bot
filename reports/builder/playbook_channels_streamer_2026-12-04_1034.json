@@ -1,0 +1,302 @@
+{
+ "study_run": "channels_streamer_2026-12-04_1034",
+ "median_seconds": 33,
+ "length": [
+  {
+   "bucket": "15-30s",
+   "videos": 168,
+   "channels": 9,
+   "median_views": 1475058,
+   "median_lift": 1.0
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 188,
+   "channels": 9,
+   "median_views": 1114639,
+   "median_lift": 1.02
+  },
+  {
+   "bucket": "45-60s",
+   "videos": 77,
+   "channels": 5,
+   "median_views": 1313342,
+   "median_lift": 0.99
+  },
+  {
+   "bucket": "3min+",
+   "videos": 51,
+   "channels": 3,
+   "median_views": 2838493,
+   "median_lift": 1.0
+  }
+ ],
+ "cadence_median": 0.8049999999999999,
+ "cadence_p75": 2.0275,
+ "top_hours": [
+  [
+   6,
+   4.536828659854327
+  ],
+  [
+   14,
+   2.51855231835669
+  ],
+  [
+   5,
+   1.9559186189889026
+  ],
+  [
+   13,
+   1.8597062130905315
+  ]
+ ],
+ "hashtags": [
+  [
+   "#ishowspeed",
+   200
+  ],
+  [
+   "#edit",
+   182
+  ],
+  [
+   "#funny",
+   57
+  ],
+  [
+   "#speed",
+   52
+  ],
+  [
+   "#ishowspeedshorts",
+   50
+  ],
+  [
+   "#speedyp",
+   50
+  ],
+  [
+   "#ishowspeedwannabe",
+   50
+  ],
+  [
+   "#ishowspeedmemes",
+   50
+  ],
+  [
+   "#ishowspeedclips",
+   50
+  ],
+  [
+   "#streamer",
+   28
+  ],
+  [
+   "#shorts",
+   27
+  ],
+  [
+   "#usa",
+   24
+  ]
+ ],
+ "hooks": [
+  [
+   "they laughed at",
+   2
+  ]
+ ],
+ "title_chars": 37,
+ "title_cmp": {
+  "emoji": [
+   0.92,
+   0.77
+  ],
+  "question": [
+   0.01,
+   0.01
+  ],
+  "exclaim": [
+   0.03,
+   0.02
+  ],
+  "number": [
+   0.08,
+   0.08
+  ],
+  "quote": [
+   0.04,
+   0.02
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.0
+  ]
+ },
+ "sources": [
+  [
+   "ishowspeed",
+   77
+  ],
+  [
+   "ronaldo",
+   36
+  ],
+  [
+   "messi",
+   11
+  ],
+  [
+   "kaicenat",
+   8
+  ],
+  [
+   "football",
+   7
+  ],
+  [
+   "perfect",
+   6
+  ],
+  [
+   "mrbeast",
+   4
+  ],
+  [
+   "race",
+   4
+  ]
+ ],
+ "winners": [
+  {
+   "title": "Amy X Speed Most Lovely Moment \u2764\ufe0f #ishowspeed #amy #wholesome",
+   "views": 21587916,
+   "lift": 479.7,
+   "seconds": 54,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "She Was Waiting For This Day\ud83e\udd76\ud83d\ude02",
+   "views": 24249002,
+   "lift": 356.0,
+   "seconds": 47,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Jeffy Knows Ball Fr\ud83d\ude02\ud83d\ude02",
+   "views": 21361358,
+   "lift": 313.6,
+   "seconds": 23,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Speed Leaked KSI's Number \ud83d\ude02 #ishowspeed #ksi #kaicenat",
+   "views": 11623608,
+   "lift": 258.3,
+   "seconds": 47,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "iShowSpeed's Most Expensive Gift Ever\u2764\ufe0f\u200d\ud83e\ude79\u2764\ufe0f\u200d\ud83e\ude79",
+   "views": 16454788,
+   "lift": 241.5,
+   "seconds": 51,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Gave The Gift To The Right Person\u2764\ufe0f\u200d\ud83e\ude79\u2764\ufe0f\u200d\ud83e\ude79",
+   "views": 14740652,
+   "lift": 216.4,
+   "seconds": 56,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Speed's GTA 6 Giveaway Lovely Moment \u2764\ufe0f #ishowspeed #wholesome #edit",
+   "views": 8743395,
+   "lift": 194.3,
+   "seconds": 55,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Bro Is Multitalented \ud83d\udd25 #ishowspeed #edit #backflip",
+   "views": 8406603,
+   "lift": 186.8,
+   "seconds": 42,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "iShowSpeed Spread Love Even After All That\ud83d\udcaf\u2764\ufe0f\u200d\ud83e\ude79",
+   "views": 10747948,
+   "lift": 157.8,
+   "seconds": 46,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Bro Can't Hide from Chat\ud83d\ude02\ud83d\ude02",
+   "views": 8948505,
+   "lift": 131.4,
+   "seconds": 26,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Kai Turned Into Michael Jackson \ud83e\udd23\ud83d\udcc0",
+   "views": 20830731,
+   "lift": 130.7,
+   "seconds": 27,
+   "channel": "CelebStream"
+  },
+  {
+   "title": "His DAD Raised Him Right \u2764\ufe0f #ishowspeed #edit",
+   "views": 5874439,
+   "lift": 130.5,
+   "seconds": 57,
+   "channel": "Twitch Clipe"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "Nexxo Recaps",
+   "age_months": 10.8,
+   "median_views": 3807727,
+   "views_30d": 29151858,
+   "uploads_per_day": 0.72
+  },
+  {
+   "name": "\u26a1\ufe0fUNIKPLUG\u26a1\ufe0f",
+   "age_months": 5.6,
+   "median_views": 27121,
+   "views_30d": 26925549,
+   "uploads_per_day": 0.81
+  },
+  {
+   "name": "speed zone 313",
+   "age_months": 4.7,
+   "median_views": 41116,
+   "views_30d": 22537842,
+   "uploads_per_day": 1.13
+  },
+  {
+   "name": "Freedom Shortzz",
+   "age_months": 4.2,
+   "median_views": 25408,
+   "views_30d": 22156665,
+   "uploads_per_day": 0.46
+  },
+  {
+   "name": "Stream Rush",
+   "age_months": 6.8,
+   "median_views": 61884,
+   "views_30d": 19641838,
+   "uploads_per_day": 0.85
+  },
+  {
+   "name": "MouseCenat",
+   "age_months": 3.2,
+   "median_views": 35160,
+   "views_30d": 17606793,
+   "uploads_per_day": 0.58
+  }
+ ],
+ "benchmark_median_views": 34252
+}

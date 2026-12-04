@@ -2,22 +2,22 @@
  "source_weight": {
   "jynxzi": 2.99,
   "kai_cenat": 0.31,
-  "ishowspeed": 1.02,
+  "ishowspeed": 1.01,
   "stableronaldo": 0.76,
   "caseoh": 2.99,
-  "xqc": 1.58
+  "xqc": 1.85
  },
  "slot_weight": {
   "2": 1.01,
-  "21": 0.32,
+  "21": 0.31,
   "8": 1.01,
-  "4": 0.43,
-  "22": 1.46,
+  "4": 0.46,
+  "22": 1.48,
   "17": 2.99,
   "6": 2.99,
   "1": 0.31,
-  "5": 1.52,
-  "13": 1.8
+  "5": 1.51,
+  "13": 2.28
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -193,7 +193,10 @@
   "2942763661@370",
   "nOi0TmZw6uM@7",
   "2946779841@93",
-  "clip_01M8QFKD0TMFWWY0K4NG2NW25F@0"
+  "clip_01M8QFKD0TMFWWY0K4NG2NW25F@0",
+  "qU8mTPTxjE0@1",
+  "2948595916@52",
+  "2947692748@22"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -3308,6 +3311,88 @@
     "script": 0.6,
     "audience": 0.5
    }
+  },
+  "qU8mTPTxjE0@1": {
+   "title": "Jynxzi Prepares For Vegas Flight \u2708\ufe0f\ud83d\ude02",
+   "source": "jynxzi",
+   "post_utc": "2026-12-04 13:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 0.12,
+    "study": 0.25,
+    "analytics": 0.7,
+    "live": 0.55,
+    "script": 0.65,
+    "audience": 0.5
+   },
+   "video_id": "W050qxTrH60",
+   "words": [
+    "almost",
+    "briefly",
+    "cancelled",
+    "flight",
+    "flying",
+    "later",
+    "leaving",
+    "prepares",
+    "short",
+    "streams",
+    "trip",
+    "vegas",
+    "yoooo"
+   ]
+  },
+  "2948595916@52": {
+   "title": "CaseOh Cracks Up Mid Stream \ud83d\ude2d\ud83d\ude02",
+   "source": "caseoh",
+   "post_utc": "2026-12-04 22:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "slow",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "beat"
+   },
+   "council": {
+    "trend": 0.11,
+    "study": 0.25,
+    "analytics": 0.67,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "2947692748@22": {
+   "title": "CaseOh Reacts To His Stream Wrapped \ud83d\ude2d",
+   "source": "caseoh",
+   "post_utc": "2026-12-04 17:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 2,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "caption_words"
+   },
+   "council": {
+    "trend": 0.11,
+    "study": 0.25,
+    "analytics": 0.59,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -3490,18 +3575,18 @@
  "own_results": [
   {
    "title": "CaseOh Forgets Who He Invited Over Mid Game \ud83d\ude2d",
-   "views": 9,
-   "lift": 4.5
+   "views": 14,
+   "lift": 7.0
   },
   {
    "title": "Jynxzi Reacts To Unexpected GTA Footage \ud83d\ude2d",
-   "views": 26,
-   "lift": 13.0
+   "views": 25,
+   "lift": 12.5
   },
   {
    "title": "xQc Calls Out Nick Eh 30 Over News Drama \ud83d\ude2d",
-   "views": 8,
-   "lift": 4.0
+   "views": 9,
+   "lift": 4.5
   },
   {
    "title": "Lacy Regrets Buying A $38 Drone \ud83d\ude2d",
@@ -3520,8 +3605,8 @@
   },
   {
    "title": "Speed Listens To The 2011 Jupiter Incident \ud83d\ude2d",
-   "views": 149,
-   "lift": 74.5
+   "views": 150,
+   "lift": 75.0
   },
   {
    "title": "Speed Asks Usain Bolt If He Can Go Pro \ud83c\udfc3\u26a1",
@@ -3654,7 +3739,6 @@
   }
  },
  "chat_spikes": {
-  "2H3Dq2N0mv8": [],
   "Kush1FqnhbU": [],
   "uGSJvEfax_c": [
    {
@@ -4978,7 +5062,69 @@
    }
   ],
   "nOi0TmZw6uM": [],
-  "abL_jautDYI": []
+  "abL_jautDYI": [],
+  "qU8mTPTxjE0": [
+   {
+    "t": 34,
+    "ratio": 7.3,
+    "msgs": 74,
+    "sample": [
+     "yo",
+     "Yo",
+     "Yoooo",
+     "yoo",
+     "yooo"
+    ]
+   },
+   {
+    "t": 3429,
+    "ratio": 6.2,
+    "msgs": 38,
+    "sample": [
+     "w hivise"
+    ]
+   },
+   {
+    "t": 2054,
+    "ratio": 5.2,
+    "msgs": 52,
+    "sample": [
+     "what Is he doing",
+     "bro",
+     "wtf you doing",
+     "BRO JAD CHECK MATE IN 1",
+     "lmaooo both dumb"
+    ]
+   },
+   {
+    "t": 4884,
+    "ratio": 3.9,
+    "msgs": 22,
+    "sample": [
+     "Jynx flight is in 30 minutes what are you doing? I\u2019m already at the airport waiting for you dude",
+     "L bully",
+     "ayo"
+    ]
+   },
+   {
+    "t": 1554,
+    "ratio": 3.8,
+    "msgs": 30,
+    "sample": [
+     "L chess"
+    ]
+   },
+   {
+    "t": 3859,
+    "ratio": 3.8,
+    "msgs": 20,
+    "sample": [
+     "W UBISOFT",
+     "YOOO JYNXZI SEARCH UP HOW MUCH ASSISTS DID CR7 IN 2026",
+     "LLLLL cheater"
+    ]
+   }
+  ]
  },
  "edit": {
   "stats": {

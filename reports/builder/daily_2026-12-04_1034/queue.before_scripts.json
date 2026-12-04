@@ -1,0 +1,253 @@
+[
+ {
+  "id": 1,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "qU8mTPTxjE0",
+  "video_title": "SHORT STREAM + FLYING TO VEGAS LATER",
+  "url": "https://www.youtube.com/watch?v=qU8mTPTxjE0&t=34s",
+  "moment": "0:34",
+  "start": 28,
+  "end": 58,
+  "rank": 22.81,
+  "signal": "chat went 7.3x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "yo",
+   "Yo",
+   "Yoooo"
+  ],
+  "stream_age_h": 12.9,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 0.12,
+   "study": 0.25,
+   "analytics": 0.7,
+   "live": 0.55,
+   "script": 0.65,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.12,
+    "why": "Jynxzi clips pull 52,960 views/hour this week, down 28% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.7,
+    "why": "Jynxzi clips spread 1.9x our typical clip; chat spike moments do 1.3x; no clear premise, may be visual-only; stream is 13h old"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 7.3x"
+   },
+   "script": {
+    "score": 0.65,
+    "why": "draft title: \"Jynxzi At Short + Flying 😱\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-04T10:34:46Z",
+  "council_why": "Jynxzi at 0:34 of 'SHORT STREAM + FLYING TO VEGAS LATER' has a clear 'Yo' premise, strong chat engagement, and a high spread factor, making it highly likely to attract views.",
+  "post_utc": "2026-12-04 13:00",
+  "post_local": "Fri 08:00 AM ET",
+  "title": "Jynxzi yo 🤯",
+  "hook": "YO",
+  "context": "Jynxzi live, SHORT STREAM + FLYING TO VEGAS LATER",
+  "take": "Jynxzi really thought this was a good idea.",
+  "summary": "Jynxzi live: SHORT STREAM + FLYING TO VEGAS LATER",
+  "tiktok_caption": "Jynxzi in SHORT STREAM + FLYING TO VEGAS LATER.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Jynxzi live, SHORT STREAM + FLYING TO VEGAS LATER\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=qU8mTPTxjE0&t=34s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #ishowspeed #edit #funny #speed #shorts",
+  "key": "qU8mTPTxjE0@1",
+  "permission": "fan clipping tolerated; check for a Whop campaign"
+ },
+ {
+  "id": 2,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2948595916",
+  "video_title": "LMFAO",
+  "url": "https://www.twitch.tv/videos/2948595916?t=0h26m9s",
+  "moment": "26:09",
+  "start": 1563,
+  "end": 1593,
+  "rank": 14.76,
+  "signal": "Twitch clip, 1,550 views (219/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "LMFAO"
+  ],
+  "stream_age_h": 7.1,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "beat"
+  },
+  "council": {
+   "trend": 0.11,
+   "study": 0.25,
+   "analytics": 0.67,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.11,
+    "why": "CaseOh clips pull 91,241 views/hour this week, down 44% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.67,
+    "why": "CaseOh clips spread 1.8x our typical clip; no clear premise, may be visual-only; stream is 7h old (fresh)"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 219/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh Is Left Speechless 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-04T10:34:46Z",
+  "council_why": "CaseOh at 26:09 of 'LMFAO' has a high view rate and a fresh stream, which could drive immediate engagement and views.",
+  "post_utc": "2026-12-04 22:00",
+  "post_local": "Fri 05:00 PM ET",
+  "title": "CaseOh 🤯",
+  "hook": "CASEOH LOST IT",
+  "context": "CaseOh live, LMFAO",
+  "take": "Nobody in the room saw this coming.",
+  "summary": "CaseOh live: LMFAO",
+  "tiktok_caption": "CaseOh in LMFAO.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "CaseOh live, LMFAO\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2948595916?t=0h26m9s\nGo support CaseOh, all credit to them.\n\n#caseoh #ishowspeed #edit #funny #speed #shorts",
+  "key": "2948595916@52",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 3,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2947692748",
+  "video_title": "case wrapped",
+  "url": "https://www.twitch.tv/videos/2947692748?t=0h11m12s",
+  "moment": "11:12",
+  "start": 666,
+  "end": 696,
+  "rank": 16.72,
+  "signal": "Twitch clip, 4,697 views (231/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "case wrapped"
+  ],
+  "stream_age_h": 20.3,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 0.11,
+   "study": 0.25,
+   "analytics": 0.59,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.11,
+    "why": "CaseOh clips pull 91,241 views/hour this week, down 44% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.59,
+    "why": "CaseOh clips spread 1.8x our typical clip; no clear premise, may be visual-only; stream is 20h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 231/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At Case Wrapped 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-04T10:34:46Z",
+  "council_why": "CaseOh at 11:12 of 'case wrapped' has a high spread factor and a strong view rate, making it a solid choice for high views.",
+  "post_utc": "2026-12-04 17:00",
+  "post_local": "Fri 12:00 PM ET",
+  "title": "CaseOh case wrapped 🤯",
+  "hook": "CASE WRAPPED",
+  "context": "CaseOh live, case wrapped",
+  "take": "Nobody in the room saw this coming.",
+  "summary": "CaseOh live: case wrapped",
+  "tiktok_caption": "CaseOh in case wrapped.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "CaseOh live, case wrapped\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2947692748?t=0h11m12s\nGo support CaseOh, all credit to them.\n\n#caseoh #ishowspeed #edit #funny #speed #shorts",
+  "key": "2947692748@22",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ }
+]
