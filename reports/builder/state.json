@@ -3401,8 +3401,8 @@
   "@TheDiaryOfACEO": "UCGq-a57w-aPwyi3pW7XLiHw"
  },
  "review": {
-  "at": "2026-12-04 10:34",
-  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-12-04_1034/report.md",
+  "at": "2026-12-05 19:18",
+  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-12-05_1918/report.md",
   "lessons": {
    "titles": [
     "Creator name first, then a bet or question in plain verbs, and never the result. Add a named guest or celebrity when one exists.",
@@ -3426,15 +3426,17 @@
     "Confirm that scheduled clips actually go public. After 48h, judge on 3s retention and Shorts-feed share, and check Studio for limits or duplicate-content flags."
    ]
   },
-  "typical_views": 3.0,
-  "feed_tested": "3 of 7",
+  "typical_views": 3.1,
+  "feed_tested": "4 of 8",
   "make_more": [
-   "Jynxzi (creator): 16 clips, 7 got a real feed test, typically 7 views, 1.9x our typical clip, 40% stayed past the swipe",
+   "CaseOh (creator): 3 clips, 3 got a real feed test, typically 17 views, 2.1x our typical clip, 48% stayed past the swipe",
+   "Jynxzi (creator): 16 clips, 7 got a real feed test, typically 7 views, 1.8x our typical clip, 41% stayed past the swipe",
+   "morning (6am-noon ET) (post time): 4 clips, 2 got a real feed test, typically 10 views, 1.8x our typical clip, 33% stayed past the swipe",
+   "Twitch clip (found by): 15 clips, 6 got a real feed test, typically 6 views, 1.6x our typical clip, 41% stayed past the swipe",
    "quote title (Creator: \"line\") (title): 6 clips, 3 got a real feed test, typically 7 views, 1.6x our typical clip, 33% stayed past the swipe",
-   "Twitch clip (found by): 14 clips, 5 got a real feed test, typically 6 views, 1.6x our typical clip, 41% stayed past the swipe",
+   "31-45s (length): 15 clips, 4 got a real feed test, typically 5 views, 1.4x our typical clip, 46% stayed past the swipe",
+   "says what happens (hook): 30 clips, 9 got a real feed test, typically 5 views, 1.3x our typical clip, 48% stayed past the swipe",
    "chat spike (found by): 13 clips, 5 got a real feed test, typically 5 views, 1.3x our typical clip, 33% stayed past the swipe",
-   "31-45s (length): 14 clips, 3 got a real feed test, typically 5 views, 1.3x our typical clip, 48% stayed past the swipe",
-   "says what happens (hook): 28 clips, 8 got a real feed test, typically 4 views, 1.3x our typical clip, 48% stayed past the swipe",
    "over 45s (length): 12 clips, typically 237 views, 3.7x our typical TikTok clip (on TikTok)",
    "Kai Cenat (creator): 5 clips, typically 225 views, 2.7x our typical TikTok clip (on TikTok)",
    "question (hook): 14 clips, typically 134 views, 2.4x our typical TikTok clip (on TikTok)",
@@ -3449,7 +3451,8 @@
    "stock reaction (Goes Crazy, Can't Believe...) (title): 11 clips, 2 got a real feed test, typically 1 views, 0.7x our typical clip, 33% stayed past the swipe",
    "over 45s (length): 23 clips, 4 got a real feed test, typically 2 views, 0.7x our typical clip, 65% stayed past the swipe",
    "generic tease (WAIT FOR IT...) (hook): 7 clips, 2 got a real feed test, typically 2 views, 0.7x our typical clip, 32% stayed past the swipe",
-   "viewer timestamp comments (found by): 35 clips, 5 got a real feed test, typically 2 views, 0.8x our typical clip, 56% stayed past the swipe",
+   "viewer timestamp comments (found by): 36 clips, 5 got a real feed test, typically 2 views, 0.7x our typical clip, 56% stayed past the swipe",
+   "question (hook): 20 clips, 4 got a real feed test, typically 2 views, 0.8x our typical clip, 51% stayed past the swipe",
    "afternoon (noon-5pm ET) (post time): 3 clips, typically 0 views, 0.1x our typical TikTok clip (on TikTok)",
    "generic tease (WAIT FOR IT...) (hook): 3 clips, typically 2 views, 0.2x our typical TikTok clip (on TikTok)",
    "under 12h (stream age at post): 4 clips, typically 3 views, 0.3x our typical TikTok clip (on TikTok)",
@@ -3462,49 +3465,50 @@
    "stake or challenge (hook): 4 clips, typically 29 views, 0.8x our typical TikTok clip (on TikTok)"
   ],
   "source_score": {
-   "jynxzi": 1.88,
-   "xqc": 0.91,
-   "lacy": 0.71,
-   "theburntpeanut": 1.11,
-   "ishowspeed": 1.07,
-   "stableronaldo": 0.89,
-   "twitch_dinah": 1.23,
-   "caseoh": 1.81,
+   "ishowspeed": 1.06,
+   "caseoh": 2.0,
+   "jynxzi": 1.84,
+   "xqc": 0.9,
+   "lacy": 0.7,
+   "theburntpeanut": 1.1,
+   "stableronaldo": 0.88,
+   "twitch_dinah": 1.22,
    "kai_cenat": 0.5,
-   "n3on": 0.71,
-   "adin_ross": 0.84
+   "n3on": 0.7,
+   "adin_ross": 0.83
   },
   "hour_score": {
-   "6": 1.95,
-   "4": 0.75,
-   "22": 1.51,
-   "8": 1.06,
-   "5": 1.01,
-   "1": 0.63,
-   "18": 0.66,
-   "17": 1.09,
-   "21": 0.87,
-   "2": 0.62
+   "13": 1.96,
+   "6": 1.91,
+   "4": 0.73,
+   "22": 1.48,
+   "8": 1.03,
+   "5": 0.99,
+   "1": 0.62,
+   "18": 0.65,
+   "17": 1.07,
+   "21": 0.85,
+   "2": 0.6
   },
   "levers": {
    "found by": {
-    "Twitch clip": 1.57,
-    "chat spike": 1.31,
-    "viewer timestamp comments": 0.76
+    "Twitch clip": 1.62,
+    "chat spike": 1.28,
+    "viewer timestamp comments": 0.75
    },
    "stream age at post": {
-    "over 48h": 1.09,
-    "12-48h": 0.98,
-    "under 12h": 0.94
+    "over 48h": 1.06,
+    "12-48h": 1.01,
+    "under 12h": 0.92
    }
   },
   "length_hint": 35,
   "clips": [
    {
     "title": "Speed Listens To The 2011 Jupiter Incident \ud83d\ude2d",
-    "views": 150,
-    "avg_viewed": 57.85,
-    "stayed": 0.4864864864864865,
+    "views": 151,
+    "avg_viewed": 57.11999999999999,
+    "stayed": 0.4899328859060403,
     "verdict": null
    },
    {
@@ -3516,7 +3520,7 @@
    },
    {
     "title": "Jynxzi Wins Gamer Of The Year At The Streamer Awards \ud83c\udfc6\ud83d\udd25",
-    "views": 57,
+    "views": 58,
     "avg_viewed": 55.59,
     "stayed": 0.45614035087719296,
     "verdict": null
@@ -3729,7 +3733,7 @@
   "mode": "inbox",
   "stalled": {
    "since": "2026-11-14",
-   "checked": "2026-12-04 10:34",
+   "checked": "2026-12-05 19:18",
    "views": [
     0,
     0,
@@ -5130,8 +5134,6 @@
   "stats": {
    "length": {
     "30": [
-     1.946,
-     -0.693,
      0.883,
      2.108,
      -3.277,
@@ -5149,7 +5151,9 @@
      1.091,
      -1.334,
      2.596,
-     0.402
+     0.402,
+     0.529,
+     -0.636
     ],
     "20": [
      -0.693
@@ -5160,8 +5164,6 @@
    },
    "punch": {
     "0.14": [
-     1.946,
-     -0.693,
      0.883,
      2.108,
      -3.277,
@@ -5179,7 +5181,9 @@
      1.091,
      -1.334,
      2.596,
-     0.402
+     0.402,
+     0.529,
+     -0.636
     ],
     "0.2": [
      -1.138
@@ -5187,8 +5191,6 @@
    },
    "beat": {
     "normal": [
-     -0.693,
-     1.946,
      -0.693,
      0.883,
      2.108,
@@ -5206,7 +5208,9 @@
      1.091,
      -1.334,
      2.596,
-     0.402
+     0.402,
+     0.529,
+     -0.636
     ],
     "slow": [
      2.803
@@ -5219,8 +5223,6 @@
    "caption_words": {
     "3": [
      -0.693,
-     -0.693,
-     -0.693,
      1.946,
      -0.693,
      0.883,
@@ -5237,7 +5239,9 @@
      1.091,
      -1.334,
      2.596,
-     0.402
+     0.402,
+     0.529,
+     -0.636
     ],
     "2": [
      -0.693,
@@ -5251,8 +5255,6 @@
    },
    "gap": {
     "0.6": [
-     1.946,
-     -0.693,
      0.883,
      2.108,
      -3.277,
@@ -5270,7 +5272,9 @@
      0.68,
      -1.334,
      2.596,
-     0.402
+     0.402,
+     0.529,
+     -0.636
     ],
     "1.0": [
      -0.693,
@@ -5283,8 +5287,6 @@
    },
    "layout": {
     "face34": [
-     -0.693,
-     1.946,
      -0.693,
      0.883,
      2.108,
@@ -5302,7 +5304,9 @@
      1.091,
      -1.334,
      2.596,
-     0.402
+     0.402,
+     0.529,
+     -0.636
     ],
     "crop43": [
      2.384,
@@ -5366,7 +5370,9 @@
    "qzOjXSuxUy8",
    "ONRKeb6Jrro",
    "NE4zrgEbR5Q",
-   "eU-EwbsaCuQ"
+   "eU-EwbsaCuQ",
+   "1R7QD2800g8",
+   "diY1wVX0djk"
   ],
   "best": {
    "length": 30,
@@ -5382,11 +5388,11 @@
  },
  "council": {
   "weights": {
-   "trend": 0.525,
-   "study": 0.385,
-   "analytics": 1.04,
-   "live": 1.366,
-   "script": 0.817,
+   "trend": 0.556,
+   "study": 0.411,
+   "analytics": 1.028,
+   "live": 1.401,
+   "script": 0.865,
    "audience": 0.5
   }
  },
