@@ -13,12 +13,12 @@
   "permission": "auto-added: trending on Twitch (clipping policy not checked)",
   "campaign_cpm": null,
   "first_seen": "2026-11-15T17:49:05+00:00",
-  "last_seen": "2026-11-15T17:49:05+00:00",
+  "last_seen": "2026-12-05T19:18:59+00:00",
   "trending": true,
-  "crowd_channels": 0,
-  "crowd": 1.3,
-  "best_clip_vph": 2763,
-  "clips_24h": 3
+  "crowd_channels": 1,
+  "crowd": 1.1,
+  "best_clip_vph": 1903,
+  "clips_24h": 2
  },
  "twitch_moonmoon": {
   "name": "MOONMOON",
@@ -354,6 +354,27 @@
   "crowd_channels": 0,
   "crowd": 1.3,
   "best_clip_vph": 2713,
+  "clips_24h": 1
+ },
+ "twitch_cohhcarnage": {
+  "name": "CohhCarnage",
+  "short": "CohhCarnage",
+  "niche": "streamer",
+  "twitch": "cohhcarnage",
+  "aliases": [
+   "cohhcarnage"
+  ],
+  "hashtags": [
+   "#cohhcarnage"
+  ],
+  "permission": "auto-added: trending on Twitch (clipping policy not checked)",
+  "campaign_cpm": null,
+  "first_seen": "2026-12-05T19:18:59+00:00",
+  "last_seen": "2026-12-05T19:18:59+00:00",
+  "trending": true,
+  "crowd_channels": 0,
+  "crowd": 1.3,
+  "best_clip_vph": 1536,
   "clips_24h": 1
  }
 }

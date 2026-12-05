@@ -1,0 +1,343 @@
+[
+ {
+  "id": 1,
+  "source": "lacy",
+  "creator": "Lacy",
+  "platform": "twitch",
+  "video_id": "2949545691",
+  "video_title": "a",
+  "url": "https://www.twitch.tv/videos/2949545691?t=0h15m21s",
+  "moment": "15:21",
+  "start": 915,
+  "end": 945,
+  "rank": 15.65,
+  "signal": "Twitch clip, 2,532 views (159/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "a"
+  ],
+  "stream_age_h": 15.9,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.43,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Lacy clips pull 50,472 views/hour this week, up 4030% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Lacy"
+   },
+   "analytics": {
+    "score": 0.43,
+    "why": "Lacy clips spread 0.7x our typical clip; no clear premise, may be visual-only; stream is 16h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 159/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Lacy Is Left Speechless 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-05T19:18:59Z",
+  "council_why": "Lacy's clips are currently trending extremely well, with a significant increase in views, and the moment has a clear visual impact that could attract a wide audience.",
+  "post_utc": "2026-12-06 06:00",
+  "post_local": "Sun 01:00 AM ET",
+  "title": "Lacy Defends Yugi In The FaZe Courthouse 😭",
+  "hook": "IS YUGI REALLY BLACKBALLED NOW?",
+  "context": "Lacy plans the next FaZe Clan courthouse stream",
+  "take": "Risking his entire standing with the group, Lacy immediately shut down every rumor that Yugi was banned.",
+  "summary": "Lacy addresses rumors that Yugi is blackballed from the FaZe Clan courthouse stream and defends his invite. Adapt and Jason say otherwise as the debate heats up.",
+  "tiktok_caption": "Lacy denies that Yugi is blackballed from the FaZe courthouse despite Adapt and Jason saying no",
+  "hashtags": [
+   "#shorts",
+   "#funny",
+   "#edit"
+  ],
+  "tags": [
+   "Lacy",
+   "FaZe Lacy",
+   "Yugi",
+   "Adapt",
+   "Jason",
+   "FaZe Clan",
+   "FaZe Courthouse",
+   "streamer clips",
+   "Twitch"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Lacy addresses rumors that Yugi is blackballed from the FaZe Clan courthouse stream and defends his invite. Adapt and Jason say otherwise as the debate heats up.\n\nFull stream by Lacy: https://www.twitch.tv/videos/2949545691?t=0h15m21s\nGo support Lacy, all credit to them.\n\n#shorts #funny #edit #lacy",
+  "key": "2949545691@30",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Adapt and Jason clearly disagreed, meaning this courthouse stream is destined to turn into complete chaos.",
+  "aside": "Both members swore Yugi was permanently banned from the house.",
+  "aside_after": "Adapt and Jason said no",
+  "script_source": "transcript",
+  "upload_tags": [
+   "Lacy",
+   "FaZe Lacy",
+   "Yugi",
+   "Adapt",
+   "Jason",
+   "FaZe Clan",
+   "FaZe Courthouse",
+   "streamer clips",
+   "Twitch",
+   "lacy",
+   "shorts"
+  ],
+  "youtube_id": "1ikvHiHPAzI"
+ },
+ {
+  "id": 2,
+  "source": "stableronaldo",
+  "creator": "Stable Ronaldo",
+  "platform": "twitch",
+  "video_id": "2949384569",
+  "video_title": "JOE BART AURA TIP",
+  "url": "https://www.twitch.tv/videos/2949384569?t=1h42m54s",
+  "moment": "1:42:54",
+  "start": 6169,
+  "end": 6194,
+  "rank": 17.14,
+  "signal": "Twitch clip, 1,961 views (111/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "JOE BART AURA TIP"
+  ],
+  "stream_age_h": 17.6,
+  "spike": false,
+  "recipe": {
+   "length": 25,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "length"
+  },
+  "council": {
+   "trend": 0.55,
+   "study": 0.25,
+   "analytics": 0.46,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.55,
+    "why": "Ronaldo clips pull 9,174 views/hour this week, up 196% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Ronaldo"
+   },
+   "analytics": {
+    "score": 0.46,
+    "why": "Ronaldo clips spread 0.9x our typical clip; no clear premise, may be visual-only; stream is 18h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 111/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Ronaldo At JOE Bart Aura TIP 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-05T19:18:59Z",
+  "council_why": "Stable Ronaldo's clips, while not as strong as Lacy's, still show a significant increase in views and are from a top streamer. The freshness of the clip and the potential for viral content make it a strong contender.",
+  "post_utc": "2026-12-05 22:00",
+  "post_local": "Sat 05:00 PM ET",
+  "title": "Ronaldo Learns Joe Bart Aura Tip Mid Stream 😭",
+  "hook": "THE AURA TUTORIAL IS REAL",
+  "context": "Ronaldo breaking down Joe Bart aura moments",
+  "take": "Trying to teach yourself aura on stream never works out, and watching Joe Bart clip after clip made him question everything.",
+  "summary": "Stable Ronaldo breaks down the viral Joe Bart aura tip live on stream.",
+  "tiktok_caption": "Stable Ronaldo reacts to Joe Bart aura tip on stream",
+  "hashtags": [
+   "#shorts",
+   "#funny",
+   "#edit"
+  ],
+  "tags": [
+   "Stable Ronaldo",
+   "Ronaldo",
+   "Joe Bart",
+   "Joe Bart aura",
+   "StableRonaldo clips",
+   "Twitch clips",
+   "Streamer funny moments",
+   "Aura"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Stable Ronaldo breaks down the viral Joe Bart aura tip live on stream.\n\nFull stream by Stable Ronaldo: https://www.twitch.tv/videos/2949384569?t=1h42m54s\nGo support Stable Ronaldo, all credit to them.\n\n#shorts #funny #edit #stableronaldo",
+  "key": "2949384569@205",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "You cannot simply practice aura in your bedroom while streaming to tens of thousands of people.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "Stable Ronaldo",
+   "Ronaldo",
+   "Joe Bart",
+   "Joe Bart aura",
+   "StableRonaldo clips",
+   "Twitch clips",
+   "Streamer funny moments",
+   "Aura",
+   "stableronaldo",
+   "stable ronaldo",
+   "shorts"
+  ]
+ },
+ {
+  "id": 3,
+  "source": "stableronaldo",
+  "creator": "Stable Ronaldo",
+  "platform": "twitch",
+  "video_id": "2949384569",
+  "video_title": "LOLLLL",
+  "url": "https://www.twitch.tv/videos/2949384569?t=8h57m9s",
+  "moment": "8:57:09",
+  "start": 32223,
+  "end": 32253,
+  "rank": 21.33,
+  "signal": "Twitch clip, 6,401 views (617/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "LOLLLL"
+  ],
+  "stream_age_h": 10.4,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.08,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "punch"
+  },
+  "council": {
+   "trend": 0.55,
+   "study": 0.25,
+   "analytics": 0.5,
+   "live": 0.13,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.55,
+    "why": "Ronaldo clips pull 9,174 views/hour this week, up 196% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Ronaldo"
+   },
+   "analytics": {
+    "score": 0.5,
+    "why": "Ronaldo clips spread 0.9x our typical clip; no clear premise, may be visual-only; stream is 10h old (fresh)"
+   },
+   "live": {
+    "score": 0.13,
+    "why": "Twitch clip at 617/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Ronaldo Can't Stop Laughing 😭\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-05T19:18:59Z",
+  "council_why": "Stable Ronaldo's clip is from a top streamer and shows a notable increase in views, making it a reliable choice for high engagement. The freshness of the clip also adds to its potential.",
+  "post_utc": "2026-12-06 03:00",
+  "post_local": "Sat 10:00 PM ET",
+  "title": "Ronaldo Can't Keep It Together During Late Stream 😂",
+  "hook": "HE COMPLETELY BROKE CHARACTER",
+  "context": "Nearly nine hours into the marathon stream",
+  "take": "Eight hours into an unhinged marathon stream, even the smallest joke becomes entirely impossible to survive without breaking down.",
+  "summary": "Stable Ronaldo completely loses it nearly nine hours into his marathon stream.",
+  "tiktok_caption": "Stable Ronaldo late stream laughing fit",
+  "hashtags": [
+   "#shorts",
+   "#funny",
+   "#edit"
+  ],
+  "tags": [
+   "Stable Ronaldo",
+   "Ronaldo",
+   "StableRonaldo funny moments",
+   "Twitch",
+   "Streamer clips",
+   "Ronaldo laugh",
+   "Twitch highlights",
+   "FaZe Ron"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Stable Ronaldo completely loses it nearly nine hours into his marathon stream.\n\nFull stream by Stable Ronaldo: https://www.twitch.tv/videos/2949384569?t=8h57m9s\nGo support Stable Ronaldo, all credit to them.\n\n#shorts #funny #edit #stableronaldo",
+  "key": "2949384569@1074",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "When the late-night fatigue finally hits a streamer, literally anything on the screen turns into peak comedy.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "Stable Ronaldo",
+   "Ronaldo",
+   "StableRonaldo funny moments",
+   "Twitch",
+   "Streamer clips",
+   "Ronaldo laugh",
+   "Twitch highlights",
+   "FaZe Ron",
+   "stableronaldo",
+   "stable ronaldo",
+   "shorts"
+  ]
+ }
+]

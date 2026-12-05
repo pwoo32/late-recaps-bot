@@ -1,0 +1,251 @@
+[
+ {
+  "id": 1,
+  "source": "lacy",
+  "creator": "Lacy",
+  "platform": "twitch",
+  "video_id": "2949545691",
+  "video_title": "a",
+  "url": "https://www.twitch.tv/videos/2949545691?t=0h15m21s",
+  "moment": "15:21",
+  "start": 915,
+  "end": 945,
+  "rank": 15.65,
+  "signal": "Twitch clip, 2,532 views (159/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "a"
+  ],
+  "stream_age_h": 15.9,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.43,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Lacy clips pull 50,472 views/hour this week, up 4030% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Lacy"
+   },
+   "analytics": {
+    "score": 0.43,
+    "why": "Lacy clips spread 0.7x our typical clip; no clear premise, may be visual-only; stream is 16h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 159/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Lacy Is Left Speechless 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-05T19:18:59Z",
+  "council_why": "Lacy's clips are currently trending extremely well, with a significant increase in views, and the moment has a clear visual impact that could attract a wide audience.",
+  "post_utc": "2026-12-06 06:00",
+  "post_local": "Sun 01:00 AM ET",
+  "title": "Lacy a 🤯",
+  "hook": "A",
+  "context": "Lacy live, a",
+  "take": "Lacy really thought this was a good idea.",
+  "summary": "Lacy live: a",
+  "tiktok_caption": "Lacy in a.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Lacy live, a\n\nFull stream by Lacy: https://www.twitch.tv/videos/2949545691?t=0h15m21s\nGo support Lacy, all credit to them.\n\n#lacy #ishowspeed #edit #shorts #funny",
+  "key": "2949545691@30",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 2,
+  "source": "stableronaldo",
+  "creator": "Stable Ronaldo",
+  "platform": "twitch",
+  "video_id": "2949384569",
+  "video_title": "JOE BART AURA TIP",
+  "url": "https://www.twitch.tv/videos/2949384569?t=1h42m54s",
+  "moment": "1:42:54",
+  "start": 6169,
+  "end": 6194,
+  "rank": 17.14,
+  "signal": "Twitch clip, 1,961 views (111/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "JOE BART AURA TIP"
+  ],
+  "stream_age_h": 17.6,
+  "spike": false,
+  "recipe": {
+   "length": 25,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "length"
+  },
+  "council": {
+   "trend": 0.55,
+   "study": 0.25,
+   "analytics": 0.46,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.55,
+    "why": "Ronaldo clips pull 9,174 views/hour this week, up 196% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Ronaldo"
+   },
+   "analytics": {
+    "score": 0.46,
+    "why": "Ronaldo clips spread 0.9x our typical clip; no clear premise, may be visual-only; stream is 18h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 111/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Ronaldo At JOE Bart Aura TIP 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-05T19:18:59Z",
+  "council_why": "Stable Ronaldo's clips, while not as strong as Lacy's, still show a significant increase in views and are from a top streamer. The freshness of the clip and the potential for viral content make it a strong contender.",
+  "post_utc": "2026-12-05 22:00",
+  "post_local": "Sat 05:00 PM ET",
+  "title": "Ronaldo JOE BART AURA TIP 🤯",
+  "hook": "JOE BART AURA TIP",
+  "context": "Stable Ronaldo live, JOE BART AURA TIP",
+  "take": "Ronaldo really thought this was a good idea.",
+  "summary": "Stable Ronaldo live: JOE BART AURA TIP",
+  "tiktok_caption": "Ronaldo in JOE BART AURA TIP.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Stable Ronaldo live, JOE BART AURA TIP\n\nFull stream by Stable Ronaldo: https://www.twitch.tv/videos/2949384569?t=1h42m54s\nGo support Stable Ronaldo, all credit to them.\n\n#stableronaldo #ishowspeed #edit #shorts #funny",
+  "key": "2949384569@205",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 3,
+  "source": "stableronaldo",
+  "creator": "Stable Ronaldo",
+  "platform": "twitch",
+  "video_id": "2949384569",
+  "video_title": "LOLLLL",
+  "url": "https://www.twitch.tv/videos/2949384569?t=8h57m9s",
+  "moment": "8:57:09",
+  "start": 32223,
+  "end": 32253,
+  "rank": 21.33,
+  "signal": "Twitch clip, 6,401 views (617/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "LOLLLL"
+  ],
+  "stream_age_h": 10.4,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.08,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "punch"
+  },
+  "council": {
+   "trend": 0.55,
+   "study": 0.25,
+   "analytics": 0.5,
+   "live": 0.13,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.55,
+    "why": "Ronaldo clips pull 9,174 views/hour this week, up 196% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Ronaldo"
+   },
+   "analytics": {
+    "score": 0.5,
+    "why": "Ronaldo clips spread 0.9x our typical clip; no clear premise, may be visual-only; stream is 10h old (fresh)"
+   },
+   "live": {
+    "score": 0.13,
+    "why": "Twitch clip at 617/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Ronaldo Can't Stop Laughing 😭\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-05T19:18:59Z",
+  "council_why": "Stable Ronaldo's clip is from a top streamer and shows a notable increase in views, making it a reliable choice for high engagement. The freshness of the clip also adds to its potential.",
+  "post_utc": "2026-12-06 03:00",
+  "post_local": "Sat 10:00 PM ET",
+  "title": "Ronaldo LOLLLL 😭",
+  "hook": "LOLLLL",
+  "context": "Stable Ronaldo live, LOLLLL",
+  "take": "Ronaldo really thought this was a good idea.",
+  "summary": "Stable Ronaldo live: LOLLLL",
+  "tiktok_caption": "Ronaldo in LOLLLL.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Stable Ronaldo live, LOLLLL\n\nFull stream by Stable Ronaldo: https://www.twitch.tv/videos/2949384569?t=8h57m9s\nGo support Stable Ronaldo, all credit to them.\n\n#stableronaldo #ishowspeed #edit #shorts #funny",
+  "key": "2949384569@1074",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ }
+]

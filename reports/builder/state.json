@@ -5,19 +5,19 @@
   "ishowspeed": 1.01,
   "stableronaldo": 0.76,
   "caseoh": 2.99,
-  "xqc": 1.85
+  "xqc": 2.01
  },
  "slot_weight": {
   "2": 1.01,
   "21": 0.31,
-  "8": 1.01,
-  "4": 0.46,
-  "22": 1.48,
+  "8": 0.91,
+  "4": 0.48,
+  "22": 1.49,
   "17": 2.99,
   "6": 2.99,
   "1": 0.31,
   "5": 1.51,
-  "13": 2.28
+  "13": 2.57
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -196,7 +196,10 @@
   "clip_01M8QFKD0TMFWWY0K4NG2NW25F@0",
   "qU8mTPTxjE0@1",
   "2948595916@52",
-  "2947692748@22"
+  "2947692748@22",
+  "2949545691@30",
+  "2949384569@205",
+  "2949384569@1074"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -3393,6 +3396,83 @@
     "script": 0.35,
     "audience": 0.5
    }
+  },
+  "2949545691@30": {
+   "title": "Lacy Defends Yugi In The FaZe Courthouse \ud83d\ude2d",
+   "source": "lacy",
+   "post_utc": "2026-12-06 06:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.43,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   },
+   "video_id": "1ikvHiHPAzI",
+   "words": [
+    "blackballed",
+    "clan",
+    "courthouse",
+    "defends",
+    "faze",
+    "next",
+    "plans",
+    "yugi"
+   ]
+  },
+  "2949384569@205": {
+   "title": "Ronaldo Learns Joe Bart Aura Tip Mid Stream \ud83d\ude2d",
+   "source": "stableronaldo",
+   "post_utc": "2026-12-05 22:00",
+   "recipe": {
+    "length": 25,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "length"
+   },
+   "council": {
+    "trend": 0.55,
+    "study": 0.25,
+    "analytics": 0.46,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "2949384569@1074": {
+   "title": "Ronaldo Can't Keep It Together During Late Stream \ud83d\ude02",
+   "source": "stableronaldo",
+   "post_utc": "2026-12-06 03:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.08,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "punch"
+   },
+   "council": {
+    "trend": 0.55,
+    "study": 0.25,
+    "analytics": 0.5,
+    "live": 0.13,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -3578,9 +3658,19 @@
  },
  "own_results": [
   {
+   "title": "Jynxzi Prepares For Vegas Flight \u2708\ufe0f\ud83d\ude02",
+   "views": 13,
+   "lift": 6.5
+  },
+  {
+   "title": "Speed Announces Dream Comeback \ud83c\udf89",
+   "views": 6,
+   "lift": 3.0
+  },
+  {
    "title": "CaseOh Forgets Who He Invited Over Mid Game \ud83d\ude2d",
-   "views": 14,
-   "lift": 7.0
+   "views": 17,
+   "lift": 8.5
   },
   {
    "title": "Jynxzi Reacts To Unexpected GTA Footage \ud83d\ude2d",
@@ -3609,8 +3699,8 @@
   },
   {
    "title": "Speed Listens To The 2011 Jupiter Incident \ud83d\ude2d",
-   "views": 150,
-   "lift": 75.0
+   "views": 151,
+   "lift": 75.5
   },
   {
    "title": "Speed Asks Usain Bolt If He Can Go Pro \ud83c\udfc3\u26a1",
@@ -3669,8 +3759,8 @@
   },
   {
    "title": "Jynxzi Wins Gamer Of The Year At The Streamer Awards \ud83c\udfc6\ud83d\udd25",
-   "views": 57,
-   "lift": 28.5
+   "views": 58,
+   "lift": 29.0
   },
   {
    "title": "Jynxzi: \"Evan Burger\" \ud83d\ude31",
@@ -3716,16 +3806,6 @@
    "title": "xQc Can't Believe He Pulled This Off At X Presses Lang \ud83d\udd25",
    "views": 0,
    "lift": 0.0
-  },
-  {
-   "title": "Speed And Derek Jeter Go Crazy \ud83d\udd25",
-   "views": 4,
-   "lift": 2.0
-  },
-  {
-   "title": "Speed And Derek Jeter Can't Believe It \ud83d\udd25",
-   "views": 20,
-   "lift": 10.0
   }
  ],
  "tiktok": {
@@ -3743,7 +3823,6 @@
   }
  },
  "chat_spikes": {
-  "Kush1FqnhbU": [],
   "uGSJvEfax_c": [
    {
     "t": 18264,
@@ -5128,7 +5207,8 @@
      "LLLLL cheater"
     ]
    }
-  ]
+  ],
+  "Lfk3978r_8k": []
  },
  "edit": {
   "stats": {
