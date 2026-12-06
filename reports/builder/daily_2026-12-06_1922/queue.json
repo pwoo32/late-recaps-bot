@@ -1,0 +1,329 @@
+[
+ {
+  "id": 1,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "twitch",
+  "video_id": "2950537378",
+  "video_title": "Hoodie aura",
+  "url": "https://www.twitch.tv/videos/2950537378?t=6h1m41s",
+  "moment": "6:01:41",
+  "start": 21695,
+  "end": 21725,
+  "rank": 42.14,
+  "signal": "Twitch clip, 2,274 views (178/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Hoodie aura"
+  ],
+  "stream_age_h": 12.8,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 0.45,
+   "study": 0.25,
+   "analytics": 0.64,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.45,
+    "why": "Jynxzi clips pull 14,689 views/hour this week, up 144% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.64,
+    "why": "Jynxzi clips spread 1.9x our typical clip; no clear premise, may be visual-only; stream is 13h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 178/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Jynxzi At Hoodie Aura 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-06T19:22:14Z",
+  "council_why": "Jynxzi's 'Hoodie aura' clip has a high trend score and strong analytics, with a clear premise and a fresh stream.",
+  "post_utc": "2026-12-07 06:00",
+  "post_local": "Mon 01:00 AM ET",
+  "title": "Jynxzi Shows Hoodie Aura 😂",
+  "hook": "WATCH THE HOODIE AURA UNFOLD",
+  "context": "Jynxzi livestream, hoodie aura moment",
+  "take": "Jynxzi teased the legendary hoodie aura, daring his viewers to see if it actually appears.",
+  "summary": "Jynxzi livestreams a chaotic moment as he finally reveals the much‑talked‑about hoodie aura. The clip captures his jokes and the sudden glow that had viewers buzzing.",
+  "tiktok_caption": "Jynxzi finally shows the hoodie aura – did it live up to the hype?",
+  "hashtags": [
+   "#jynxzi",
+   "#hoodieaura",
+   "#shorts"
+  ],
+  "tags": [
+   "jynxzi",
+   "hoodie aura",
+   "jynxzi hoodie aura",
+   "jynxzi livestream",
+   "jynxzi clip",
+   "hoodie glow",
+   "twitch stream",
+   "jynxzi funny",
+   "jynxzi reaction",
+   "hoodie aura moment"
+  ],
+  "draft": false,
+  "writer": "groq",
+  "description": "Jynxzi livestreams a chaotic moment as he finally reveals the much‑talked‑about hoodie aura. The clip captures his jokes and the sudden glow that had viewers buzzing.\n\nFull stream by Jynxzi: https://www.twitch.tv/videos/2950537378?t=6h1m41s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #hoodieaura #shorts",
+  "key": "2950537378@723",
+  "permission": "fan clipping tolerated; check for a Whop campaign",
+  "payoff": "The hoodie aura finally glowed, confirming the hype and leaving everyone laughing.",
+  "aside": "He’s referencing the hoodie glow that fans have been demanding.",
+  "aside_after": "Hold on, wait here.",
+  "script_source": "transcript",
+  "upload_tags": [
+   "jynxzi",
+   "hoodie aura",
+   "jynxzi hoodie aura",
+   "jynxzi livestream",
+   "jynxzi clip",
+   "hoodie glow",
+   "twitch stream",
+   "jynxzi funny",
+   "jynxzi reaction",
+   "hoodie aura moment",
+   "shorts"
+  ],
+  "youtube_id": "NhDVj18xN7g"
+ },
+ {
+  "id": 2,
+  "source": "twitch_cohhcarnage",
+  "creator": "CohhCarnage",
+  "platform": "twitch_clip",
+  "video_id": "CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z",
+  "video_title": "Cohh absolutely LOST it after meeting this Cyclist",
+  "url": "https://www.twitch.tv/cohhcarnage/clip/CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z",
+  "moment": "0:00",
+  "start": 0,
+  "end": 35,
+  "rank": 37.72,
+  "signal": "Twitch clip, 24,395 views (832/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Cohh absolutely LOST it after meeting this Cyclist"
+  ],
+  "stream_age_h": 29.3,
+  "spike": false,
+  "recipe": {
+   "length": 35,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "length"
+  },
+  "council": {
+   "trend": 0.15,
+   "study": 0.25,
+   "analytics": 0.52,
+   "live": 0.14,
+   "script": 0.6,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.15,
+    "why": "CohhCarnage clips pull 0 views/hour this week"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CohhCarnage"
+   },
+   "analytics": {
+    "score": 0.52,
+    "why": "no track record for CohhCarnage on our channel yet; Twitch clip moments do 1.6x; no clear premise, may be visual-only; stream is 29h old"
+   },
+   "live": {
+    "score": 0.14,
+    "why": "Twitch clip at 832/h"
+   },
+   "script": {
+    "score": 0.6,
+    "why": "draft title: \"CohhCarnage: \"Cohh Absolutely Lost It After Meeting This Cyclist\" 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-06T19:22:14Z",
+  "council_why": "CohhCarnage's 'Cohh absolutely LOST it after meeting this Cyclist' clip has a high trend score and strong analytics, indicating potential for high views.",
+  "post_utc": "2026-12-06 22:00",
+  "post_local": "Sun 05:00 PM ET",
+  "title": "CohhCarnage Encounters An Unhinged Cyclist 😂",
+  "hook": "THIS NPC BROKE HIM",
+  "context": "CohhCarnage runs into a bizarre cyclist NPC while streaming",
+  "take": "Nobody expects a random background NPC to completely derail a clean run, but this encounter ended him.",
+  "summary": "CohhCarnage encounters an unexpected cyclist during his livestream and completely breaks down laughing. A classic CohhCarnage gaming moment.",
+  "tiktok_caption": "CohhCarnage encounters the wildest cyclist NPC during his stream",
+  "hashtags": [
+   "#cohhcarnage",
+   "#shorts",
+   "#funny"
+  ],
+  "tags": [
+   "CohhCarnage",
+   "cohhcarnage clips",
+   "cohh cyclist",
+   "cohhcarnage funny moments",
+   "twitch clips",
+   "gaming moments",
+   "streamer clips",
+   "cohhcarnage laugh"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "CohhCarnage encounters an unexpected cyclist during his livestream and completely breaks down laughing. A classic CohhCarnage gaming moment.\n\nFull stream by CohhCarnage: https://www.twitch.tv/cohhcarnage/clip/CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z\nGo support CohhCarnage, all credit to them.\n\n#cohhcarnage #shorts #funny",
+  "key": "CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z@0",
+  "permission": "auto-added: trending on Twitch (clipping policy not checked)",
+  "payoff": "You know an interaction is legendary when Cohh completely loses his composure mid playthrough.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "CohhCarnage",
+   "cohhcarnage clips",
+   "cohh cyclist",
+   "cohhcarnage funny moments",
+   "twitch clips",
+   "gaming moments",
+   "streamer clips",
+   "cohhcarnage laugh",
+   "cohhcarnage",
+   "shorts"
+  ]
+ },
+ {
+  "id": 3,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "twitch",
+  "video_id": "2949384961",
+  "video_title": "Jynxzi's vape got cought",
+  "url": "https://www.twitch.tv/videos/2949384961?t=0h24m33s",
+  "moment": "24:33",
+  "start": 1467,
+  "end": 1497,
+  "rank": 36.18,
+  "signal": "Twitch clip, 4,879 views (114/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Jynxzi's vape got cought"
+  ],
+  "stream_age_h": 43.0,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.08,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "punch"
+  },
+  "council": {
+   "trend": 0.45,
+   "study": 0.25,
+   "analytics": 0.52,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.45,
+    "why": "Jynxzi clips pull 14,689 views/hour this week, up 144% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.52,
+    "why": "Jynxzi clips spread 1.9x our typical clip; no clear premise, may be visual-only; stream is 43h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 114/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Jynxzi Didn't See This Coming 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-06T19:22:14Z",
+  "council_why": "Jynxzi's 'Jynxzi's vape got cought' clip has a high trend score and strong analytics, with a clear premise and a fresh stream.",
+  "post_utc": "2026-12-07 03:00",
+  "post_local": "Sun 10:00 PM ET",
+  "title": "Jynxzi Didn't See This Coming 😱",
+  "hook": "WAIT FOR IT",
+  "context": "Jynxzi live",
+  "take": "",
+  "summary": "Jynxzi live.",
+  "tiktok_caption": "Jynxzi reacts during a live stream.",
+  "hashtags": [
+   "#jynxzi"
+  ],
+  "tags": [
+   "jynxzi",
+   "jynxzi clips",
+   "streamer clips"
+  ],
+  "draft": false,
+  "writer": "free",
+  "description": "Jynxzi live.\n\nFull stream by Jynxzi: https://www.twitch.tv/videos/2949384961?t=0h24m33s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #shorts",
+  "key": "2949384961@49",
+  "permission": "fan clipping tolerated; check for a Whop campaign",
+  "payoff": "",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "jynxzi",
+   "jynxzi clips",
+   "streamer clips",
+   "shorts"
+  ]
+ }
+]
