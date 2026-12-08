@@ -3559,8 +3559,8 @@
   "@TheDiaryOfACEO": "UCGq-a57w-aPwyi3pW7XLiHw"
  },
  "review": {
-  "at": "2026-12-06 19:21",
-  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-12-06_1921/report.md",
+  "at": "2026-12-08 00:33",
+  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-12-08_0033/report.md",
   "lessons": {
    "titles": [
     "Creator name first, then a bet or question in plain verbs, and never the result. Add a named guest or celebrity when one exists.",
@@ -3585,15 +3585,15 @@
    ]
   },
   "typical_views": 3.3,
-  "feed_tested": "5 of 8",
+  "feed_tested": "4 of 6",
   "make_more": [
-   "morning (6am-noon ET) (post time): 5 clips, 3 got a real feed test, typically 14 views, 2.2x our typical clip, 38% stayed past the swipe",
-   "CaseOh (creator): 3 clips, 3 got a real feed test, typically 17 views, 2.0x our typical clip, 49% stayed past the swipe",
+   "morning (6am-noon ET) (post time): 5 clips, 3 got a real feed test, typically 14 views, 2.2x our typical clip, 37% stayed past the swipe",
+   "CaseOh (creator): 3 clips, 3 got a real feed test, typically 17 views, 2.0x our typical clip, 48% stayed past the swipe",
    "Jynxzi (creator): 17 clips, 8 got a real feed test, typically 8 views, 1.9x our typical clip, 41% stayed past the swipe",
-   "Twitch clip (found by): 15 clips, 7 got a real feed test, typically 6 views, 1.6x our typical clip, 41% stayed past the swipe",
-   "quote title (Creator: \"line\") (title): 6 clips, 3 got a real feed test, typically 7 views, 1.6x our typical clip, 33% stayed past the swipe",
-   "31-45s (length): 16 clips, 6 got a real feed test, typically 6 views, 1.5x our typical clip, 47% stayed past the swipe",
-   "chat spike (found by): 14 clips, 6 got a real feed test, typically 6 views, 1.4x our typical clip, 33% stayed past the swipe",
+   "Twitch clip (found by): 15 clips, 7 got a real feed test, typically 7 views, 1.6x our typical clip, 40% stayed past the swipe",
+   "quote title (Creator: \"line\") (title): 6 clips, 3 got a real feed test, typically 7 views, 1.5x our typical clip, 33% stayed past the swipe",
+   "31-45s (length): 16 clips, 6 got a real feed test, typically 6 views, 1.5x our typical clip, 45% stayed past the swipe",
+   "chat spike (found by): 14 clips, 6 got a real feed test, typically 6 views, 1.4x our typical clip, 34% stayed past the swipe",
    "says what happens (hook): 31 clips, 10 got a real feed test, typically 5 views, 1.4x our typical clip, 48% stayed past the swipe",
    "over 45s (length): 12 clips, typically 237 views, 3.7x our typical TikTok clip (on TikTok)",
    "Kai Cenat (creator): 5 clips, typically 225 views, 2.7x our typical TikTok clip (on TikTok)",
@@ -3609,7 +3609,7 @@
    "stock reaction (Goes Crazy, Can't Believe...) (title): 11 clips, 2 got a real feed test, typically 1 views, 0.6x our typical clip, 33% stayed past the swipe",
    "over 45s (length): 23 clips, 4 got a real feed test, typically 2 views, 0.7x our typical clip, 65% stayed past the swipe",
    "generic tease (WAIT FOR IT...) (hook): 7 clips, 2 got a real feed test, typically 2 views, 0.7x our typical clip, 32% stayed past the swipe",
-   "viewer timestamp comments (found by): 36 clips, 5 got a real feed test, typically 2 views, 0.7x our typical clip, 56% stayed past the swipe",
+   "viewer timestamp comments (found by): 36 clips, 5 got a real feed test, typically 2 views, 0.7x our typical clip, 55% stayed past the swipe",
    "question (hook): 20 clips, 4 got a real feed test, typically 2 views, 0.8x our typical clip, 51% stayed past the swipe",
    "afternoon (noon-5pm ET) (post time): 3 clips, typically 0 views, 0.1x our typical TikTok clip (on TikTok)",
    "generic tease (WAIT FOR IT...) (hook): 3 clips, typically 2 views, 0.2x our typical TikTok clip (on TikTok)",
@@ -3623,41 +3623,41 @@
    "stake or challenge (hook): 4 clips, typically 29 views, 0.8x our typical TikTok clip (on TikTok)"
   ],
   "source_score": {
-   "jynxzi": 1.92,
+   "jynxzi": 1.91,
    "ishowspeed": 1.04,
    "caseoh": 2.0,
    "xqc": 0.9,
    "lacy": 0.69,
-   "theburntpeanut": 1.09,
-   "stableronaldo": 0.86,
+   "theburntpeanut": 1.13,
+   "stableronaldo": 0.85,
    "twitch_dinah": 1.2,
    "kai_cenat": 0.5,
    "n3on": 0.69,
-   "adin_ross": 0.83
+   "adin_ross": 0.82
   },
   "hour_score": {
    "13": 2.0,
    "6": 1.86,
    "4": 0.72,
-   "22": 1.43,
-   "8": 1.0,
+   "22": 1.45,
+   "8": 0.99,
    "5": 0.97,
    "1": 0.61,
    "18": 0.64,
    "17": 1.05,
    "21": 0.82,
-   "2": 0.59
+   "2": 0.58
   },
   "levers": {
    "found by": {
-    "Twitch clip": 1.58,
+    "Twitch clip": 1.59,
     "chat spike": 1.41,
     "viewer timestamp comments": 0.72
    },
    "stream age at post": {
     "12-48h": 1.04,
     "over 48h": 1.02,
-    "under 12h": 0.91
+    "under 12h": 0.9
    }
   },
   "length_hint": 35,
@@ -3665,8 +3665,8 @@
    {
     "title": "Speed Listens To The 2011 Jupiter Incident \ud83d\ude2d",
     "views": 153,
-    "avg_viewed": 57.11999999999999,
-    "stayed": 0.4899328859060403,
+    "avg_viewed": 56.720000000000006,
+    "stayed": 0.5032679738562091,
     "verdict": null
    },
    {
@@ -3680,7 +3680,7 @@
     "title": "Jynxzi Wins Gamer Of The Year At The Streamer Awards \ud83c\udfc6\ud83d\udd25",
     "views": 58,
     "avg_viewed": 55.59,
-    "stayed": 0.45614035087719296,
+    "stayed": 0.4482758620689655,
     "verdict": null
    },
    {
@@ -3693,8 +3693,8 @@
    {
     "title": "Jynxzi Prepares For Vegas Flight \u2708\ufe0f\ud83d\ude02",
     "views": 36,
-    "avg_viewed": null,
-    "stayed": null,
+    "avg_viewed": 36.64,
+    "stayed": 0.3888888888888889,
     "verdict": null
    },
    {
@@ -3729,7 +3729,7 @@
     "title": "xQc Calls Out Nick Eh 30 Over News Drama \ud83d\ude2d",
     "views": 10,
     "avg_viewed": 56.36,
-    "stayed": 0.5,
+    "stayed": 0.4,
     "verdict": null
    }
   ]
@@ -3891,7 +3891,7 @@
   "mode": "inbox",
   "stalled": {
    "since": "2026-11-14",
-   "checked": "2026-12-06 19:21",
+   "checked": "2026-12-08 00:33",
    "views": [
     0,
     0,
