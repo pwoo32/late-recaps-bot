@@ -397,5 +397,26 @@
   "crowd": 1.3,
   "best_clip_vph": 1845,
   "clips_24h": 3
+ },
+ "twitch_tminnzy": {
+  "name": "Tminnzy",
+  "short": "Tminnzy",
+  "niche": "streamer",
+  "twitch": "tminnzy",
+  "aliases": [
+   "tminnzy"
+  ],
+  "hashtags": [
+   "#tminnzy"
+  ],
+  "permission": "auto-added: trending on Twitch (clipping policy not checked)",
+  "campaign_cpm": null,
+  "first_seen": "2026-12-08T05:54:12+00:00",
+  "last_seen": "2026-12-08T05:54:12+00:00",
+  "trending": true,
+  "crowd_channels": 0,
+  "crowd": 1.3,
+  "best_clip_vph": 3037,
+  "clips_24h": 1
  }
 }

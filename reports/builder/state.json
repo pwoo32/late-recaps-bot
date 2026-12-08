@@ -2,23 +2,23 @@
  "source_weight": {
   "jynxzi": 2.99,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.87,
-  "stableronaldo": 0.66,
+  "ishowspeed": 0.79,
+  "stableronaldo": 0.6,
   "caseoh": 2.99,
-  "xqc": 1.99,
-  "lacy": 1.4
+  "xqc": 1.86,
+  "lacy": 1.71
  },
  "slot_weight": {
-  "2": 0.87,
-  "21": 2.03,
-  "8": 0.71,
-  "4": 0.43,
-  "22": 1.29,
+  "2": 0.79,
+  "21": 2.42,
+  "8": 0.63,
+  "4": 0.39,
+  "22": 1.17,
   "17": 2.99,
   "6": 2.99,
   "1": 0.31,
-  "5": 1.31,
-  "13": 2.84
+  "5": 1.19,
+  "13": 2.9
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -206,7 +206,10 @@
   "2949384961@49",
   "2951684585@77",
   "2951696083@61",
-  "FWJVFJXMqPU@106"
+  "FWJVFJXMqPU@106",
+  "2951696083@43",
+  "2951372661@215",
+  "2951684585@57"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -3634,6 +3637,86 @@
     "script": 1.0,
     "audience": 0.5
    }
+  },
+  "2951696083@43": {
+   "title": "Jynxzi Catches Fan Trying To Enter His Hotel Room \ud83d\ude2d",
+   "source": "jynxzi",
+   "post_utc": "2026-12-08 06:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 0.31,
+    "study": 0.25,
+    "analytics": 0.78,
+    "live": 0.1,
+    "script": 0.35,
+    "audience": 0.5
+   },
+   "video_id": "8Hsk5-8p42k",
+   "words": [
+    "catches",
+    "chaotic",
+    "enter",
+    "hotel",
+    "jynxzi's",
+    "recaps",
+    "room",
+    "there",
+    "tried",
+    "vegas",
+    "weren't"
+   ]
+  },
+  "2951372661@215": {
+   "title": "Ronaldo Tries The New Fortnite Season \ud83d\ude2d",
+   "source": "stableronaldo",
+   "post_utc": "2026-12-08 13:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.08,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "punch"
+   },
+   "council": {
+    "trend": 0.81,
+    "study": 0.25,
+    "analytics": 0.39,
+    "live": 0.1,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "2951684585@57": {
+   "title": "CaseOh At Cool \ud83d\ude31",
+   "source": "caseoh",
+   "post_utc": "2026-12-08 17:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "slow",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "beat"
+   },
+   "council": {
+    "trend": 0.19,
+    "study": 0.25,
+    "analytics": 0.59,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -3820,8 +3903,8 @@
  "own_results": [
   {
    "title": "Lacy Defends Yugi In The FaZe Courthouse \ud83d\ude2d",
-   "views": 12,
-   "lift": 4.0
+   "views": 13,
+   "lift": 4.33
   },
   {
    "title": "Jynxzi Prepares For Vegas Flight \u2708\ufe0f\ud83d\ude02",
@@ -3984,80 +4067,6 @@
   }
  },
  "chat_spikes": {
-  "GcbFPry2Jtk": [
-   {
-    "t": 17194,
-    "ratio": 31.0,
-    "msgs": 87,
-    "sample": [
-     "L",
-     "w",
-     "Shannon L",
-     "L",
-     "w"
-    ]
-   },
-   {
-    "t": 14289,
-    "ratio": 12.3,
-    "msgs": 68,
-    "sample": [
-     "w",
-     "w",
-     "w",
-     "W",
-     "w"
-    ]
-   },
-   {
-    "t": 10209,
-    "ratio": 11.7,
-    "msgs": 92,
-    "sample": [
-     "L",
-     "L crash",
-     "L",
-     "l",
-     "l"
-    ]
-   },
-   {
-    "t": 6699,
-    "ratio": 9.9,
-    "msgs": 89,
-    "sample": [
-     "L",
-     "L",
-     "l",
-     "LL",
-     "L"
-    ]
-   },
-   {
-    "t": 15304,
-    "ratio": 8.4,
-    "msgs": 104,
-    "sample": [
-     "w",
-     "w",
-     "w",
-     "ww",
-     "W"
-    ]
-   },
-   {
-    "t": 15864,
-    "ratio": 8.3,
-    "msgs": 117,
-    "sample": [
-     "w",
-     "w",
-     "w",
-     "w",
-     "w"
-    ]
-   }
-  ],
   "xQ7NFneY6Fo": [
    {
     "t": 10029,
@@ -5296,7 +5305,8 @@
   "Lfk3978r_8k": [],
   "flhibZHL_R0": [],
   "FWJVFJXMqPU": [],
-  "1i3PZKsUFQM": []
+  "1i3PZKsUFQM": [],
+  "WZtYvZv8YWQ": []
  },
  "edit": {
   "stats": {

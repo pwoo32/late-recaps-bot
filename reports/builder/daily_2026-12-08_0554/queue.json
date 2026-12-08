@@ -1,0 +1,335 @@
+[
+ {
+  "id": 1,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "twitch",
+  "video_id": "2951696083",
+  "video_title": "kid tries to get in jynxzi's hotel room while they weren't there",
+  "url": "https://www.twitch.tv/videos/2951696083?t=0h21m32s",
+  "moment": "21:32",
+  "start": 1286,
+  "end": 1316,
+  "rank": 34.59,
+  "signal": "Twitch clip, 2,060 views (79/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "kid tries to get in jynxzi's hotel room while they weren't there"
+  ],
+  "stream_age_h": 26.2,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 0.31,
+   "study": 0.25,
+   "analytics": 0.78,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.31,
+    "why": "Jynxzi clips pull 24,779 views/hour this week, up 68% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.78,
+    "why": "Jynxzi clips spread 1.9x our typical clip; has a spoken premise (bet/question/challenge); stream is 26h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 79/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Jynxzi At Kid Tries 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-08T05:54:12Z",
+  "council_why": "Jynxzi's clip has a clear spoken premise, high viewer engagement, and strong historical performance, making it highly likely to perform well.",
+  "post_utc": "2026-12-08 06:00",
+  "post_local": "Tue 01:00 AM ET",
+  "title": "Jynxzi Catches Fan Trying To Enter His Hotel Room 😭",
+  "hook": "HE TRIED TO ENTER HIS ROOM",
+  "context": "Jynxzi recaps his chaotic Vegas stream",
+  "take": "Leaking your real name online backfires fast when wild viewers actually try pulling up to your hotel.",
+  "summary": "Jynxzi explains how a fan tried to break into his hotel room by claiming Nicholas Stewart was expecting him. He recaps the crazy Vegas trip after streaming with Joe Bart and Stable Ronaldo.",
+  "tiktok_caption": "Jynxzi reveals a kid tried checking into his hotel room using his real name",
+  "hashtags": [
+   "#jynxzi",
+   "#clips",
+   "#streamer"
+  ],
+  "tags": [
+   "jynxzi",
+   "jynxzi clips",
+   "nicholas stewart",
+   "jynxzi hotel",
+   "jynxzi vegas",
+   "joe bart",
+   "stable ronaldo",
+   "lospollostv",
+   "jynxzi irl",
+   "twitch clips"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Jynxzi explains how a fan tried to break into his hotel room by claiming Nicholas Stewart was expecting him. He recaps the crazy Vegas trip after streaming with Joe Bart and Stable Ronaldo.\n\nFull stream by Jynxzi: https://www.twitch.tv/videos/2951696083?t=0h21m32s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #clips #streamer #shorts",
+  "key": "2951696083@43",
+  "permission": "fan clipping tolerated; check for a Whop campaign",
+  "payoff": "Trying to check into a streamer's room using his government name is completely unhinged.",
+  "aside": "A random kid actually gave the front desk Jynxzi's real legal name.",
+  "aside_after": "never meet your heroes",
+  "script_source": "transcript",
+  "upload_tags": [
+   "jynxzi",
+   "jynxzi clips",
+   "nicholas stewart",
+   "jynxzi hotel",
+   "jynxzi vegas",
+   "joe bart",
+   "stable ronaldo",
+   "lospollostv",
+   "jynxzi irl",
+   "twitch clips",
+   "shorts"
+  ],
+  "youtube_id": "8Hsk5-8p42k"
+ },
+ {
+  "id": 2,
+  "source": "stableronaldo",
+  "creator": "Stable Ronaldo",
+  "platform": "twitch",
+  "video_id": "2951372661",
+  "video_title": "ron plays new season of fn",
+  "url": "https://www.twitch.tv/videos/2951372661?t=1h47m30s",
+  "moment": "1:47:30",
+  "start": 6444,
+  "end": 6474,
+  "rank": 16.51,
+  "signal": "Twitch clip, 2,865 views (91/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "ron plays new season of fn"
+  ],
+  "stream_age_h": 31.7,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.08,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "punch"
+  },
+  "council": {
+   "trend": 0.81,
+   "study": 0.25,
+   "analytics": 0.39,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.81,
+    "why": "Ronaldo clips pull 21,378 views/hour this week, up 322% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Ronaldo"
+   },
+   "analytics": {
+    "score": 0.39,
+    "why": "Ronaldo clips spread 0.8x our typical clip; no clear premise, may be visual-only; stream is 32h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 91/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Ronaldo At Ron Plays New Season 🔥\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-08T05:54:12Z",
+  "council_why": "Ronaldo's clip has the highest historical performance among the candidates, with a significant increase in views, and it's from a top channel, which could drive more views.",
+  "post_utc": "2026-12-08 13:00",
+  "post_local": "Tue 08:00 AM ET",
+  "title": "Ronaldo Tries The New Fortnite Season 😭",
+  "hook": "NEW FORTNITE SEASON GOES WRONG",
+  "context": "Ronaldo dropping into new season",
+  "take": "He promised chat he would master the new Fortnite mechanics on day one, but reality hit immediately.",
+  "summary": "Stable Ronaldo tests out the newest Fortnite season and instantly faces unexpected gameplay moments.",
+  "tiktok_caption": "Ronaldo trying the new Fortnite update 😭",
+  "hashtags": [
+   "#stableronaldo",
+   "#fortnite",
+   "#clips"
+  ],
+  "tags": [
+   "Stable Ronaldo",
+   "Ronaldo clips",
+   "Fortnite new season",
+   "Ronaldo Fortnite",
+   "Twitch clips",
+   "Fortnite update",
+   "Ronaldo funny moments",
+   "FaZe Ronaldo"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Stable Ronaldo tests out the newest Fortnite season and instantly faces unexpected gameplay moments.\n\nFull stream by Stable Ronaldo: https://www.twitch.tv/videos/2951372661?t=1h47m30s\nGo support Stable Ronaldo, all credit to them.\n\n#stableronaldo #fortnite #clips #shorts",
+  "key": "2951372661@215",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Every major Fortnite update proves that skill resets faster than the map changes.",
+  "aside": "He practiced this exact move for hours off stream.",
+  "aside_after": "plays new season",
+  "script_source": "comments",
+  "upload_tags": [
+   "Stable Ronaldo",
+   "Ronaldo clips",
+   "Fortnite new season",
+   "Ronaldo Fortnite",
+   "Twitch clips",
+   "Fortnite update",
+   "Ronaldo funny moments",
+   "FaZe Ronaldo",
+   "stableronaldo",
+   "stable ronaldo",
+   "shorts"
+  ]
+ },
+ {
+  "id": 3,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2951684585",
+  "video_title": "cool man",
+  "url": "https://www.twitch.tv/videos/2951684585?t=0h28m48s",
+  "moment": "28:48",
+  "start": 1722,
+  "end": 1752,
+  "rank": 24.14,
+  "signal": "Twitch clip, 3,009 views (114/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "cool man"
+  ],
+  "stream_age_h": 26.3,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "beat"
+  },
+  "council": {
+   "trend": 0.19,
+   "study": 0.25,
+   "analytics": 0.59,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.19,
+    "why": "CaseOh clips pull 36,088 views/hour this week"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.59,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; stream is 26h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 114/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At Cool 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-08T05:54:12Z",
+  "council_why": "CaseOh's clip has strong historical performance and a clear premise, which could attract a wide audience, despite the slightly lower historical performance compared to Ronaldo.",
+  "post_utc": "2026-12-08 17:00",
+  "post_local": "Tue 12:00 PM ET",
+  "title": "CaseOh At Cool 😱",
+  "hook": "WATCH HIS FACE",
+  "context": "CaseOh live: Cool Man",
+  "take": "",
+  "summary": "CaseOh during \"cool man\". cool man.",
+  "tiktok_caption": "CaseOh At Cool 😳 Did you see that coming?",
+  "hashtags": [
+   "#caseoh",
+   "#cool"
+  ],
+  "tags": [
+   "caseoh",
+   "case oh",
+   "cool",
+   "caseoh clips",
+   "streamer clips"
+  ],
+  "draft": false,
+  "writer": "free",
+  "description": "CaseOh during \"cool man\". cool man.\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2951684585?t=0h28m48s\nGo support CaseOh, all credit to them.\n\n#caseoh #cool #shorts",
+  "key": "2951684585@57",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Best moment of CaseOh's Cool so far, or not even close?",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "caseoh",
+   "case oh",
+   "cool",
+   "caseoh clips",
+   "streamer clips",
+   "shorts"
+  ]
+ }
+]
