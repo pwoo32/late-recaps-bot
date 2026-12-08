@@ -1,0 +1,342 @@
+{
+ "study_run": "channels_streamer_2026-12-08_0033",
+ "median_seconds": 26,
+ "length": [
+  {
+   "bucket": "0-15s",
+   "videos": 78,
+   "channels": 6,
+   "median_views": 149912,
+   "median_lift": 0.94
+  },
+  {
+   "bucket": "15-30s",
+   "videos": 232,
+   "channels": 10,
+   "median_views": 346767,
+   "median_lift": 1.04
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 127,
+   "channels": 9,
+   "median_views": 316467,
+   "median_lift": 0.85
+  },
+  {
+   "bucket": "45-60s",
+   "videos": 60,
+   "channels": 6,
+   "median_views": 1590596,
+   "median_lift": 1.43
+  }
+ ],
+ "cadence_median": 1.225,
+ "cadence_p75": 1.94,
+ "top_hours": [
+  [
+   6,
+   2.073505835640936
+  ],
+  [
+   17,
+   1.7828389722194689
+  ],
+  [
+   14,
+   1.454339577647046
+  ],
+  [
+   5,
+   1.369693158245492
+  ]
+ ],
+ "hashtags": [
+  [
+   "#ishowspeed",
+   255
+  ],
+  [
+   "#edit",
+   237
+  ],
+  [
+   "#shorts",
+   237
+  ],
+  [
+   "#kaicenat",
+   151
+  ],
+  [
+   "#funny",
+   128
+  ],
+  [
+   "#rakai",
+   90
+  ],
+  [
+   "#viral",
+   89
+  ],
+  [
+   "#clips",
+   89
+  ],
+  [
+   "#fyp",
+   88
+  ],
+  [
+   "#wholesome",
+   76
+  ],
+  [
+   "#lospollostv",
+   76
+  ],
+  [
+   "#streamer",
+   71
+  ]
+ ],
+ "hooks": [
+  [
+   "jynxzi reacts to",
+   3
+  ],
+  [
+   "kai cenat was",
+   2
+  ],
+  [
+   "kai tried to",
+   2
+  ],
+  [
+   "they laughed at",
+   2
+  ]
+ ],
+ "title_chars": 49,
+ "title_cmp": {
+  "emoji": [
+   1.0,
+   1.0
+  ],
+  "question": [
+   0.01,
+   0.02
+  ],
+  "exclaim": [
+   0.25,
+   0.24
+  ],
+  "number": [
+   0.16,
+   0.12
+  ],
+  "quote": [
+   0.04,
+   0.09
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.0
+  ]
+ },
+ "sources": [
+  [
+   "ishowspeed",
+   110
+  ],
+  [
+   "wholesome",
+   66
+  ],
+  [
+   "kaicenat",
+   57
+  ],
+  [
+   "rakai",
+   56
+  ],
+  [
+   "tota",
+   42
+  ],
+  [
+   "gta 6",
+   34
+  ],
+  [
+   "ronaldo",
+   14
+  ],
+  [
+   "fanum",
+   13
+  ],
+  [
+   "reece",
+   7
+  ],
+  [
+   "rayquan",
+   5
+  ],
+  [
+   "pudgie",
+   5
+  ],
+  [
+   "duke",
+   5
+  ],
+  [
+   "reggie",
+   5
+  ],
+  [
+   "kevin hart",
+   5
+  ],
+  [
+   "messi",
+   4
+  ]
+ ],
+ "winners": [
+  {
+   "title": "Amy X Speed Most Lovely Moment \u2764\ufe0f #ishowspeed #amy #wholesome",
+   "views": 24900136,
+   "lift": 476.8,
+   "seconds": 54,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Speed Leaked KSI's Number \ud83d\ude02 #ishowspeed #ksi #kaicenat",
+   "views": 14253279,
+   "lift": 273.0,
+   "seconds": 47,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Bro Is Multitalented \ud83d\udd25 #ishowspeed #edit #backflip",
+   "views": 9622798,
+   "lift": 184.3,
+   "seconds": 42,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Speed's GTA 6 Giveaway Lovely Moment \u2764\ufe0f #ishowspeed #wholesome #edit",
+   "views": 9158145,
+   "lift": 175.4,
+   "seconds": 55,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Kai Cenat\u2019s Cameraman Has WAY Too Much Aura \ud83d\ude2d\ud83d\udc80",
+   "views": 10154129,
+   "lift": 148.0,
+   "seconds": 10,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "His DAD Raised Him Right \u2764\ufe0f #ishowspeed #edit",
+   "views": 6094070,
+   "lift": 116.7,
+   "seconds": 57,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Druski DESTROYED Kevin Hart\u2019s $600,000 Chair \ud83d\udc80",
+   "views": 7875766,
+   "lift": 114.8,
+   "seconds": 13,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Kai Turned Into Michael Jackson \ud83e\udd23\ud83d\udcc0",
+   "views": 23214866,
+   "lift": 96.8,
+   "seconds": 27,
+   "channel": "CelebStream"
+  },
+  {
+   "title": "Agent00 Is ALREADY Using Cheat Codes In GTA 6! \ud83d\ude2d\ud83d\udc80",
+   "views": 6083075,
+   "lift": 88.7,
+   "seconds": 9,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Rakai Forget Tota Is From BRAZIL \ud83c\udde7\ud83c\uddf7\ud83e\udd76",
+   "views": 18491717,
+   "lift": 77.1,
+   "seconds": 35,
+   "channel": "CelebStream"
+  },
+  {
+   "title": "Speed Loves Korean \u2764\ufe0f #ishowspeed #edit",
+   "views": 3903264,
+   "lift": 74.7,
+   "seconds": 30,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Speed can speak their language \u2764\ufe0f\u2764\ufe0f#ishowspeed #edit #wholesome",
+   "views": 8391904,
+   "lift": 73.0,
+   "seconds": 17,
+   "channel": "Jiro"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "speed zone 313",
+   "age_months": 4.9,
+   "median_views": 53944,
+   "views_30d": 29655330,
+   "uploads_per_day": 1.23
+  },
+  {
+   "name": "Nexxo Recaps",
+   "age_months": 10.9,
+   "median_views": 3594479,
+   "views_30d": 28486842,
+   "uploads_per_day": 0.7
+  },
+  {
+   "name": "StreamCoreHub",
+   "age_months": 3.2,
+   "median_views": 48036,
+   "views_30d": 23729132,
+   "uploads_per_day": 1.38
+  },
+  {
+   "name": "MouseCenat",
+   "age_months": 3.3,
+   "median_views": 35495,
+   "views_30d": 16865110,
+   "uploads_per_day": 0.57
+  },
+  {
+   "name": "WILDQUESTORA",
+   "age_months": 0.4,
+   "median_views": 12757,
+   "views_30d": 11333681,
+   "uploads_per_day": 0.9
+  },
+  {
+   "name": "aztrooshorts",
+   "age_months": 10.7,
+   "median_views": 62290,
+   "views_30d": 8701852,
+   "uploads_per_day": 0.67
+  }
+ ],
+ "benchmark_median_views": 12757
+}

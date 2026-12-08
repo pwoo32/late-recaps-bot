@@ -1,0 +1,253 @@
+[
+ {
+  "id": 1,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2951684585",
+  "video_title": "what",
+  "url": "https://www.twitch.tv/videos/2951684585?t=0h38m31s",
+  "moment": "38:31",
+  "start": 2305,
+  "end": 2335,
+  "rank": 23.07,
+  "signal": "Twitch clip, 2,109 views (222/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "what"
+  ],
+  "stream_age_h": 9.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 0.19,
+   "study": 0.25,
+   "analytics": 0.67,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.19,
+    "why": "CaseOh clips pull 36,088 views/hour this week"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.67,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; stream is 10h old (fresh)"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 222/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh Didn't See This Coming 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-08T00:34:27Z",
+  "council_why": "CaseOh's clips have a high spread rate (2.0x typical clip) and are fresh, making them highly likely to attract views.",
+  "post_utc": "2026-12-08 06:00",
+  "post_local": "Tue 01:00 AM ET",
+  "title": "CaseOh what 🤯",
+  "hook": "WHAT",
+  "context": "CaseOh live, what",
+  "take": "Nobody in the room saw this coming.",
+  "summary": "CaseOh live: what",
+  "tiktok_caption": "CaseOh in what.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "CaseOh live, what\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2951684585?t=0h38m31s\nGo support CaseOh, all credit to them.\n\n#caseoh #ishowspeed #edit #shorts #kaicenat",
+  "key": "2951684585@77",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 2,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "twitch",
+  "video_id": "2951696083",
+  "video_title": "PARDON???",
+  "url": "https://www.twitch.tv/videos/2951696083?t=0h30m55s",
+  "moment": "30:55",
+  "start": 1849,
+  "end": 1879,
+  "rank": 44.01,
+  "signal": "Twitch clip, 5,407 views (262/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "PARDON???"
+  ],
+  "stream_age_h": 20.7,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.08,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "punch"
+  },
+  "council": {
+   "trend": 0.31,
+   "study": 0.25,
+   "analytics": 0.8,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.31,
+    "why": "Jynxzi clips pull 24,779 views/hour this week, up 68% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.8,
+    "why": "Jynxzi clips spread 1.9x our typical clip; has a spoken premise (bet/question/challenge); stream is 21h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 262/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Jynxzi At Pardon??? 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-08T00:34:27Z",
+  "council_why": "Jynxzi's clips have a strong spread rate (1.9x typical clip) and a clear premise, which can help in capturing the viewer's attention quickly.",
+  "post_utc": "2026-12-08 03:00",
+  "post_local": "Mon 10:00 PM ET",
+  "title": "Jynxzi PARDON 🤯",
+  "hook": "PARDON",
+  "context": "Jynxzi live, PARDON???",
+  "take": "Jynxzi really thought this was a good idea.",
+  "summary": "Jynxzi live: PARDON???",
+  "tiktok_caption": "Jynxzi in PARDON???.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Jynxzi live, PARDON???\n\nFull stream by Jynxzi: https://www.twitch.tv/videos/2951696083?t=0h30m55s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #ishowspeed #edit #shorts #kaicenat",
+  "key": "2951696083@61",
+  "permission": "fan clipping tolerated; check for a Whop campaign"
+ },
+ {
+  "id": 3,
+  "source": "ishowspeed",
+  "creator": "IShowSpeed",
+  "platform": "youtube",
+  "video_id": "FWJVFJXMqPU",
+  "video_title": "irl stream in China 🇨🇳 Shanghai",
+  "url": "https://www.youtube.com/watch?v=FWJVFJXMqPU&t=3181s",
+  "moment": "53:01",
+  "start": 3175,
+  "end": 3205,
+  "rank": 17.9,
+  "signal": "7 timestamp comments, 135 likes",
+  "signals": [
+   "comments"
+  ],
+  "quotes": [
+   "Suddenly he met an Indonesian person",
+   "Indonesia mentioned",
+   "Indonesian everywhere 🇮🇩"
+  ],
+  "stream_age_h": 14.7,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "beat"
+  },
+  "council": {
+   "trend": 0.67,
+   "study": 1.0,
+   "analytics": 0.7,
+   "live": 0.45,
+   "script": 1.0,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.67,
+    "why": "Speed clips pull 580,150 views/hour this week, down 16% since the last scan"
+   },
+   "study": {
+    "score": 1.0,
+    "why": "7 of the top channels' breakout Shorts are Speed clips; Speed is in 110 of their recent titles"
+   },
+   "analytics": {
+    "score": 0.7,
+    "why": "Speed clips spread 1.0x our typical clip; viewer timestamp comments moments do 0.7x; no clear premise, may be visual-only; news people search for (guest China Shanghai), like our only 50+ view Short; stream is 15h old"
+   },
+   "live": {
+    "score": 0.45,
+    "why": "7 timestamp comments, 135 likes"
+   },
+   "script": {
+    "score": 1.0,
+    "why": "draft title: \"Indonesian Leaves Speed Speechless 😱\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-08T00:34:27Z",
+  "council_why": "IShowSpeed's clip has a high spread rate (1.0x typical clip) and a clear premise, which can help in capturing the viewer's attention quickly, and the topic of meeting an Indonesian person is trending.",
+  "post_utc": "2026-12-08 09:00",
+  "post_local": "Tue 04:00 AM ET",
+  "title": "Speed Suddenly he met an Indonesian person 🤯",
+  "hook": "SUDDENLY HE MET AN INDONESIAN PERSON",
+  "context": "IShowSpeed live, irl stream in China 🇨🇳 Shanghai",
+  "take": "Speed really thought this was a good idea.",
+  "summary": "IShowSpeed live: irl stream in China 🇨🇳 Shanghai",
+  "tiktok_caption": "Speed in irl stream in China 🇨🇳 Shanghai.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "IShowSpeed live, irl stream in China 🇨🇳 Shanghai\n\nFull stream by IShowSpeed: https://www.youtube.com/watch?v=FWJVFJXMqPU&t=3181s\nGo support IShowSpeed, all credit to them.\n\n#ishowspeed #speed #edit #shorts #kaicenat",
+  "key": "FWJVFJXMqPU@106",
+  "permission": "fan clipping is widespread and tolerated; no official paid program found (Oct 2026)"
+ }
+]

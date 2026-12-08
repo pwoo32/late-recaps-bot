@@ -1,0 +1,334 @@
+[
+ {
+  "id": 1,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2951684585",
+  "video_title": "what",
+  "url": "https://www.twitch.tv/videos/2951684585?t=0h38m31s",
+  "moment": "38:31",
+  "start": 2305,
+  "end": 2335,
+  "rank": 23.07,
+  "signal": "Twitch clip, 2,109 views (222/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "what"
+  ],
+  "stream_age_h": 9.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 0.19,
+   "study": 0.25,
+   "analytics": 0.67,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.19,
+    "why": "CaseOh clips pull 36,088 views/hour this week"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.67,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; stream is 10h old (fresh)"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 222/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh Didn't See This Coming 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-08T00:34:27Z",
+  "council_why": "CaseOh's clips have a high spread rate (2.0x typical clip) and are fresh, making them highly likely to attract views.",
+  "post_utc": "2026-12-08 06:00",
+  "post_local": "Tue 01:00 AM ET",
+  "title": "CaseOh Defends Josh Getting Snapped Up 😭",
+  "hook": "HE CALLED THIS MOVIE CINEMA",
+  "context": "CaseOh reviews the wildest movie scene mid-stream",
+  "take": "Nobody defends terrible cinema quite like him, especially when a character gets taken out completely unprovoked.",
+  "summary": "CaseOh reacts to a hilarious movie scene where Josh gets snapped up and explains why the moment is pure cinema.",
+  "tiktok_caption": "CaseOh really defended Josh getting snapped up like it was peak cinema #caseoh #livestream #caseohclips #streamerclips #clips",
+  "hashtags": [
+   "#caseoh",
+   "#clips",
+   "#funny"
+  ],
+  "tags": [
+   "caseoh",
+   "caseoh clips",
+   "caseoh funny moments",
+   "caseoh stream",
+   "caseoh movie",
+   "caseoh reacts",
+   "josh got snapped up",
+   "caseoh cinema",
+   "twitch clips"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "CaseOh reacts to a hilarious movie scene where Josh gets snapped up and explains why the moment is pure cinema.\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2951684585?t=0h38m31s\nGo support CaseOh, all credit to them.\n\n#caseoh #clips #funny #shorts",
+  "key": "2951684585@77",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "He truly thinks getting snapped up instantly qualifies as peak cinema.",
+  "aside": "He cannot fathom anyone surviving that exact scene.",
+  "aside_after": "Josh got snapped up",
+  "script_source": "transcript",
+  "upload_tags": [
+   "caseoh",
+   "caseoh clips",
+   "caseoh funny moments",
+   "caseoh stream",
+   "caseoh movie",
+   "caseoh reacts",
+   "josh got snapped up",
+   "caseoh cinema",
+   "twitch clips",
+   "case oh",
+   "shorts"
+  ],
+  "youtube_id": "iy3Nx63hDj0",
+  "tiktok_id": "v_inbox_file~v2.7716726780127758349",
+  "tiktok_post_at": "2026-12-07T21:30-05:00"
+ },
+ {
+  "id": 2,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "twitch",
+  "video_id": "2951696083",
+  "video_title": "PARDON???",
+  "url": "https://www.twitch.tv/videos/2951696083?t=0h30m55s",
+  "moment": "30:55",
+  "start": 1849,
+  "end": 1879,
+  "rank": 44.01,
+  "signal": "Twitch clip, 5,407 views (262/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "PARDON???"
+  ],
+  "stream_age_h": 20.7,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.08,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "punch"
+  },
+  "council": {
+   "trend": 0.31,
+   "study": 0.25,
+   "analytics": 0.8,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.31,
+    "why": "Jynxzi clips pull 24,779 views/hour this week, up 68% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.8,
+    "why": "Jynxzi clips spread 1.9x our typical clip; has a spoken premise (bet/question/challenge); stream is 21h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 262/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Jynxzi At Pardon??? 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-08T00:34:27Z",
+  "council_why": "Jynxzi's clips have a strong spread rate (1.9x typical clip) and a clear premise, which can help in capturing the viewer's attention quickly.",
+  "post_utc": "2026-12-08 03:00",
+  "post_local": "Mon 10:00 PM ET",
+  "title": "Jynxzi At Pardon??? 😱",
+  "hook": "WATCH HIS FACE",
+  "context": "Jynxzi live: Pardon???",
+  "take": "",
+  "summary": "Jynxzi during \"PARDON???\".",
+  "tiktok_caption": "Jynxzi At Pardon??? 😳 Was this real?",
+  "hashtags": [
+   "#jynxzi",
+   "#pardon"
+  ],
+  "tags": [
+   "jynxzi",
+   "pardon",
+   "jynxzi clips",
+   "streamer clips"
+  ],
+  "draft": false,
+  "writer": "free",
+  "description": "Jynxzi during \"PARDON???\".\n\nFull stream by Jynxzi: https://www.twitch.tv/videos/2951696083?t=0h30m55s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #pardon #shorts",
+  "key": "2951696083@61",
+  "permission": "fan clipping tolerated; check for a Whop campaign",
+  "payoff": "Best moment of Jynxzi's Pardon??? so far, or not even close?",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "jynxzi",
+   "pardon",
+   "jynxzi clips",
+   "streamer clips",
+   "shorts"
+  ]
+ },
+ {
+  "id": 3,
+  "source": "ishowspeed",
+  "creator": "IShowSpeed",
+  "platform": "youtube",
+  "video_id": "FWJVFJXMqPU",
+  "video_title": "irl stream in China 🇨🇳 Shanghai",
+  "url": "https://www.youtube.com/watch?v=FWJVFJXMqPU&t=3181s",
+  "moment": "53:01",
+  "start": 3175,
+  "end": 3205,
+  "rank": 17.9,
+  "signal": "7 timestamp comments, 135 likes",
+  "signals": [
+   "comments"
+  ],
+  "quotes": [
+   "Suddenly he met an Indonesian person",
+   "Indonesia mentioned",
+   "Indonesian everywhere 🇮🇩"
+  ],
+  "stream_age_h": 14.7,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "beat"
+  },
+  "council": {
+   "trend": 0.67,
+   "study": 1.0,
+   "analytics": 0.7,
+   "live": 0.45,
+   "script": 1.0,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.67,
+    "why": "Speed clips pull 580,150 views/hour this week, down 16% since the last scan"
+   },
+   "study": {
+    "score": 1.0,
+    "why": "7 of the top channels' breakout Shorts are Speed clips; Speed is in 110 of their recent titles"
+   },
+   "analytics": {
+    "score": 0.7,
+    "why": "Speed clips spread 1.0x our typical clip; viewer timestamp comments moments do 0.7x; no clear premise, may be visual-only; news people search for (guest China Shanghai), like our only 50+ view Short; stream is 15h old"
+   },
+   "live": {
+    "score": 0.45,
+    "why": "7 timestamp comments, 135 likes"
+   },
+   "script": {
+    "score": 1.0,
+    "why": "draft title: \"Indonesian Leaves Speed Speechless 😱\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-08T00:34:27Z",
+  "council_why": "IShowSpeed's clip has a high spread rate (1.0x typical clip) and a clear premise, which can help in capturing the viewer's attention quickly, and the topic of meeting an Indonesian person is trending.",
+  "post_utc": "2026-12-08 09:00",
+  "post_local": "Tue 04:00 AM ET",
+  "title": "Speed Runs Into Indonesian Fan In Shanghai 🇮🇩😭",
+  "hook": "HE DID NOT EXPECT THIS",
+  "context": "Speed IRL streaming across Shanghai streets",
+  "take": "Thousands of miles across Shanghai looking for locals, only to collide headfirst with his strongest international fanbase.",
+  "summary": "Speed encounters an Indonesian supporter while touring the streets of Shanghai during his China IRL stream. Fans instantly recognized him in the crowd.",
+  "tiktok_caption": "Speed running into an Indonesian fan in the middle of Shanghai",
+  "hashtags": [
+   "#ishowspeed",
+   "#shorts",
+   "#viral"
+  ],
+  "tags": [
+   "ishowspeed",
+   "speed",
+   "speed china",
+   "speed shanghai",
+   "speed indonesia",
+   "ishowspeed irl",
+   "speed clips",
+   "ishowspeed funny moments"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Speed encounters an Indonesian supporter while touring the streets of Shanghai during his China IRL stream. Fans instantly recognized him in the crowd.\n\nFull stream by IShowSpeed: https://www.youtube.com/watch?v=FWJVFJXMqPU&t=3181s\nGo support IShowSpeed, all credit to them.\n\n#ishowspeed #shorts #viral #speed",
+  "key": "FWJVFJXMqPU@106",
+  "permission": "fan clipping is widespread and tolerated; no official paid program found (Oct 2026)",
+  "payoff": "Speed realized right there that Indonesian fans will literally track him down anywhere on the planet.",
+  "aside": "Indonesian viewers make up his loudest fan community worldwide.",
+  "aside_after": "Yes, Indonesia",
+  "script_source": "captions",
+  "upload_tags": [
+   "ishowspeed",
+   "speed",
+   "speed china",
+   "speed shanghai",
+   "speed indonesia",
+   "ishowspeed irl",
+   "speed clips",
+   "ishowspeed funny moments",
+   "shorts"
+  ]
+ }
+]
