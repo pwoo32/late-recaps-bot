@@ -1,0 +1,255 @@
+[
+ {
+  "id": 1,
+  "source": "ishowspeed",
+  "creator": "IShowSpeed",
+  "platform": "youtube",
+  "video_id": "FWJVFJXMqPU",
+  "video_title": "irl stream in China 🇨🇳 Shanghai",
+  "url": "https://www.youtube.com/watch?v=FWJVFJXMqPU&t=1278s",
+  "moment": "21:18",
+  "start": 1272,
+  "end": 1302,
+  "rank": 21.06,
+  "signal": "3 timestamp comments, 177 likes",
+  "signals": [
+   "comments"
+  ],
+  "quotes": [
+   "uncle is back!!",
+   "UNCCCCC",
+   "w uncle"
+  ],
+  "stream_age_h": 43.4,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 1.0,
+   "analytics": 0.78,
+   "live": 0.45,
+   "script": 0.9,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Speed clips pull 1,269,943 views/hour this week, up 119% since the last scan; matches what's viral now: china"
+   },
+   "study": {
+    "score": 1.0,
+    "why": "8 of the top channels' breakout Shorts are Speed clips; Speed is in 108 of their recent titles"
+   },
+   "analytics": {
+    "score": 0.78,
+    "why": "Speed clips spread 1.0x our typical clip; viewer timestamp comments moments do 0.7x; has a spoken premise (bet/question/challenge); news people search for (guest China Shanghai), like our only 50+ view Short; stream is 43h old"
+   },
+   "live": {
+    "score": 0.45,
+    "why": "3 timestamp comments, 177 likes"
+   },
+   "script": {
+    "score": 0.9,
+    "why": "draft title: \"Speed: \"How You Move There?\" 🔥\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-09T05:17:12Z",
+  "council_why": "IShowSpeed at 21:18 of 'irl stream in China 🇨🇳 Shanghai' has a clear and engaging premise, strong viral trends, and a high spread rate, making it highly likely to attract a large audience.",
+  "post_utc": "2026-12-09 13:00",
+  "post_local": "Wed 08:00 AM ET",
+  "title": "Speed uncle is back 🤯",
+  "hook": "UNCLE IS BACK",
+  "context": "IShowSpeed live, irl stream in China 🇨🇳 Shanghai",
+  "take": "Speed really thought this was a good idea.",
+  "summary": "IShowSpeed live: irl stream in China 🇨🇳 Shanghai",
+  "tiktok_caption": "Speed in irl stream in China 🇨🇳 Shanghai.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "IShowSpeed live, irl stream in China 🇨🇳 Shanghai\n\nFull stream by IShowSpeed: https://www.youtube.com/watch?v=FWJVFJXMqPU&t=1278s\nGo support IShowSpeed, all credit to them.\n\n#ishowspeed #speed #edit #shorts #kaicenat",
+  "key": "FWJVFJXMqPU@42",
+  "permission": "fan clipping is widespread and tolerated; no official paid program found (Oct 2026)"
+ },
+ {
+  "id": 2,
+  "source": "ishowspeed",
+  "creator": "IShowSpeed",
+  "platform": "youtube",
+  "video_id": "FWJVFJXMqPU",
+  "video_title": "irl stream in China 🇨🇳 Shanghai",
+  "url": "https://www.youtube.com/watch?v=FWJVFJXMqPU&t=12796s",
+  "moment": "3:33:16",
+  "start": 12790,
+  "end": 12820,
+  "rank": 12.72,
+  "signal": "1 timestamp comments, 324 likes",
+  "signals": [
+   "comments"
+  ],
+  "quotes": [
+   "The Chinese uncle even remembers the birthday of bodyguard Lüdige and bought a birthday cake specifically for him. He doesn't just flatter t"
+  ],
+  "stream_age_h": 43.4,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "crop43",
+   "test": "layout"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 1.0,
+   "analytics": 0.58,
+   "live": 0.45,
+   "script": 0.9,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Speed clips pull 1,269,943 views/hour this week, up 119% since the last scan; matches what's viral now: china"
+   },
+   "study": {
+    "score": 1.0,
+    "why": "8 of the top channels' breakout Shorts are Speed clips; Speed is in 108 of their recent titles"
+   },
+   "analytics": {
+    "score": 0.58,
+    "why": "Speed clips spread 1.0x our typical clip; viewer timestamp comments moments do 0.7x; no clear premise, may be visual-only; news people search for (birthday), like our only 50+ view Short; stream is 43h old"
+   },
+   "live": {
+    "score": 0.45,
+    "why": "1 timestamp comments, 324 likes"
+   },
+   "script": {
+    "score": 0.9,
+    "why": "draft title: \"Show Leaves Speed Speechless 😱\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-09T05:17:12Z",
+  "council_why": "Jynxzi at 4:47:04 of 'SOLO Q TO DIAMOND' has a strong chat spike and a clear premise, which could quickly engage viewers and lead to high views, despite the creator not being as popular as others.",
+  "post_utc": "2026-12-09 06:00",
+  "post_local": "Wed 01:00 AM ET",
+  "title": "Speed The Chinese uncle even remembers the bir 🤯",
+  "hook": "THE CHINESE UNCLE EVEN REMEMBERS THE BIR",
+  "context": "IShowSpeed live, irl stream in China 🇨🇳 Shanghai",
+  "take": "Speed really thought this was a good idea.",
+  "summary": "IShowSpeed live: irl stream in China 🇨🇳 Shanghai",
+  "tiktok_caption": "Speed in irl stream in China 🇨🇳 Shanghai.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "IShowSpeed live, irl stream in China 🇨🇳 Shanghai\n\nFull stream by IShowSpeed: https://www.youtube.com/watch?v=FWJVFJXMqPU&t=12796s\nGo support IShowSpeed, all credit to them.\n\n#ishowspeed #speed #edit #shorts #kaicenat",
+  "key": "FWJVFJXMqPU@426",
+  "permission": "fan clipping is widespread and tolerated; no official paid program found (Oct 2026)"
+ },
+ {
+  "id": 3,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "pAql69lM2gs",
+  "video_title": "SOLO Q TO DIAMOND",
+  "url": "https://www.youtube.com/watch?v=pAql69lM2gs&t=21979s",
+  "moment": "6:06:19",
+  "start": 21974,
+  "end": 21999,
+  "rank": 50.81,
+  "signal": "chat went 15.6x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "Yo",
+   "Yo",
+   "yooo"
+  ],
+  "stream_age_h": 2.4,
+  "spike": false,
+  "recipe": {
+   "length": 25,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "length"
+  },
+  "council": {
+   "trend": 0.19,
+   "study": 0.25,
+   "analytics": 0.79,
+   "live": 0.55,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.19,
+    "why": "Jynxzi clips pull 27,705 views/hour this week, up 12% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.79,
+    "why": "Jynxzi clips spread 1.9x our typical clip; chat spike moments do 1.4x; no clear premise, may be visual-only; stream is 2h old (fresh)"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 15.6x"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Jynxzi At Solo Q TO Diamond 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-09T05:17:12Z",
+  "council_why": "Jynxzi at 6:06:19 of 'SOLO Q TO DIAMOND' has a high chat spike, indicating potential viewer engagement, and while it lacks a clear premise, the novelty and freshness of the clip might still drive views.",
+  "post_utc": "2026-12-09 17:00",
+  "post_local": "Wed 12:00 PM ET",
+  "title": "Jynxzi Yo 🤯",
+  "hook": "YO",
+  "context": "Jynxzi live, SOLO Q TO DIAMOND",
+  "take": "This is why chat can't stop clipping Jynxzi.",
+  "summary": "Jynxzi live: SOLO Q TO DIAMOND",
+  "tiktok_caption": "Jynxzi in SOLO Q TO DIAMOND.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Jynxzi live, SOLO Q TO DIAMOND\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=pAql69lM2gs&t=21979s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #ishowspeed #edit #shorts #kaicenat",
+  "key": "pAql69lM2gs@732",
+  "permission": "fan clipping tolerated; check for a Whop campaign"
+ }
+]

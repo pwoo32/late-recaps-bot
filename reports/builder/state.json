@@ -2,23 +2,23 @@
  "source_weight": {
   "jynxzi": 2.99,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.79,
-  "stableronaldo": 0.6,
+  "ishowspeed": 0.74,
+  "stableronaldo": 0.56,
   "caseoh": 2.99,
-  "xqc": 1.86,
-  "lacy": 1.71
+  "xqc": 1.78,
+  "lacy": 1.96
  },
  "slot_weight": {
-  "2": 0.79,
+  "2": 0.74,
   "21": 2.42,
-  "8": 0.63,
-  "4": 0.39,
-  "22": 1.17,
+  "8": 0.51,
+  "4": 0.37,
+  "22": 1.1,
   "17": 2.99,
   "6": 2.99,
   "1": 0.31,
-  "5": 1.19,
-  "13": 2.9
+  "5": 1.11,
+  "13": 2.94
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -209,7 +209,10 @@
   "FWJVFJXMqPU@106",
   "2951696083@43",
   "2951372661@215",
-  "2951684585@57"
+  "2951684585@57",
+  "FWJVFJXMqPU@42",
+  "FWJVFJXMqPU@426",
+  "pAql69lM2gs@732"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -3717,6 +3720,84 @@
     "script": 0.35,
     "audience": 0.5
    }
+  },
+  "FWJVFJXMqPU@42": {
+   "title": "Speed Spots His Favorite Uncle In Shanghai \ud83d\ude2d",
+   "source": "ishowspeed",
+   "post_utc": "2026-12-09 13:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 1.0,
+    "analytics": 0.78,
+    "live": 0.45,
+    "script": 0.9,
+    "audience": 0.5
+   },
+   "video_id": "DdB7dv-nZYA",
+   "words": [
+    "back",
+    "china",
+    "favorite",
+    "shanghai",
+    "spots",
+    "spotted",
+    "streaming",
+    "unccccc",
+    "uncle"
+   ]
+  },
+  "FWJVFJXMqPU@426": {
+   "title": "Speed Celebrates Bodyguard's Birthday In China \u2764\ufe0f",
+   "source": "ishowspeed",
+   "post_utc": "2026-12-09 06:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "crop43",
+    "test": "layout"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 1.0,
+    "analytics": 0.58,
+    "live": 0.45,
+    "script": 0.9,
+    "audience": 0.5
+   }
+  },
+  "pAql69lM2gs@732": {
+   "title": "Jynxzi At Solo Q TO Diamond \ud83d\ude31",
+   "source": "jynxzi",
+   "post_utc": "2026-12-09 17:00",
+   "recipe": {
+    "length": 25,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "length"
+   },
+   "council": {
+    "trend": 0.19,
+    "study": 0.25,
+    "analytics": 0.79,
+    "live": 0.55,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -3901,9 +3982,14 @@
  },
  "own_results": [
   {
+   "title": "Jynxzi Shows Hoodie Aura \ud83d\ude02",
+   "views": 3,
+   "lift": 1.0
+  },
+  {
    "title": "Lacy Defends Yugi In The FaZe Courthouse \ud83d\ude2d",
-   "views": 13,
-   "lift": 4.33
+   "views": 14,
+   "lift": 4.67
   },
   {
    "title": "Jynxzi Prepares For Vegas Flight \u2708\ufe0f\ud83d\ude02",
@@ -4042,13 +4128,8 @@
   },
   {
    "title": "CaseOh: \"Crazy Viewer\" \ud83d\ude2d",
-   "views": 17,
-   "lift": 5.67
-  },
-  {
-   "title": "Ronaldo: \"Laiys. Says Word\" \ud83d\ude31",
-   "views": 28,
-   "lift": 9.33
+   "views": 19,
+   "lift": 6.33
   }
  ],
  "tiktok": {
@@ -4066,140 +4147,6 @@
   }
  },
  "chat_spikes": {
-  "xQ7NFneY6Fo": [
-   {
-    "t": 10029,
-    "ratio": 26.3,
-    "msgs": 118,
-    "sample": [
-     "L",
-     "L",
-     "L",
-     "L DDOS",
-     "L"
-    ]
-   },
-   {
-    "t": 13074,
-    "ratio": 17.5,
-    "msgs": 130,
-    "sample": [
-     "W",
-     "Ll",
-     "W",
-     "W",
-     "Ll"
-    ]
-   },
-   {
-    "t": 18679,
-    "ratio": 14.4,
-    "msgs": 74,
-    "sample": [
-     "w",
-     "ww",
-     "w",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 22579,
-    "ratio": 12.6,
-    "msgs": 52,
-    "sample": [
-     "ww",
-     "w",
-     "w",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 9324,
-    "ratio": 10.4,
-    "msgs": 129,
-    "sample": [
-     "Yo what",
-     "L internet",
-     "w stream"
-    ]
-   },
-   {
-    "t": 15999,
-    "ratio": 9.9,
-    "msgs": 45,
-    "sample": [
-     "l",
-     "W",
-     "W",
-     "W",
-     "W"
-    ]
-   }
-  ],
-  "o3xA1J8BoHs": [
-   {
-    "t": 3874,
-    "ratio": 3.7,
-    "msgs": 75,
-    "sample": [
-     "W",
-     "W",
-     "WWWw",
-     "W",
-     "WWWWWW"
-    ]
-   },
-   {
-    "t": 3214,
-    "ratio": 3.2,
-    "msgs": 84,
-    "sample": [
-     "L war",
-     "w",
-     "w",
-     "w",
-     "wwww"
-    ]
-   },
-   {
-    "t": 2729,
-    "ratio": 2.9,
-    "msgs": 82,
-    "sample": [
-     "wwwwwwwwwwwwwwwwwwwww",
-     "w fireworks",
-     "W ghana",
-     "wwwwwwwwwwwwwwwww",
-     "w"
-    ]
-   },
-   {
-    "t": 2889,
-    "ratio": 2.9,
-    "msgs": 78,
-    "sample": [
-     "L WHITES",
-     "W",
-     "W teeth",
-     " w speed",
-     "L WHITE"
-    ]
-   },
-   {
-    "t": 4129,
-    "ratio": 2.9,
-    "msgs": 64,
-    "sample": [
-     "W",
-     "W",
-     "W",
-     "W",
-     "W"
-    ]
-   }
-  ],
   "9H6yfvaT7I8": [
    {
     "t": 26284,
@@ -5305,7 +5252,81 @@
   "flhibZHL_R0": [],
   "FWJVFJXMqPU": [],
   "1i3PZKsUFQM": [],
-  "WZtYvZv8YWQ": []
+  "WZtYvZv8YWQ": [],
+  "DsT5ukdmwcs": [],
+  "pAql69lM2gs": [
+   {
+    "t": 21979,
+    "ratio": 15.6,
+    "msgs": 145,
+    "sample": [
+     "Yo",
+     "Yo",
+     "yooo",
+     "yooo",
+     "Yo jynx"
+    ]
+   },
+   {
+    "t": 17224,
+    "ratio": 11.1,
+    "msgs": 200,
+    "sample": [
+     "WWW",
+     "Solo Q While High to Champ When??????",
+     "Jinxzy what happend to the 100k bet with Levy?",
+     "READ YOUTUBE CHAT MORE BRO",
+     "yoo"
+    ]
+   },
+   {
+    "t": 34,
+    "ratio": 9.1,
+    "msgs": 84,
+    "sample": [
+     " Yooo",
+     "Yo",
+     "yooo",
+     "What\u2019s up",
+     "Yooo"
+    ]
+   },
+   {
+    "t": 16614,
+    "ratio": 7.9,
+    "msgs": 256,
+    "sample": [
+     "Yoooooo",
+     "JYNXZI YOOO",
+     "YO JYNXI",
+     "yoooooooooo",
+     "YOOOOOOOOO"
+    ]
+   },
+   {
+    "t": 10734,
+    "ratio": 5.9,
+    "msgs": 138,
+    "sample": [
+     "yo yo yo",
+     "Yo what\u2019s up",
+     "yoo yt",
+     "Yooooooo"
+    ]
+   },
+   {
+    "t": 7404,
+    "ratio": 5.8,
+    "msgs": 83,
+    "sample": [
+     "hell nah ]",
+     "FREE PALESTINE WW",
+     "L",
+     "l",
+     "W"
+    ]
+   }
+  ]
  },
  "edit": {
   "stats": {

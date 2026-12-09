@@ -1,0 +1,345 @@
+{
+ "study_run": "channels_streamer_2026-12-09_0516",
+ "median_seconds": 25,
+ "length": [
+  {
+   "bucket": "0-15s",
+   "videos": 76,
+   "channels": 5,
+   "median_views": 166554,
+   "median_lift": 0.96
+  },
+  {
+   "bucket": "15-30s",
+   "videos": 215,
+   "channels": 9,
+   "median_views": 563005,
+   "median_lift": 1.04
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 106,
+   "channels": 8,
+   "median_views": 632272,
+   "median_lift": 0.93
+  },
+  {
+   "bucket": "45-60s",
+   "videos": 50,
+   "channels": 3,
+   "median_views": 1843320,
+   "median_lift": 1.15
+  },
+  {
+   "bucket": "3min+",
+   "videos": 50,
+   "channels": 2,
+   "median_views": 2547085,
+   "median_lift": 0.98
+  }
+ ],
+ "cadence_median": 1.205,
+ "cadence_p75": 2.0725,
+ "top_hours": [
+  [
+   5,
+   1.9050968851117502
+  ],
+  [
+   17,
+   1.7374376872923403
+  ],
+  [
+   22,
+   1.4416638427860389
+  ],
+  [
+   14,
+   1.3653053963786959
+  ]
+ ],
+ "hashtags": [
+  [
+   "#ishowspeed",
+   255
+  ],
+  [
+   "#edit",
+   237
+  ],
+  [
+   "#shorts",
+   182
+  ],
+  [
+   "#kaicenat",
+   147
+  ],
+  [
+   "#funny",
+   128
+  ],
+  [
+   "#rakai",
+   91
+  ],
+  [
+   "#wholesome",
+   78
+  ],
+  [
+   "#ray",
+   67
+  ],
+  [
+   "#speed",
+   52
+  ],
+  [
+   "#jynxzi",
+   51
+  ],
+  [
+   "#ishowspeedshorts",
+   50
+  ],
+  [
+   "#speedyp",
+   50
+  ]
+ ],
+ "hooks": [
+  [
+   "jynxzi reacts to",
+   3
+  ],
+  [
+   "kai cenat was",
+   2
+  ],
+  [
+   "they laughed at",
+   2
+  ]
+ ],
+ "title_chars": 48,
+ "title_cmp": {
+  "emoji": [
+   1.0,
+   0.95
+  ],
+  "question": [
+   0.01,
+   0.01
+  ],
+  "exclaim": [
+   0.32,
+   0.26
+  ],
+  "number": [
+   0.18,
+   0.13
+  ],
+  "quote": [
+   0.03,
+   0.06
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.0
+  ]
+ },
+ "sources": [
+  [
+   "ishowspeed",
+   108
+  ],
+  [
+   "wholesome",
+   67
+  ],
+  [
+   "kai cenat",
+   51
+  ],
+  [
+   "rakai",
+   47
+  ],
+  [
+   "gta 6",
+   37
+  ],
+  [
+   "tota",
+   32
+  ],
+  [
+   "ronaldo",
+   17
+  ],
+  [
+   "reece",
+   7
+  ],
+  [
+   "messi",
+   5
+  ],
+  [
+   "fanum",
+   5
+  ],
+  [
+   "pudgie",
+   5
+  ],
+  [
+   "reggie",
+   5
+  ],
+  [
+   "agent00",
+   4
+  ],
+  [
+   "talent",
+   3
+  ],
+  [
+   "mrbeast",
+   3
+  ]
+ ],
+ "winners": [
+  {
+   "title": "Amy X Speed Most Lovely Moment \u2764\ufe0f #ishowspeed #amy #wholesome",
+   "views": 26063207,
+   "lift": 522.8,
+   "seconds": 54,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Speed Leaked KSI's Number \ud83d\ude02 #ishowspeed #ksi #kaicenat",
+   "views": 15483793,
+   "lift": 310.6,
+   "seconds": 47,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Bro Is Multitalented \ud83d\udd25 #ishowspeed #edit #backflip",
+   "views": 10043636,
+   "lift": 201.5,
+   "seconds": 42,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Speed's GTA 6 Giveaway Lovely Moment \u2764\ufe0f #ishowspeed #wholesome #edit",
+   "views": 9370904,
+   "lift": 188.0,
+   "seconds": 55,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Kai Cenat\u2019s Cameraman Has WAY Too Much Aura \ud83d\ude2d\ud83d\udc80",
+   "views": 11153256,
+   "lift": 159.8,
+   "seconds": 10,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "His DAD Raised Him Right \u2764\ufe0f #ishowspeed #edit",
+   "views": 6245035,
+   "lift": 125.3,
+   "seconds": 57,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Druski DESTROYED Kevin Hart\u2019s $600,000 Chair \ud83d\udc80",
+   "views": 8221120,
+   "lift": 117.8,
+   "seconds": 13,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Speed Loves Korean \u2764\ufe0f #ishowspeed #edit",
+   "views": 4675809,
+   "lift": 93.8,
+   "seconds": 30,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Agent00 Is ALREADY Using Cheat Codes In GTA 6! \ud83d\ude2d\ud83d\udc80",
+   "views": 6302722,
+   "lift": 90.3,
+   "seconds": 9,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Speed can speak their language \u2764\ufe0f\u2764\ufe0f#ishowspeed #edit #wholesome",
+   "views": 9680755,
+   "lift": 84.0,
+   "seconds": 17,
+   "channel": "Jiro"
+  },
+  {
+   "title": "Kai Cenat Was TURNED UP at Drake\u2019s Fortnite Concert \ud83d\udd25",
+   "views": 4906565,
+   "lift": 70.3,
+   "seconds": 21,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Jamal is really growing up \u2764\ufe0f\u200d\ud83e\ude79\u2764\ufe0f\u200d\ud83e\ude79#ishowspeed #edit #wholesome",
+   "views": 7111796,
+   "lift": 61.7,
+   "seconds": 28,
+   "channel": "Jiro"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "speed zone 313",
+   "age_months": 4.9,
+   "median_views": 77650,
+   "views_30d": 43388337,
+   "uploads_per_day": 1.23
+  },
+  {
+   "name": "Nexxo Recaps",
+   "age_months": 11.0,
+   "median_views": 3594903,
+   "views_30d": 28737762,
+   "uploads_per_day": 0.69
+  },
+  {
+   "name": "StreamCoreHub",
+   "age_months": 3.2,
+   "median_views": 48510,
+   "views_30d": 18944689,
+   "uploads_per_day": 1.36
+  },
+  {
+   "name": "Storm Origin ",
+   "age_months": 2.7,
+   "median_views": 33367,
+   "views_30d": 12844649,
+   "uploads_per_day": 0.68
+  },
+  {
+   "name": "WILDQUESTORA",
+   "age_months": 0.5,
+   "median_views": 14452,
+   "views_30d": 12610244,
+   "uploads_per_day": 0.78
+  },
+  {
+   "name": "RBLX_Aura",
+   "age_months": 3.2,
+   "median_views": 103902,
+   "views_30d": 12131010,
+   "uploads_per_day": 0.76
+  }
+ ],
+ "benchmark_median_views": 25167
+}
