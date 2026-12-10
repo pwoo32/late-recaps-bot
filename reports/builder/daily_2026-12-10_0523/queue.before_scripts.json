@@ -1,0 +1,253 @@
+[
+ {
+  "id": 1,
+  "source": "xqc",
+  "creator": "xQc",
+  "platform": "kick_clip",
+  "video_id": "clip_01M9EK9MXXDC52NSKX93AA7H50",
+  "video_title": "xQc on GTA 6 at 30fps vs Spider-Man at 4fps",
+  "url": "https://kick.com/xqc/clips/clip_01M9EK9MXXDC52NSKX93AA7H50",
+  "moment": "0:00",
+  "start": 0,
+  "end": 20,
+  "rank": 16.78,
+  "signal": "Twitch clip, 1,617 views (289/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "xQc on GTA 6 at 30fps vs Spider-Man at 4fps"
+  ],
+  "stream_age_h": 5.6,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.73,
+   "live": 0.11,
+   "script": 0.6,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "xQc clips pull 30,229 views/hour this week, up 60457% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with xQc"
+   },
+   "analytics": {
+    "score": 0.73,
+    "why": "xQc clips spread 0.9x our typical clip; has a spoken premise (bet/question/challenge); stream is 6h old (fresh)"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 289/h"
+   },
+   "script": {
+    "score": 0.6,
+    "why": "draft title: \"xQc vs Spider 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-10T05:23:42Z",
+  "council_why": "xQc's clips are currently performing exceptionally well, with a significant increase in views, and the clip has a clear premise that could attract attention.",
+  "post_utc": "2026-12-10 13:00",
+  "post_local": "Thu 08:00 AM ET",
+  "title": "xQc xQc on GTA 6 at 30fps vs Spider-Man at 4fps 🤯",
+  "hook": "XQC ON GTA 6 AT 30FPS VS SPIDER-MAN AT 4",
+  "context": "xQc live, xQc on GTA 6 at 30fps vs Spider-Man at 4fps",
+  "take": "This is why chat can't stop clipping xQc.",
+  "summary": "xQc live: xQc on GTA 6 at 30fps vs Spider-Man at 4fps",
+  "tiktok_caption": "xQc in xQc on GTA 6 at 30fps vs Spider-Man at 4fps.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "xQc live, xQc on GTA 6 at 30fps vs Spider-Man at 4fps\n\nFull stream by xQc: https://kick.com/xqc/clips/clip_01M9EK9MXXDC52NSKX93AA7H50\nGo support xQc, all credit to them.\n\n#xqc #ishowspeed #edit #kaicenat #shorts",
+  "key": "clip_01M9EK9MXXDC52NSKX93AA7H50@0",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 2,
+  "source": "xqc",
+  "creator": "xQc",
+  "platform": "twitch",
+  "video_id": "2953199074",
+  "video_title": "react andy",
+  "url": "https://www.twitch.tv/videos/2953199074?t=0h19m55s",
+  "moment": "19:55",
+  "start": 1190,
+  "end": 1215,
+  "rank": 17.74,
+  "signal": "Twitch clip, 3,620 views (113/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "react andy"
+  ],
+  "stream_age_h": 32.1,
+  "spike": false,
+  "recipe": {
+   "length": 25,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "length"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.6,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "xQc clips pull 30,229 views/hour this week, up 60457% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with xQc"
+   },
+   "analytics": {
+    "score": 0.6,
+    "why": "xQc clips spread 0.9x our typical clip; has a spoken premise (bet/question/challenge); stream is 32h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 113/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"xQc At React Andy 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-10T05:23:42Z",
+  "council_why": "xQc's clip has a clear and engaging premise, and the high chat engagement suggests it could resonate well with the audience.",
+  "post_utc": "2026-12-10 06:00",
+  "post_local": "Thu 01:00 AM ET",
+  "title": "xQc react andy 🤯",
+  "hook": "REACT ANDY",
+  "context": "xQc live, react andy",
+  "take": "xQc really thought this was a good idea.",
+  "summary": "xQc live: react andy",
+  "tiktok_caption": "xQc in react andy.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "xQc live, react andy\n\nFull stream by xQc: https://www.twitch.tv/videos/2953199074?t=0h19m55s\nGo support xQc, all credit to them.\n\n#xqc #ishowspeed #edit #kaicenat #shorts",
+  "key": "2953199074@39",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 3,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "liTFoAT-Cgo",
+  "video_title": "R6 DIAMOND PUSH",
+  "url": "https://www.youtube.com/watch?v=liTFoAT-Cgo&t=17589s",
+  "moment": "4:53:09",
+  "start": 17583,
+  "end": 17613,
+  "rank": 36.72,
+  "signal": "chat went 11.0x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "yo",
+   "jynxzi what's the next stream with Los and ron",
+   "Gf reveal when ???"
+  ],
+  "stream_age_h": 2.4,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.08,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "punch"
+  },
+  "council": {
+   "trend": 0.0,
+   "study": 0.25,
+   "analytics": 1.0,
+   "live": 0.55,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.0,
+    "why": "Jynxzi clips pull 0 views/hour this week, down 100% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 1.0,
+    "why": "Jynxzi clips spread 1.8x our typical clip; chat spike moments do 1.4x; has a spoken premise (bet/question/challenge); news people search for (guest DIAMOND PUSH), like our only 50+ view Short; stream is 2h old (fresh)"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 11.0x"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Jynxzi At R6 Diamond Push 🔥\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-10T05:23:42Z",
+  "council_why": "Jynxzi's clip has a strong chat spike and a clear premise, and the stream is fresh, which could drive more views.",
+  "post_utc": "2026-12-10 17:00",
+  "post_local": "Thu 12:00 PM ET",
+  "title": "Jynxzi yo 🤯",
+  "hook": "YO",
+  "context": "Jynxzi live, R6 DIAMOND PUSH",
+  "take": "Nobody in the room saw this coming.",
+  "summary": "Jynxzi live: R6 DIAMOND PUSH",
+  "tiktok_caption": "Jynxzi in R6 DIAMOND PUSH.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Jynxzi live, R6 DIAMOND PUSH\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=liTFoAT-Cgo&t=17589s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #ishowspeed #edit #kaicenat #shorts",
+  "key": "liTFoAT-Cgo@586",
+  "permission": "fan clipping tolerated; check for a Whop campaign"
+ }
+]

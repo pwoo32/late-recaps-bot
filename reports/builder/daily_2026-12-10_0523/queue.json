@@ -1,0 +1,341 @@
+[
+ {
+  "id": 1,
+  "source": "xqc",
+  "creator": "xQc",
+  "platform": "kick_clip",
+  "video_id": "clip_01M9EK9MXXDC52NSKX93AA7H50",
+  "video_title": "xQc on GTA 6 at 30fps vs Spider-Man at 4fps",
+  "url": "https://kick.com/xqc/clips/clip_01M9EK9MXXDC52NSKX93AA7H50",
+  "moment": "0:00",
+  "start": 0,
+  "end": 20,
+  "rank": 16.78,
+  "signal": "Twitch clip, 1,617 views (289/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "xQc on GTA 6 at 30fps vs Spider-Man at 4fps"
+  ],
+  "stream_age_h": 5.6,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.73,
+   "live": 0.11,
+   "script": 0.6,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "xQc clips pull 30,229 views/hour this week, up 60457% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with xQc"
+   },
+   "analytics": {
+    "score": 0.73,
+    "why": "xQc clips spread 0.9x our typical clip; has a spoken premise (bet/question/challenge); stream is 6h old (fresh)"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 289/h"
+   },
+   "script": {
+    "score": 0.6,
+    "why": "draft title: \"xQc vs Spider 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-10T05:23:42Z",
+  "council_why": "xQc's clips are currently performing exceptionally well, with a significant increase in views, and the clip has a clear premise that could attract attention.",
+  "post_utc": "2026-12-10 13:00",
+  "post_local": "Thu 08:00 AM ET",
+  "title": "xQc Calls Out GTA 6 30fps Haters 💀",
+  "hook": "30 FPS DEBATE GETS HEATED",
+  "context": "xQc defends GTA 6 console frame rate",
+  "take": "Console gamers were complaining about GTA 6 being locked at 30 frames, but xQc exposed their massive double standard.",
+  "summary": "xQc calls out gamers complaining about GTA 6 running at 30fps while praising Spider-Man at lower frame rates. He questions the community's double standard.",
+  "tiktok_caption": "xQc calls out gamers complaining about GTA 6 running at 30fps",
+  "hashtags": [
+   "#xqc",
+   "#shorts",
+   "#funny"
+  ],
+  "tags": [
+   "xQc",
+   "xQcOW",
+   "GTA 6",
+   "GTA 6 30fps",
+   "Spider-Man",
+   "gaming debate",
+   "Twitch clips",
+   "xQc clips",
+   "Grand Theft Auto 6"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "xQc calls out gamers complaining about GTA 6 running at 30fps while praising Spider-Man at lower frame rates. He questions the community's double standard.\n\nFull stream by xQc: https://kick.com/xqc/clips/clip_01M9EK9MXXDC52NSKX93AA7H50\nGo support xQc, all credit to them.\n\n#xqc #shorts #funny",
+  "key": "clip_01M9EK9MXXDC52NSKX93AA7H50@0",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "He actually made a valid point, because nobody was complaining about the low frame rate in Into the Spider-Verse.",
+  "aside": "He is talking about the animated Spider-Verse movie style.",
+  "aside_after": "watch Spider-Man at 4 FPS",
+  "script_source": "transcript",
+  "upload_tags": [
+   "xQc",
+   "xQcOW",
+   "GTA 6",
+   "GTA 6 30fps",
+   "Spider-Man",
+   "gaming debate",
+   "Twitch clips",
+   "xQc clips",
+   "Grand Theft Auto 6",
+   "xqc",
+   "shorts"
+  ],
+  "youtube_id": "75MYIk-b7FM"
+ },
+ {
+  "id": 2,
+  "source": "xqc",
+  "creator": "xQc",
+  "platform": "twitch",
+  "video_id": "2953199074",
+  "video_title": "react andy",
+  "url": "https://www.twitch.tv/videos/2953199074?t=0h19m55s",
+  "moment": "19:55",
+  "start": 1190,
+  "end": 1215,
+  "rank": 17.74,
+  "signal": "Twitch clip, 3,620 views (113/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "react andy"
+  ],
+  "stream_age_h": 32.1,
+  "spike": false,
+  "recipe": {
+   "length": 25,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "length"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.6,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "xQc clips pull 30,229 views/hour this week, up 60457% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with xQc"
+   },
+   "analytics": {
+    "score": 0.6,
+    "why": "xQc clips spread 0.9x our typical clip; has a spoken premise (bet/question/challenge); stream is 32h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 113/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"xQc At React Andy 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-10T05:23:42Z",
+  "council_why": "xQc's clip has a clear and engaging premise, and the high chat engagement suggests it could resonate well with the audience.",
+  "post_utc": "2026-12-10 06:00",
+  "post_local": "Thu 01:00 AM ET",
+  "title": "xQc Calls Out His Own React Andy Reputation 😭",
+  "hook": "CALLED OUT AS REACT ANDY",
+  "context": "xQc addressing the react meta mid stream",
+  "take": "Admitting you are farming clip reactions before chat spams it is actually the smartest defensive move on Twitch.",
+  "summary": "xQc addresses his react andy reputation during stream. The streamer talks openly about reacting to content and what chat thinks of it.",
+  "tiktok_caption": "xQc calls out his own react andy status during stream",
+  "hashtags": [
+   "#xqc",
+   "#shorts",
+   "#funny"
+  ],
+  "tags": [
+   "xqc",
+   "xqc clips",
+   "react andy",
+   "xqc reacts",
+   "twitch",
+   "streamer",
+   "kick",
+   "xqc highlights"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "xQc addresses his react andy reputation during stream. The streamer talks openly about reacting to content and what chat thinks of it.\n\nFull stream by xQc: https://www.twitch.tv/videos/2953199074?t=0h19m55s\nGo support xQc, all credit to them.\n\n#xqc #shorts #funny",
+  "key": "2953199074@39",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "He mastered the react meta years ago, yet viewers still act surprised when he watches videos for hours.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "xqc",
+   "xqc clips",
+   "react andy",
+   "xqc reacts",
+   "twitch",
+   "streamer",
+   "kick",
+   "xqc highlights",
+   "shorts"
+  ]
+ },
+ {
+  "id": 3,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "liTFoAT-Cgo",
+  "video_title": "R6 DIAMOND PUSH",
+  "url": "https://www.youtube.com/watch?v=liTFoAT-Cgo&t=17589s",
+  "moment": "4:53:09",
+  "start": 17583,
+  "end": 17613,
+  "rank": 36.72,
+  "signal": "chat went 11.0x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "yo",
+   "jynxzi what's the next stream with Los and ron",
+   "Gf reveal when ???"
+  ],
+  "stream_age_h": 2.4,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.08,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "punch"
+  },
+  "council": {
+   "trend": 0.0,
+   "study": 0.25,
+   "analytics": 1.0,
+   "live": 0.55,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.0,
+    "why": "Jynxzi clips pull 0 views/hour this week, down 100% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 1.0,
+    "why": "Jynxzi clips spread 1.8x our typical clip; chat spike moments do 1.4x; has a spoken premise (bet/question/challenge); news people search for (guest DIAMOND PUSH), like our only 50+ view Short; stream is 2h old (fresh)"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 11.0x"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Jynxzi At R6 Diamond Push 🔥\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-10T05:23:42Z",
+  "council_why": "Jynxzi's clip has a strong chat spike and a clear premise, and the stream is fresh, which could drive more views.",
+  "post_utc": "2026-12-10 17:00",
+  "post_local": "Thu 12:00 PM ET",
+  "title": "Jynxzi Questioned About Girlfriend Reveal In R6 😭",
+  "hook": "STREAMER DODGES GIRLFRIEND QUESTION",
+  "context": "Jynxzi grinding ranked Diamond match in Rainbow Six",
+  "take": "Pushing for Diamond rank requires complete focus, but chat always chooses match point to interrogate his personal life.",
+  "summary": "Jynxzi gets asked about a girlfriend reveal while locked into his Rainbow Six Siege Diamond ranked push. Watch how he handles chat during the match.",
+  "tiktok_caption": "Jynxzi gets hit with personal questions during his R6 Diamond ranked push",
+  "hashtags": [
+   "#jynxzi",
+   "#shorts",
+   "#funny"
+  ],
+  "tags": [
+   "jynxzi",
+   "jynxzi clips",
+   "r6 siege",
+   "rainbow six siege",
+   "diamond push",
+   "jynxzi r6",
+   "twitch",
+   "streamer"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Jynxzi gets asked about a girlfriend reveal while locked into his Rainbow Six Siege Diamond ranked push. Watch how he handles chat during the match.\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=liTFoAT-Cgo&t=17589s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #shorts #funny",
+  "key": "liTFoAT-Cgo@586",
+  "permission": "fan clipping tolerated; check for a Whop campaign",
+  "payoff": "Hitting Champion won't stop the girlfriend reveal comments, so he might as well just answer them now.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "jynxzi",
+   "jynxzi clips",
+   "r6 siege",
+   "rainbow six siege",
+   "diamond push",
+   "jynxzi r6",
+   "twitch",
+   "streamer",
+   "shorts"
+  ]
+ }
+]

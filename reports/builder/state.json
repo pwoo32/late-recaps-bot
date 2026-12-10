@@ -2,23 +2,23 @@
  "source_weight": {
   "jynxzi": 2.99,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.74,
-  "stableronaldo": 0.56,
+  "ishowspeed": 0.71,
+  "stableronaldo": 0.54,
   "caseoh": 2.99,
-  "xqc": 1.78,
-  "lacy": 1.96
+  "xqc": 1.73,
+  "lacy": 2.38
  },
  "slot_weight": {
-  "2": 0.74,
+  "2": 0.71,
   "21": 2.42,
-  "8": 0.51,
-  "4": 0.37,
-  "22": 1.1,
+  "8": 0.44,
+  "4": 0.36,
+  "22": 1.06,
   "17": 2.99,
-  "6": 2.99,
+  "6": 2.93,
   "1": 0.31,
-  "5": 1.11,
-  "13": 2.94
+  "5": 1.07,
+  "13": 2.96
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -212,7 +212,10 @@
   "2951684585@57",
   "FWJVFJXMqPU@42",
   "FWJVFJXMqPU@426",
-  "pAql69lM2gs@732"
+  "pAql69lM2gs@732",
+  "clip_01M9EK9MXXDC52NSKX93AA7H50@0",
+  "2953199074@39",
+  "liTFoAT-Cgo@586"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -3798,6 +3801,84 @@
     "script": 0.35,
     "audience": 0.5
    }
+  },
+  "clip_01M9EK9MXXDC52NSKX93AA7H50@0": {
+   "title": "xQc Calls Out GTA 6 30fps Haters \ud83d\udc80",
+   "source": "xqc",
+   "post_utc": "2026-12-10 13:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.73,
+    "live": 0.11,
+    "script": 0.6,
+    "audience": 0.5
+   },
+   "video_id": "75MYIk-b7FM",
+   "words": [
+    "calls",
+    "console",
+    "debate",
+    "defends",
+    "frame",
+    "haters",
+    "heated",
+    "rate",
+    "spider"
+   ]
+  },
+  "2953199074@39": {
+   "title": "xQc Calls Out His Own React Andy Reputation \ud83d\ude2d",
+   "source": "xqc",
+   "post_utc": "2026-12-10 06:00",
+   "recipe": {
+    "length": 25,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "length"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.6,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "liTFoAT-Cgo@586": {
+   "title": "Jynxzi Questioned About Girlfriend Reveal In R6 \ud83d\ude2d",
+   "source": "jynxzi",
+   "post_utc": "2026-12-10 17:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.08,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "punch"
+   },
+   "council": {
+    "trend": 0.0,
+    "study": 0.25,
+    "analytics": 1.0,
+    "live": 0.55,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -3982,14 +4063,24 @@
  },
  "own_results": [
   {
+   "title": "Jynxzi Catches Fan Trying To Enter His Hotel Room \ud83d\ude2d",
+   "views": 0,
+   "lift": 0.0
+  },
+  {
+   "title": "CaseOh Defends Josh Getting Snapped Up \ud83d\ude2d",
+   "views": 8,
+   "lift": 2.67
+  },
+  {
    "title": "Jynxzi Shows Hoodie Aura \ud83d\ude02",
    "views": 3,
    "lift": 1.0
   },
   {
    "title": "Lacy Defends Yugi In The FaZe Courthouse \ud83d\ude2d",
-   "views": 14,
-   "lift": 4.67
+   "views": 20,
+   "lift": 6.67
   },
   {
    "title": "Jynxzi Prepares For Vegas Flight \u2708\ufe0f\ud83d\ude02",
@@ -4120,16 +4211,6 @@
    "title": "Kai Cenat Goes Crazy \ud83d\udd25",
    "views": 0,
    "lift": 0.0
-  },
-  {
-   "title": "Kai Cenat Can't Believe What Just Happened \ud83d\ude31",
-   "views": 0,
-   "lift": 0.0
-  },
-  {
-   "title": "CaseOh: \"Crazy Viewer\" \ud83d\ude2d",
-   "views": 19,
-   "lift": 6.33
   }
  ],
  "tiktok": {
@@ -4147,80 +4228,6 @@
   }
  },
  "chat_spikes": {
-  "9H6yfvaT7I8": [
-   {
-    "t": 26284,
-    "ratio": 18.7,
-    "msgs": 53,
-    "sample": [
-     "L",
-     "W",
-     "L",
-     "W",
-     "L"
-    ]
-   },
-   {
-    "t": 4319,
-    "ratio": 16.6,
-    "msgs": 155,
-    "sample": [
-     "l",
-     "l",
-     "l",
-     "L",
-     "L"
-    ]
-   },
-   {
-    "t": 22819,
-    "ratio": 14.6,
-    "msgs": 34,
-    "sample": [
-     "w",
-     "w",
-     "w",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 23099,
-    "ratio": 13.0,
-    "msgs": 35,
-    "sample": [
-     "w",
-     "w",
-     "w",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 5909,
-    "ratio": 13.0,
-    "msgs": 55,
-    "sample": [
-     "w",
-     "w",
-     "w",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 6049,
-    "ratio": 12.8,
-    "msgs": 70,
-    "sample": [
-     "w",
-     "w",
-     "w",
-     "w",
-     "w"
-    ]
-   }
-  ],
   "I1l955pjhGQ": [
    {
     "t": 17619,
@@ -5324,6 +5331,80 @@
      "L",
      "l",
      "W"
+    ]
+   }
+  ],
+  "liTFoAT-Cgo": [
+   {
+    "t": 6344,
+    "ratio": 22.4,
+    "msgs": 344,
+    "sample": [
+     "Yo",
+     "yoo",
+     "yoooo",
+     "Yoo",
+     "yooo"
+    ]
+   },
+   {
+    "t": 2904,
+    "ratio": 17.7,
+    "msgs": 158,
+    "sample": [
+     "clONED!!!!dc",
+     "L lag",
+     "YO",
+     "Wtf",
+     "l"
+    ]
+   },
+   {
+    "t": 12824,
+    "ratio": 12.1,
+    "msgs": 147,
+    "sample": [
+     "Yooooo",
+     "yo",
+     "hi bro",
+     "yooo",
+     "yooo"
+    ]
+   },
+   {
+    "t": 7404,
+    "ratio": 11.0,
+    "msgs": 203,
+    "sample": [
+     "yo jynxzi heard oliver is coming to the christmas gathering this year. let us know how it goes",
+     "yoooo",
+     "yoooooo",
+     "Yoo",
+     "yooooooo"
+    ]
+   },
+   {
+    "t": 17589,
+    "ratio": 11.0,
+    "msgs": 160,
+    "sample": [
+     "yo",
+     "jynxzi what's the next stream with Los and ron",
+     "Gf reveal when ???",
+     "w",
+     "no the goonathons a w idea "
+    ]
+   },
+   {
+    "t": 3934,
+    "ratio": 10.9,
+    "msgs": 119,
+    "sample": [
+     "yoooooo",
+     "YOOO",
+     "w",
+     "W",
+     "yooooo"
     ]
    }
   ]
