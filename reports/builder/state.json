@@ -3887,8 +3887,8 @@
   "@TheDiaryOfACEO": "UCGq-a57w-aPwyi3pW7XLiHw"
  },
  "review": {
-  "at": "2026-12-10 05:22",
-  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-12-10_0522/report.md",
+  "at": "2026-12-11 07:23",
+  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-12-11_0723/report.md",
   "lessons": {
    "titles": [
     "Creator name first, then a bet or question in plain verbs, and never the result. Add a named guest or celebrity when one exists.",
@@ -3913,16 +3913,16 @@
    ]
   },
   "typical_views": 3.4,
-  "feed_tested": "4 of 6",
+  "feed_tested": "3 of 7",
   "make_more": [
-   "morning (6am-noon ET) (post time): 5 clips, 3 got a real feed test, typically 14 views, 2.1x our typical clip, 38% stayed past the swipe",
-   "CaseOh (creator): 3 clips, 3 got a real feed test, typically 17 views, 2.0x our typical clip, 48% stayed past the swipe",
-   "Jynxzi (creator): 18 clips, 8 got a real feed test, typically 8 views, 1.8x our typical clip, 42% stayed past the swipe",
-   "Twitch clip (found by): 17 clips, 8 got a real feed test, typically 7 views, 1.6x our typical clip, 41% stayed past the swipe",
+   "morning (6am-noon ET) (post time): 5 clips, 3 got a real feed test, typically 14 views, 2.2x our typical clip, 38% stayed past the swipe",
+   "CaseOh (creator): 4 clips, 3 got a real feed test, typically 14 views, 2.0x our typical clip, 46% stayed past the swipe",
+   "Jynxzi (creator): 19 clips, 8 got a real feed test, typically 7 views, 1.7x our typical clip, 42% stayed past the swipe",
    "quote title (Creator: \"line\") (title): 6 clips, 3 got a real feed test, typically 7 views, 1.5x our typical clip, 33% stayed past the swipe",
-   "31-45s (length): 17 clips, 7 got a real feed test, typically 6 views, 1.5x our typical clip, 44% stayed past the swipe",
+   "Twitch clip (found by): 19 clips, 8 got a real feed test, typically 6 views, 1.5x our typical clip, 41% stayed past the swipe",
+   "31-45s (length): 19 clips, 7 got a real feed test, typically 6 views, 1.4x our typical clip, 43% stayed past the swipe",
    "chat spike (found by): 14 clips, 6 got a real feed test, typically 6 views, 1.4x our typical clip, 34% stayed past the swipe",
-   "says what happens (hook): 32 clips, 10 got a real feed test, typically 5 views, 1.3x our typical clip, 49% stayed past the swipe",
+   "says what happens (hook): 34 clips, 10 got a real feed test, typically 5 views, 1.3x our typical clip, 48% stayed past the swipe",
    "over 45s (length): 12 clips, typically 237 views, 3.7x our typical TikTok clip (on TikTok)",
    "Kai Cenat (creator): 5 clips, typically 225 views, 2.7x our typical TikTok clip (on TikTok)",
    "question (hook): 14 clips, typically 134 views, 2.4x our typical TikTok clip (on TikTok)",
@@ -3950,41 +3950,41 @@
    "stake or challenge (hook): 4 clips, typically 29 views, 0.8x our typical TikTok clip (on TikTok)"
   ],
   "source_score": {
-   "jynxzi": 1.83,
-   "lacy": 1.01,
-   "ishowspeed": 1.01,
+   "jynxzi": 1.68,
    "caseoh": 2.0,
-   "xqc": 0.89,
+   "lacy": 1.03,
+   "ishowspeed": 1.02,
+   "xqc": 0.91,
    "theburntpeanut": 1.12,
-   "stableronaldo": 0.84,
-   "twitch_dinah": 1.19,
+   "stableronaldo": 0.85,
+   "twitch_dinah": 1.2,
    "kai_cenat": 0.5,
    "n3on": 0.69,
    "adin_ross": 0.82
   },
   "hour_score": {
-   "6": 1.88,
+   "6": 1.58,
    "13": 2.0,
-   "4": 0.74,
-   "22": 1.42,
-   "8": 0.97,
+   "4": 0.75,
+   "22": 1.43,
+   "8": 0.98,
    "5": 0.96,
    "1": 0.6,
    "18": 0.63,
-   "17": 1.05,
-   "21": 0.8,
-   "2": 0.57
+   "17": 1.06,
+   "21": 0.81,
+   "2": 0.58
   },
   "levers": {
    "found by": {
-    "Twitch clip": 1.6,
-    "chat spike": 1.37,
-    "viewer timestamp comments": 0.71
+    "Twitch clip": 1.5,
+    "chat spike": 1.38,
+    "viewer timestamp comments": 0.72
    },
    "stream age at post": {
-    "12-48h": 1.05,
     "over 48h": 1.02,
-    "under 12h": 0.89
+    "12-48h": 1.02,
+    "under 12h": 0.94
    }
   },
   "length_hint": 35,
@@ -4054,7 +4054,7 @@
    },
    {
     "title": "xQc Calls Out Nick Eh 30 Over News Drama \ud83d\ude2d",
-    "views": 10,
+    "views": 11,
     "avg_viewed": 56.36,
     "stayed": 0.4,
     "verdict": null
@@ -4218,9 +4218,9 @@
   "mode": "inbox",
   "stalled": {
    "since": "2026-11-14",
-   "checked": "2026-12-10 05:22",
+   "checked": "2026-12-11 07:23",
    "views": [
-    0,
+    1,
     0,
     0
    ],
@@ -5413,8 +5413,6 @@
   "stats": {
    "length": {
     "30": [
-     -1.138,
-     0.033,
      0.407,
      -1.184,
      -1.165,
@@ -5432,7 +5430,9 @@
      -0.636,
      2.152,
      -0.104,
-     -0.495
+     -0.495,
+     -1.482,
+     -0.442
     ],
     "20": [
      -0.693
@@ -5443,8 +5443,6 @@
    },
    "punch": {
     "0.14": [
-     0.033,
-     0.407,
      -1.184,
      -1.165,
      -2.059,
@@ -5462,7 +5460,9 @@
      -0.636,
      2.152,
      -0.104,
-     -0.495
+     -0.495,
+     -1.482,
+     -0.442
     ],
     "0.2": [
      -1.138
@@ -5470,8 +5470,6 @@
    },
    "beat": {
     "normal": [
-     -1.138,
-     0.407,
      -1.184,
      -1.165,
      -2.059,
@@ -5489,7 +5487,9 @@
      -0.636,
      2.152,
      -0.104,
-     -0.495
+     -0.495,
+     -1.482,
+     -0.442
     ],
     "slow": [
      2.803
@@ -5501,8 +5501,6 @@
    },
    "caption_words": {
     "3": [
-     0.883,
-     2.108,
      -3.277,
      -1.138,
      0.033,
@@ -5520,7 +5518,9 @@
      -0.636,
      2.152,
      -0.104,
-     -0.495
+     -0.495,
+     -1.482,
+     -0.442
     ],
     "2": [
      -0.693,
@@ -5534,8 +5534,6 @@
    },
    "gap": {
     "0.6": [
-     -1.138,
-     0.033,
      0.407,
      -1.184,
      -1.165,
@@ -5553,7 +5551,9 @@
      -0.636,
      2.152,
      -0.104,
-     -0.495
+     -0.495,
+     -1.482,
+     -0.442
     ],
     "1.0": [
      -0.693,
@@ -5566,8 +5566,6 @@
    },
    "layout": {
     "face34": [
-     -3.277,
-     -1.138,
      0.033,
      0.407,
      -1.184,
@@ -5585,7 +5583,9 @@
      -0.636,
      2.152,
      -0.104,
-     -0.495
+     -0.495,
+     -1.482,
+     -0.442
     ],
     "crop43": [
      2.384,
@@ -5654,7 +5654,9 @@
    "diY1wVX0djk",
    "W050qxTrH60",
    "1ikvHiHPAzI",
-   "NhDVj18xN7g"
+   "NhDVj18xN7g",
+   "8Hsk5-8p42k",
+   "iy3Nx63hDj0"
   ],
   "best": {
    "length": 30,
@@ -5670,11 +5672,11 @@
  },
  "council": {
   "weights": {
-   "trend": 0.52,
-   "study": 0.405,
-   "analytics": 1.05,
-   "live": 1.465,
-   "script": 0.899,
+   "trend": 0.548,
+   "study": 0.428,
+   "analytics": 0.991,
+   "live": 1.602,
+   "script": 0.931,
    "audience": 0.5
   }
  },
