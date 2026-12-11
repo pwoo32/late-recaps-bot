@@ -1,0 +1,345 @@
+[
+ {
+  "id": 1,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2954414925",
+  "video_title": "Dont Go To Bed Ill make a cup of coffee for yo head",
+  "url": "https://www.twitch.tv/videos/2954414925?t=3h38m53s",
+  "moment": "3:38:53",
+  "start": 13127,
+  "end": 13157,
+  "rank": 62.42,
+  "signal": "Twitch clip, 5,877 views (238/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Dont Go To Bed Ill make a cup of coffee for yo head"
+  ],
+  "stream_age_h": 24.7,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.84,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "CaseOh clips pull 499 views/hour this week, up 997% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.84,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; news people search for (guest Bed Ill), like our only 50+ view Short; stream is 25h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 238/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At Dont Go to Bed 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-11T07:24:10Z",
+  "council_why": "CaseOh's clips are currently performing exceptionally well, with a significant increase in views, and the stream is still relatively fresh.",
+  "post_utc": "2026-12-11 13:00",
+  "post_local": "Fri 08:00 AM ET",
+  "title": "CaseOh: \"What's That Noise?\" 😱",
+  "hook": "WHAT'S THAT NOISE?",
+  "context": "CaseOh live: Dont Go to Bed Ill Make a Cup of Coffee for Yo Head",
+  "take": "That question, “What's that noise?” sets up the moment. Listen to what follows.",
+  "summary": "CaseOh during \"Dont Go To Bed Ill make a cup of coffee for yo head\". Dont Go To Bed Ill make a cup of coffee for yo head.",
+  "tiktok_caption": "CaseOh: \"What's That Noise?\" | Dont Go To Bed he'll make a cup of coffee with Bed Ill 😳 Who won this exchange?",
+  "hashtags": [
+   "#caseoh",
+   "#bedillmake"
+  ],
+  "tags": [
+   "caseoh",
+   "case oh",
+   "make",
+   "coffee",
+   "head",
+   "caseoh clips",
+   "streamer clips"
+  ],
+  "draft": false,
+  "writer": "free",
+  "description": "CaseOh during \"Dont Go To Bed Ill make a cup of coffee for yo head\". Dont Go To Bed Ill make a cup of coffee for yo head.\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2954414925?t=3h38m53s\nGo support CaseOh, all credit to them.\n\n#caseoh #bedillmake #shorts",
+  "key": "2954414925@437",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "So, “What's that noise?” Drop your answer below.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "transcript",
+  "upload_tags": [
+   "caseoh",
+   "case oh",
+   "make",
+   "coffee",
+   "head",
+   "caseoh clips",
+   "streamer clips",
+   "shorts"
+  ],
+  "held": "originality: template narration (\"sets up the moment\"); YouTube counts template voice-overs as adding nothing; originality: the script came from the fill-in writer, not a model, so the narration is a template (set GEMINI_API_KEY or GROQ_API_KEY, both free)"
+ },
+ {
+  "id": 2,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2954414925",
+  "video_title": "knew it",
+  "url": "https://www.twitch.tv/videos/2954414925?t=1h38m37s",
+  "moment": "1:38:37",
+  "start": 5911,
+  "end": 5941,
+  "rank": 44.62,
+  "signal": "Twitch clip, 3,802 views (231/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "knew it"
+  ],
+  "stream_age_h": 16.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "beat"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.63,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "CaseOh clips pull 499 views/hour this week, up 997% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.63,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; stream is 16h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 231/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At Knew 🔥\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-11T07:24:10Z",
+  "council_why": "CaseOh's clips are performing exceptionally well, and the stream is still relatively fresh, making it a strong contender.",
+  "post_utc": "2026-12-11 17:00",
+  "post_local": "Fri 12:00 PM ET",
+  "title": "CaseOh Spots The Creature Moving Mid Game 😭",
+  "hook": "HE ZOOMED IN TOO LATE",
+  "context": "CaseOh checking the cameras mid game",
+  "take": "Ignoring every instinct to run away, CaseOh decided zooming in was definitely the safer option here.",
+  "summary": "CaseOh spots the creature moving on the camera monitor and tries to zoom in right before a jump scare. Watch CaseOh react during his horror game playthrough.",
+  "tiktok_caption": "CaseOh really thought zooming in on the camera would save him here #caseoh #livestream #caseohclips #streamerclips #funny",
+  "hashtags": [
+   "#caseoh",
+   "#shorts",
+   "#funny"
+  ],
+  "tags": [
+   "caseoh",
+   "caseoh clips",
+   "caseoh horror game",
+   "caseoh funny moments",
+   "caseoh jump scare",
+   "caseoh twitch",
+   "caseoh stream",
+   "twitch clips",
+   "streamer highlights"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "CaseOh spots the creature moving on the camera monitor and tries to zoom in right before a jump scare. Watch CaseOh react during his horror game playthrough.\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2954414925?t=1h38m37s\nGo support CaseOh, all credit to them.\n\n#caseoh #shorts #funny",
+  "key": "2954414925@197",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "He knew it moved right away, but standing still never works out in horror games.",
+  "aside": "Zooming in on the monster is always where the run ends.",
+  "aside_after": "I can zoom in",
+  "script_source": "transcript",
+  "upload_tags": [
+   "caseoh",
+   "caseoh clips",
+   "caseoh horror game",
+   "caseoh funny moments",
+   "caseoh jump scare",
+   "caseoh twitch",
+   "caseoh stream",
+   "twitch clips",
+   "streamer highlights",
+   "case oh",
+   "shorts"
+  ],
+  "youtube_id": "VsFfDsoVc74",
+  "tiktok_id": "v_inbox_file~v2.7717947000720721933",
+  "tiktok_post_at": "2026-12-11T12:00-05:00"
+ },
+ {
+  "id": 3,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2954414925",
+  "video_title": "🔥🎶W VOCALS🎶🔥",
+  "url": "https://www.twitch.tv/videos/2954414925?t=3h17m1s",
+  "moment": "3:17:01",
+  "start": 11815,
+  "end": 11845,
+  "rank": 39.87,
+  "signal": "Twitch clip, 3,306 views (132/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "🔥🎶W VOCALS🎶🔥"
+  ],
+  "stream_age_h": 25.0,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.59,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "CaseOh clips pull 499 views/hour this week, up 997% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.59,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; stream is 25h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 132/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At W Vocals 🔥\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-11T07:24:10Z",
+  "council_why": "CaseOh's clips are performing exceptionally well, and the stream is still relatively fresh, making it a strong contender.",
+  "post_utc": "2026-12-11 09:00",
+  "post_local": "Fri 04:00 AM ET",
+  "title": "CaseOh Shows Off His Hidden Vocal Skills 🎶🔥",
+  "hook": "HE ACTUALLY HIT THE NOTE",
+  "context": "Late stream music session",
+  "take": "Switching from screaming at his monitor to attempting full vibrato is why nobody ever leaves his streams.",
+  "summary": "CaseOh surprises his entire stream by belting out impressive vocals live.",
+  "tiktok_caption": "CaseOh showing off his singing voice mid stream",
+  "hashtags": [
+   "#caseoh",
+   "#shorts",
+   "#funny"
+  ],
+  "tags": [
+   "CaseOh",
+   "caseoh clips",
+   "caseoh singing",
+   "caseoh vocals",
+   "caseoh funny moments",
+   "w vocals",
+   "twitch clips",
+   "streamer clips",
+   "caseoh stream",
+   "caseoh live"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "CaseOh surprises his entire stream by belting out impressive vocals live.\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2954414925?t=3h17m1s\nGo support CaseOh, all credit to them.\n\n#caseoh #shorts #funny",
+  "key": "2954414925@394",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "He either unlocked an actual singing talent or just broke another studio microphone trying.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "CaseOh",
+   "caseoh clips",
+   "caseoh singing",
+   "caseoh vocals",
+   "caseoh funny moments",
+   "w vocals",
+   "twitch clips",
+   "streamer clips",
+   "caseoh stream",
+   "caseoh live",
+   "caseoh",
+   "case oh",
+   "shorts"
+  ]
+ }
+]

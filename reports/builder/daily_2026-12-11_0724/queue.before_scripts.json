@@ -1,0 +1,251 @@
+[
+ {
+  "id": 1,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2954414925",
+  "video_title": "Dont Go To Bed Ill make a cup of coffee for yo head",
+  "url": "https://www.twitch.tv/videos/2954414925?t=3h38m53s",
+  "moment": "3:38:53",
+  "start": 13127,
+  "end": 13157,
+  "rank": 62.42,
+  "signal": "Twitch clip, 5,877 views (238/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Dont Go To Bed Ill make a cup of coffee for yo head"
+  ],
+  "stream_age_h": 24.7,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.84,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "CaseOh clips pull 499 views/hour this week, up 997% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.84,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; news people search for (guest Bed Ill), like our only 50+ view Short; stream is 25h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 238/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At Dont Go to Bed 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-11T07:24:10Z",
+  "council_why": "CaseOh's clips are currently performing exceptionally well, with a significant increase in views, and the stream is still relatively fresh.",
+  "post_utc": "2026-12-11 13:00",
+  "post_local": "Fri 08:00 AM ET",
+  "title": "CaseOh Dont Go To Bed Ill make a cup of coffee 🤯",
+  "hook": "DONT GO TO BED ILL MAKE A CUP OF COFFEE ",
+  "context": "CaseOh live, Dont Go To Bed Ill make a cup of coffee for yo head",
+  "take": "CaseOh had no idea what was about to happen.",
+  "summary": "CaseOh live: Dont Go To Bed Ill make a cup of coffee for yo head",
+  "tiktok_caption": "CaseOh in Dont Go To Bed Ill make a cup of coffee for yo head.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "CaseOh live, Dont Go To Bed Ill make a cup of coffee for yo head\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2954414925?t=3h38m53s\nGo support CaseOh, all credit to them.\n\n#caseoh #ishowspeed #edit #shorts #kaicenat",
+  "key": "2954414925@437",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 2,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2954414925",
+  "video_title": "knew it",
+  "url": "https://www.twitch.tv/videos/2954414925?t=1h38m37s",
+  "moment": "1:38:37",
+  "start": 5911,
+  "end": 5941,
+  "rank": 44.62,
+  "signal": "Twitch clip, 3,802 views (231/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "knew it"
+  ],
+  "stream_age_h": 16.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "beat"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.63,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "CaseOh clips pull 499 views/hour this week, up 997% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.63,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; stream is 16h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 231/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At Knew 🔥\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-11T07:24:10Z",
+  "council_why": "CaseOh's clips are performing exceptionally well, and the stream is still relatively fresh, making it a strong contender.",
+  "post_utc": "2026-12-11 17:00",
+  "post_local": "Fri 12:00 PM ET",
+  "title": "CaseOh knew it 🤯",
+  "hook": "KNEW IT",
+  "context": "CaseOh live, knew it",
+  "take": "CaseOh had no idea what was about to happen.",
+  "summary": "CaseOh live: knew it",
+  "tiktok_caption": "CaseOh in knew it.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "CaseOh live, knew it\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2954414925?t=1h38m37s\nGo support CaseOh, all credit to them.\n\n#caseoh #ishowspeed #edit #shorts #kaicenat",
+  "key": "2954414925@197",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 3,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2954414925",
+  "video_title": "🔥🎶W VOCALS🎶🔥",
+  "url": "https://www.twitch.tv/videos/2954414925?t=3h17m1s",
+  "moment": "3:17:01",
+  "start": 11815,
+  "end": 11845,
+  "rank": 39.87,
+  "signal": "Twitch clip, 3,306 views (132/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "🔥🎶W VOCALS🎶🔥"
+  ],
+  "stream_age_h": 25.0,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.59,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "CaseOh clips pull 499 views/hour this week, up 997% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.59,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; stream is 25h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 132/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At W Vocals 🔥\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-11T07:24:10Z",
+  "council_why": "CaseOh's clips are performing exceptionally well, and the stream is still relatively fresh, making it a strong contender.",
+  "post_utc": "2026-12-11 09:00",
+  "post_local": "Fri 04:00 AM ET",
+  "title": "CaseOh 🔥🎶W VOCALS🎶🔥 🤯",
+  "hook": "🔥🎶W VOCALS🎶🔥",
+  "context": "CaseOh live, 🔥🎶W VOCALS🎶🔥",
+  "take": "CaseOh had no idea what was about to happen.",
+  "summary": "CaseOh live: 🔥🎶W VOCALS🎶🔥",
+  "tiktok_caption": "CaseOh in 🔥🎶W VOCALS🎶🔥.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "CaseOh live, 🔥🎶W VOCALS🎶🔥\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2954414925?t=3h17m1s\nGo support CaseOh, all credit to them.\n\n#caseoh #ishowspeed #edit #shorts #kaicenat",
+  "key": "2954414925@394",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ }
+]

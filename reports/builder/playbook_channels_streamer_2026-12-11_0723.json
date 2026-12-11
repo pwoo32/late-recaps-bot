@@ -1,0 +1,349 @@
+{
+ "study_run": "channels_streamer_2026-12-11_0723",
+ "median_seconds": 26,
+ "length": [
+  {
+   "bucket": "0-15s",
+   "videos": 75,
+   "channels": 5,
+   "median_views": 159838,
+   "median_lift": 0.85
+  },
+  {
+   "bucket": "15-30s",
+   "videos": 213,
+   "channels": 9,
+   "median_views": 563586,
+   "median_lift": 1.01
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 111,
+   "channels": 8,
+   "median_views": 617584,
+   "median_lift": 1.0
+  },
+  {
+   "bucket": "45-60s",
+   "videos": 50,
+   "channels": 2,
+   "median_views": 1921311,
+   "median_lift": 1.09
+  },
+  {
+   "bucket": "3min+",
+   "videos": 49,
+   "channels": 2,
+   "median_views": 2648695,
+   "median_lift": 1.0
+  }
+ ],
+ "cadence_median": 1.355,
+ "cadence_p75": 2.035,
+ "top_hours": [
+  [
+   5,
+   3.9675917867851433
+  ],
+  [
+   17,
+   1.610847016934911
+  ],
+  [
+   22,
+   1.5943639802485434
+  ],
+  [
+   14,
+   1.4362910866400558
+  ]
+ ],
+ "hashtags": [
+  [
+   "#ishowspeed",
+   254
+  ],
+  [
+   "#edit",
+   234
+  ],
+  [
+   "#shorts",
+   183
+  ],
+  [
+   "#kaicenat",
+   147
+  ],
+  [
+   "#funny",
+   125
+  ],
+  [
+   "#rakai",
+   95
+  ],
+  [
+   "#ray",
+   66
+  ],
+  [
+   "#speed",
+   52
+  ],
+  [
+   "#jynxzi",
+   51
+  ],
+  [
+   "#ishowspeedshorts",
+   50
+  ],
+  [
+   "#speedyp",
+   50
+  ],
+  [
+   "#ishowspeedwannabe",
+   50
+  ]
+ ],
+ "hooks": [
+  [
+   "jynxzi reacts to",
+   4
+  ],
+  [
+   "kai cenat was",
+   2
+  ],
+  [
+   "they laughed at",
+   2
+  ],
+  [
+   "jynxzi, joe bart",
+   2
+  ]
+ ],
+ "title_chars": 48,
+ "title_cmp": {
+  "emoji": [
+   1.0,
+   0.99
+  ],
+  "question": [
+   0.02,
+   0.04
+  ],
+  "exclaim": [
+   0.32,
+   0.29
+  ],
+  "number": [
+   0.17,
+   0.12
+  ],
+  "quote": [
+   0.03,
+   0.08
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.0
+  ]
+ },
+ "sources": [
+  [
+   "ishowspeed",
+   105
+  ],
+  [
+   "rakai",
+   53
+  ],
+  [
+   "kaicenat",
+   48
+  ],
+  [
+   "gta 6",
+   32
+  ],
+  [
+   "tota",
+   32
+  ],
+  [
+   "wholesome",
+   19
+  ],
+  [
+   "ronaldo",
+   18
+  ],
+  [
+   "reece",
+   7
+  ],
+  [
+   "messi",
+   7
+  ],
+  [
+   "agent00",
+   6
+  ],
+  [
+   "reggie",
+   5
+  ],
+  [
+   "mrbeast",
+   5
+  ],
+  [
+   "fanum",
+   5
+  ],
+  [
+   "pudgie",
+   5
+  ],
+  [
+   "speed wholesome",
+   5
+  ]
+ ],
+ "winners": [
+  {
+   "title": "Amy X Speed Most Lovely Moment \u2764\ufe0f #ishowspeed #amy #wholesome",
+   "views": 27341981,
+   "lift": 435.9,
+   "seconds": 54,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Speed Leaked KSI's Number \ud83d\ude02 #ishowspeed #ksi #kaicenat",
+   "views": 17026779,
+   "lift": 271.4,
+   "seconds": 47,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Speed Made Sure His Fan Got His Phone Back \u2764\ufe0f#ishowspeed #edit",
+   "views": 19635468,
+   "lift": 218.8,
+   "seconds": 30,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Kai Cenat\u2019s Cameraman Has WAY Too Much Aura \ud83d\ude2d\ud83d\udc80",
+   "views": 16350678,
+   "lift": 186.6,
+   "seconds": 10,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Bro Is Multitalented \ud83d\udd25 #ishowspeed #edit #backflip",
+   "views": 10634947,
+   "lift": 169.5,
+   "seconds": 42,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Speed's GTA 6 Giveaway Lovely Moment \u2764\ufe0f #ishowspeed #wholesome #edit",
+   "views": 9545698,
+   "lift": 152.2,
+   "seconds": 55,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Druski DESTROYED Kevin Hart\u2019s $600,000 Chair \ud83d\udc80",
+   "views": 10436420,
+   "lift": 119.1,
+   "seconds": 13,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "His DAD Raised Him Right \u2764\ufe0f #ishowspeed #edit",
+   "views": 6495860,
+   "lift": 103.5,
+   "seconds": 57,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Speed Loves Korean \u2764\ufe0f #ishowspeed #edit",
+   "views": 5837516,
+   "lift": 93.1,
+   "seconds": 30,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Agent00 Is ALREADY Using Cheat Codes In GTA 6! \ud83d\ude2d\ud83d\udc80",
+   "views": 6875312,
+   "lift": 78.5,
+   "seconds": 9,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Speed Lost His Shoes But His Fan Did Something Amazing \u2764\ufe0f#ishowspeed #edit",
+   "views": 6947796,
+   "lift": 77.4,
+   "seconds": 32,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Speed Fell for Pogba's Cleverest Trick \ud83d\ude02#ishowspeed #edit",
+   "views": 6886185,
+   "lift": 76.7,
+   "seconds": 40,
+   "channel": "speed zone 313"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "speed zone 313",
+   "age_months": 5.0,
+   "median_views": 89743,
+   "views_30d": 56704377,
+   "uploads_per_day": 1.32
+  },
+  {
+   "name": "Nexxo Recaps",
+   "age_months": 11.0,
+   "median_views": 3213457,
+   "views_30d": 29415094,
+   "uploads_per_day": 0.69
+  },
+  {
+   "name": "Storm Origin ",
+   "age_months": 2.8,
+   "median_views": 40876,
+   "views_30d": 26202374,
+   "uploads_per_day": 0.68
+  },
+  {
+   "name": "WILDQUESTORA",
+   "age_months": 0.5,
+   "median_views": 13081,
+   "views_30d": 12615352,
+   "uploads_per_day": 0.72
+  },
+  {
+   "name": "RBLX_Aura",
+   "age_months": 3.3,
+   "median_views": 103951,
+   "views_30d": 10840163,
+   "uploads_per_day": 0.77
+  },
+  {
+   "name": "Speedclips",
+   "age_months": 0.7,
+   "median_views": 2055,
+   "views_30d": 10378271,
+   "uploads_per_day": 1.22
+  }
+ ],
+ "benchmark_median_views": 34515
+}

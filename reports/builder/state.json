@@ -2,23 +2,23 @@
  "source_weight": {
   "jynxzi": 2.99,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.71,
-  "stableronaldo": 0.54,
+  "ishowspeed": 0.83,
+  "stableronaldo": 0.52,
   "caseoh": 2.99,
-  "xqc": 1.73,
-  "lacy": 2.38
+  "xqc": 1.77,
+  "lacy": 2.63
  },
  "slot_weight": {
-  "2": 0.71,
+  "2": 0.69,
   "21": 2.42,
-  "8": 0.44,
-  "4": 0.36,
-  "22": 1.06,
+  "8": 0.4,
+  "4": 0.35,
+  "22": 1.04,
   "17": 2.99,
-  "6": 2.93,
+  "6": 2.89,
   "1": 0.31,
-  "5": 1.07,
-  "13": 2.96
+  "5": 1.04,
+  "13": 2.98
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -215,7 +215,10 @@
   "pAql69lM2gs@732",
   "clip_01M9EK9MXXDC52NSKX93AA7H50@0",
   "2953199074@39",
-  "liTFoAT-Cgo@586"
+  "liTFoAT-Cgo@586",
+  "2954414925@437",
+  "2954414925@197",
+  "2954414925@394"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -3879,6 +3882,84 @@
     "script": 0.35,
     "audience": 0.5
    }
+  },
+  "2954414925@437": {
+   "title": "CaseOh Sings Coffee Song Late Night \u2615\ud83d\ude2d",
+   "source": "caseoh",
+   "post_utc": "2026-12-11 13:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.84,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "2954414925@197": {
+   "title": "CaseOh Spots The Creature Moving Mid Game \ud83d\ude2d",
+   "source": "caseoh",
+   "post_utc": "2026-12-11 17:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "slow",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "beat"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.63,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   },
+   "video_id": "VsFfDsoVc74",
+   "words": [
+    "cameras",
+    "checking",
+    "creature",
+    "game",
+    "knew",
+    "late",
+    "moving",
+    "spots",
+    "zoomed"
+   ]
+  },
+  "2954414925@394": {
+   "title": "CaseOh Shows Off His Hidden Vocal Skills \ud83c\udfb6\ud83d\udd25",
+   "source": "caseoh",
+   "post_utc": "2026-12-11 09:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 2,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "caption_words"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.59,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -4063,6 +4144,11 @@
  },
  "own_results": [
   {
+   "title": "Speed Spots His Favorite Uncle In Shanghai \ud83d\ude2d",
+   "views": 28,
+   "lift": 9.33
+  },
+  {
    "title": "Jynxzi Catches Fan Trying To Enter His Hotel Room \ud83d\ude2d",
    "views": 0,
    "lift": 0.0
@@ -4079,8 +4165,8 @@
   },
   {
    "title": "Lacy Defends Yugi In The FaZe Courthouse \ud83d\ude2d",
-   "views": 20,
-   "lift": 6.67
+   "views": 21,
+   "lift": 7.0
   },
   {
    "title": "Jynxzi Prepares For Vegas Flight \u2708\ufe0f\ud83d\ude02",
@@ -4104,8 +4190,8 @@
   },
   {
    "title": "xQc Calls Out Nick Eh 30 Over News Drama \ud83d\ude2d",
-   "views": 10,
-   "lift": 3.33
+   "views": 11,
+   "lift": 3.67
   },
   {
    "title": "Lacy Regrets Buying A $38 Drone \ud83d\ude2d",
@@ -4206,11 +4292,6 @@
    "title": "Kai Cenat Didn't See This Coming \ud83d\ude31",
    "views": 0,
    "lift": 0.0
-  },
-  {
-   "title": "Kai Cenat Goes Crazy \ud83d\udd25",
-   "views": 0,
-   "lift": 0.0
   }
  ],
  "tiktok": {
@@ -4228,71 +4309,6 @@
   }
  },
  "chat_spikes": {
-  "I1l955pjhGQ": [
-   {
-    "t": 17619,
-    "ratio": 11.8,
-    "msgs": 26,
-    "sample": [
-     "ww",
-     "w",
-     "w",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 17169,
-    "ratio": 9.3,
-    "msgs": 18,
-    "sample": [
-     "w",
-     "w",
-     "w",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 24759,
-    "ratio": 7.8,
-    "msgs": 18,
-    "sample": [
-     "w",
-     "w",
-     "W",
-     "W",
-     "w"
-    ]
-   },
-   {
-    "t": 20784,
-    "ratio": 7.8,
-    "msgs": 22,
-    "sample": [
-     "Bro when he pulls the guns out looks cheap option kinda or is it just me"
-    ]
-   },
-   {
-    "t": 15264,
-    "ratio": 6.8,
-    "msgs": 34,
-    "sample": []
-   },
-   {
-    "t": 12234,
-    "ratio": 5.8,
-    "msgs": 14,
-    "sample": [
-     "w",
-     "w",
-     "ww",
-     "w",
-     "w"
-    ]
-   }
-  ],
-  "k3esjgmbphQ": [],
   "qSyo5d-dVzA": [],
   "H-4PyJlhI9g": [
    {
@@ -5406,6 +5422,54 @@
      "W",
      "yooooo"
     ]
+   }
+  ],
+  "iqaqNA77Vj0": [],
+  "CyBVDYI13zo": [
+   {
+    "t": 3194,
+    "ratio": 4.9,
+    "msgs": 76,
+    "sample": [
+     "Hai Youtube!!!!!",
+     "Yoooooo",
+     "W"
+    ]
+   },
+   {
+    "t": 15739,
+    "ratio": 4.7,
+    "msgs": 35,
+    "sample": [
+     "what a hero",
+     "ngl bro it sounds like a bad excuse but its actually valid"
+    ]
+   },
+   {
+    "t": 9269,
+    "ratio": 4.5,
+    "msgs": 24,
+    "sample": [
+     "wtf u doin"
+    ]
+   },
+   {
+    "t": 17344,
+    "ratio": 4.5,
+    "msgs": 31,
+    "sample": [
+     "W LOOOOOO",
+     "W",
+     "Www",
+     "Ww",
+     "W"
+    ]
+   },
+   {
+    "t": 16434,
+    "ratio": 4.1,
+    "msgs": 35,
+    "sample": []
    }
   ]
  },
