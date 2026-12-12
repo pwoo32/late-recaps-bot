@@ -1,0 +1,342 @@
+{
+ "study_run": "channels_streamer_2026-12-12_0721",
+ "median_seconds": 25,
+ "length": [
+  {
+   "bucket": "0-15s",
+   "videos": 73,
+   "channels": 5,
+   "median_views": 190845,
+   "median_lift": 0.86
+  },
+  {
+   "bucket": "15-30s",
+   "videos": 239,
+   "channels": 9,
+   "median_views": 607126,
+   "median_lift": 1.04
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 113,
+   "channels": 8,
+   "median_views": 586140,
+   "median_lift": 0.94
+  },
+  {
+   "bucket": "3min+",
+   "videos": 50,
+   "channels": 2,
+   "median_views": 2603273,
+   "median_lift": 0.98
+  }
+ ],
+ "cadence_median": 1.36,
+ "cadence_p75": 1.98,
+ "top_hours": [
+  [
+   5,
+   3.846668614438555
+  ],
+  [
+   17,
+   1.7015364916773368
+  ],
+  [
+   22,
+   1.438336029505512
+  ],
+  [
+   4,
+   1.3391102878429888
+  ]
+ ],
+ "hashtags": [
+  [
+   "#ishowspeed",
+   204
+  ],
+  [
+   "#edit",
+   197
+  ],
+  [
+   "#shorts",
+   183
+  ],
+  [
+   "#kaicenat",
+   147
+  ],
+  [
+   "#rakai",
+   94
+  ],
+  [
+   "#funny",
+   75
+  ],
+  [
+   "#wholesome",
+   65
+  ],
+  [
+   "#ray",
+   65
+  ],
+  [
+   "#jynxzi",
+   51
+  ],
+  [
+   "#jynxzifunnymoments",
+   50
+  ],
+  [
+   "#viral",
+   49
+  ],
+  [
+   "#trending",
+   49
+  ]
+ ],
+ "hooks": [
+  [
+   "jynxzi reacts to",
+   3
+  ],
+  [
+   "kai cenat was",
+   2
+  ],
+  [
+   "they laughed at",
+   2
+  ],
+  [
+   "jynxzi, joe bart",
+   2
+  ]
+ ],
+ "title_chars": 51,
+ "title_cmp": {
+  "emoji": [
+   1.0,
+   0.97
+  ],
+  "question": [
+   0.01,
+   0.04
+  ],
+  "exclaim": [
+   0.3,
+   0.25
+  ],
+  "number": [
+   0.13,
+   0.09
+  ],
+  "quote": [
+   0.04,
+   0.09
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.0
+  ]
+ },
+ "sources": [
+  [
+   "ishowspeed",
+   105
+  ],
+  [
+   "rakai",
+   53
+  ],
+  [
+   "wholesome",
+   53
+  ],
+  [
+   "kai cenat",
+   48
+  ],
+  [
+   "tota",
+   34
+  ],
+  [
+   "gta 6",
+   28
+  ],
+  [
+   "ronaldo",
+   13
+  ],
+  [
+   "reece",
+   8
+  ],
+  [
+   "agent00",
+   6
+  ],
+  [
+   "messi",
+   5
+  ],
+  [
+   "reggie",
+   5
+  ],
+  [
+   "pudgie",
+   5
+  ],
+  [
+   "fanum",
+   5
+  ],
+  [
+   "lamborghini urus",
+   3
+  ],
+  [
+   "jamal",
+   3
+  ]
+ ],
+ "winners": [
+  {
+   "title": "Speed Made Sure His Fan Got His Phone Back \u2764\ufe0f#ishowspeed #edit",
+   "views": 21621561,
+   "lift": 223.5,
+   "seconds": 30,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Kai Cenat\u2019s Cameraman Has WAY Too Much Aura \ud83d\ude2d\ud83d\udc80",
+   "views": 17688208,
+   "lift": 188.7,
+   "seconds": 10,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Druski DESTROYED Kevin Hart\u2019s $600,000 Chair \ud83d\udc80",
+   "views": 11088888,
+   "lift": 118.3,
+   "seconds": 13,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Speed can speak their language \u2764\ufe0f\u2764\ufe0f#ishowspeed #edit #wholesome",
+   "views": 10559823,
+   "lift": 90.8,
+   "seconds": 17,
+   "channel": "Jiro"
+  },
+  {
+   "title": "Agent00 Is ALREADY Using Cheat Codes In GTA 6! \ud83d\ude2d\ud83d\udc80",
+   "views": 7077463,
+   "lift": 75.5,
+   "seconds": 9,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Speed Fell for Pogba's Cleverest Trick \ud83d\ude02#ishowspeed #edit",
+   "views": 7001906,
+   "lift": 72.4,
+   "seconds": 40,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Speed Lost His Shoes But His Fan Did Something Amazing \u2764\ufe0f#ishowspeed #edit",
+   "views": 6991753,
+   "lift": 72.3,
+   "seconds": 32,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Jamal is really growing up \u2764\ufe0f\u200d\ud83e\ude79\u2764\ufe0f\u200d\ud83e\ude79#ishowspeed #edit #wholesome",
+   "views": 7587348,
+   "lift": 65.2,
+   "seconds": 28,
+   "channel": "Jiro"
+  },
+  {
+   "title": "Kai Cenat Found Out Reece CHEATED On Rakai! \ud83d\ude2d\ud83e\udd40",
+   "views": 5896690,
+   "lift": 62.9,
+   "seconds": 26,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "he was so nice at the end \u2764\ufe0f\u2764\ufe0f#ishowspeed #edit #wholesome",
+   "views": 7301973,
+   "lift": 62.8,
+   "seconds": 16,
+   "channel": "Jiro"
+  },
+  {
+   "title": "Speed Tried to Meet the German President \ud83d\ude02#ishowspeed #edit",
+   "views": 5845354,
+   "lift": 60.4,
+   "seconds": 31,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "speed is Her biggest fan \u2764\ufe0f\u200d\ud83e\ude79\u2764\ufe0f\u200d\ud83e\ude79#ishowspeed #edit #wholesome",
+   "views": 6854816,
+   "lift": 58.9,
+   "seconds": 36,
+   "channel": "Jiro"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "speed zone 313",
+   "age_months": 5.0,
+   "median_views": 96742,
+   "views_30d": 60373067,
+   "uploads_per_day": 1.36
+  },
+  {
+   "name": "Storm Origin ",
+   "age_months": 2.8,
+   "median_views": 44434,
+   "views_30d": 31485676,
+   "uploads_per_day": 0.68
+  },
+  {
+   "name": "Nexxo Recaps",
+   "age_months": 11.1,
+   "median_views": 2763126,
+   "views_30d": 30805886,
+   "uploads_per_day": 0.69
+  },
+  {
+   "name": "Clip Volume",
+   "age_months": 4.1,
+   "median_views": 2701,
+   "views_30d": 13615754,
+   "uploads_per_day": 0.49
+  },
+  {
+   "name": "Speedclips",
+   "age_months": 0.7,
+   "median_views": 2242,
+   "views_30d": 12457712,
+   "uploads_per_day": 1.21
+  },
+  {
+   "name": "RBLX_Aura",
+   "age_months": 3.3,
+   "median_views": 125906,
+   "views_30d": 11061393,
+   "uploads_per_day": 0.74
+  }
+ ],
+ "benchmark_median_views": 44434
+}

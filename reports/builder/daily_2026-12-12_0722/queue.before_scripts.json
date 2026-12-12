@@ -1,0 +1,257 @@
+[
+ {
+  "id": 1,
+  "source": "ishowspeed",
+  "creator": "IShowSpeed",
+  "platform": "youtube",
+  "video_id": "MAkZ9PbEpWI",
+  "video_title": "irl stream in China 🇨🇳 GUANGZHOU (English Subtitles)",
+  "url": "https://www.youtube.com/watch?v=MAkZ9PbEpWI&t=339s",
+  "moment": "5:39",
+  "start": 333,
+  "end": 363,
+  "rank": 31.57,
+  "signal": "chat went 2.9x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "W",
+   "YOO 1ST",
+   "W"
+  ],
+  "stream_age_h": 22.7,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 0.86,
+   "study": 1.0,
+   "analytics": 0.78,
+   "live": 0.46,
+   "script": 0.65,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.86,
+    "why": "Speed clips pull 2,158,384 views/hour this week, up 31% since the last scan; matches what's viral now: china"
+   },
+   "study": {
+    "score": 1.0,
+    "why": "8 of the top channels' breakout Shorts are Speed clips; Speed is in 105 of their recent titles"
+   },
+   "analytics": {
+    "score": 0.78,
+    "why": "Speed clips spread 1.1x our typical clip; chat spike moments do 1.4x; no clear premise, may be visual-only; news people search for (guest English Subtitles), like our only 50+ view Short; stream is 23h old"
+   },
+   "live": {
+    "score": 0.46,
+    "why": "chat went 2.9x"
+   },
+   "script": {
+    "score": 0.65,
+    "why": "draft title: \"Speed At China Guangzhou (english Subtitles) 🔥\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-12T07:22:12Z",
+  "council_why": "IShowSpeed's clips are highly trending and have a strong chat response, making them a top choice.",
+  "post_utc": "2026-12-12 13:00",
+  "post_local": "Sat 08:00 AM ET",
+  "title": "Speed W 🤯",
+  "hook": "W",
+  "context": "IShowSpeed live, irl stream in China 🇨🇳 GUANGZHOU (English Subtitles)",
+  "take": "Speed had no idea what was about to happen.",
+  "summary": "IShowSpeed live: irl stream in China 🇨🇳 GUANGZHOU (English Subtitles)",
+  "tiktok_caption": "Speed in irl stream in China 🇨🇳 GUANGZHOU (English Subtitles).",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "IShowSpeed live, irl stream in China 🇨🇳 GUANGZHOU (English Subtitles)\n\nFull stream by IShowSpeed: https://www.youtube.com/watch?v=MAkZ9PbEpWI&t=339s\nGo support IShowSpeed, all credit to them.\n\n#ishowspeed #speed #edit #shorts #kaicenat",
+  "key": "MAkZ9PbEpWI@11",
+  "permission": "fan clipping is widespread and tolerated; no official paid program found (Oct 2026)"
+ },
+ {
+  "id": 2,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "FTxJPQ6OehI",
+  "video_title": "FANTASTIC FRIDAY STREAM",
+  "url": "https://www.youtube.com/watch?v=FTxJPQ6OehI&t=13699s",
+  "moment": "3:48:19",
+  "start": 13693,
+  "end": 13723,
+  "rank": 79.27,
+  "signal": "chat went 8.7x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "L LAG",
+   "LMAO",
+   "Bro killed his stream with post Malone "
+  ],
+  "stream_age_h": 5.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.35,
+   "layout": "face34",
+   "test": "gap"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.98,
+   "live": 0.55,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Jynxzi clips pull 71,969 views/hour this week, up 143938% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.98,
+    "why": "Jynxzi clips spread 1.6x our typical clip; chat spike moments do 1.4x; no clear premise, may be visual-only; news people search for (guest FANTASTIC FRIDAY), like our only 50+ view Short; stream is 6h old (fresh)"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 8.7x"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Jynxzi At Fantastic Friday 😭\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-12T07:22:12Z",
+  "council_why": "Jynxzi's clips have a high chat spike and a strong view spread, indicating potential for high engagement.",
+  "post_utc": "2026-12-12 17:00",
+  "post_local": "Sat 12:00 PM ET",
+  "title": "Jynxzi L LAG 🤯",
+  "hook": "L LAG",
+  "context": "Jynxzi live, FANTASTIC FRIDAY STREAM",
+  "take": "Jynxzi had no idea what was about to happen.",
+  "summary": "Jynxzi live: FANTASTIC FRIDAY STREAM",
+  "tiktok_caption": "Jynxzi in FANTASTIC FRIDAY STREAM.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Jynxzi live, FANTASTIC FRIDAY STREAM\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=FTxJPQ6OehI&t=13699s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #ishowspeed #edit #shorts #kaicenat",
+  "key": "FTxJPQ6OehI@456",
+  "permission": "fan clipping tolerated; check for a Whop campaign"
+ },
+ {
+  "id": 3,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "FTxJPQ6OehI",
+  "video_title": "FANTASTIC FRIDAY STREAM",
+  "url": "https://www.youtube.com/watch?v=FTxJPQ6OehI&t=1509s",
+  "moment": "25:09",
+  "start": 1503,
+  "end": 1533,
+  "rank": 58.12,
+  "signal": "chat went 9.3x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "l",
+   "L",
+   "L hivise "
+  ],
+  "stream_age_h": 5.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "crop43",
+   "test": "layout"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.73,
+   "live": 0.55,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Jynxzi clips pull 71,969 views/hour this week, up 143938% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.73,
+    "why": "Jynxzi clips spread 1.6x our typical clip; chat spike moments do 1.4x; no clear premise, may be visual-only; stream is 6h old (fresh)"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 9.3x"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Jynxzi At Fantastic Friday 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-12T07:22:12Z",
+  "council_why": "Jynxzi's clips have a high chat spike and a strong view spread, indicating potential for high engagement, and this clip is from a fresh stream.",
+  "post_utc": "2026-12-12 09:00",
+  "post_local": "Sat 04:00 AM ET",
+  "title": "Jynxzi l 🤯",
+  "hook": "L",
+  "context": "Jynxzi live, FANTASTIC FRIDAY STREAM",
+  "take": "Jynxzi had no idea what was about to happen.",
+  "summary": "Jynxzi live: FANTASTIC FRIDAY STREAM",
+  "tiktok_caption": "Jynxzi in FANTASTIC FRIDAY STREAM.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Jynxzi live, FANTASTIC FRIDAY STREAM\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=FTxJPQ6OehI&t=1509s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #ishowspeed #edit #shorts #kaicenat",
+  "key": "FTxJPQ6OehI@50",
+  "permission": "fan clipping tolerated; check for a Whop campaign"
+ }
+]

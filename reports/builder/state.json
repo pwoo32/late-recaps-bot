@@ -2,23 +2,23 @@
  "source_weight": {
   "jynxzi": 2.99,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.83,
-  "stableronaldo": 0.52,
+  "ishowspeed": 0.9,
+  "stableronaldo": 0.51,
   "caseoh": 2.99,
-  "xqc": 1.77,
-  "lacy": 2.63
+  "xqc": 1.18,
+  "lacy": 2.78
  },
  "slot_weight": {
-  "2": 0.69,
+  "2": 0.68,
   "21": 2.42,
-  "8": 0.4,
-  "4": 0.35,
-  "22": 1.04,
+  "8": 0.37,
+  "4": 0.34,
+  "22": 1.22,
   "17": 2.99,
-  "6": 2.89,
+  "6": 2.87,
   "1": 0.31,
-  "5": 1.04,
-  "13": 2.98
+  "5": 1.02,
+  "13": 2.99
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -218,7 +218,10 @@
   "liTFoAT-Cgo@586",
   "2954414925@437",
   "2954414925@197",
-  "2954414925@394"
+  "2954414925@394",
+  "MAkZ9PbEpWI@11",
+  "FTxJPQ6OehI@456",
+  "FTxJPQ6OehI@50"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -3960,6 +3963,86 @@
     "script": 0.35,
     "audience": 0.5
    }
+  },
+  "MAkZ9PbEpWI@11": {
+   "title": "Speed Celebrates Massive Win In Guangzhou \ud83d\ude2d\ud83c\udfc6",
+   "source": "ishowspeed",
+   "post_utc": "2026-12-12 13:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 0.86,
+    "study": 1.0,
+    "analytics": 0.78,
+    "live": 0.46,
+    "script": 0.65,
+    "audience": 0.5
+   }
+  },
+  "FTxJPQ6OehI@456": {
+   "title": "Jynxzi Freezes Stream Playing Post Malone \ud83d\ude2d\ud83d\udc80",
+   "source": "jynxzi",
+   "post_utc": "2026-12-12 17:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.35,
+    "layout": "face34",
+    "test": "gap"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.98,
+    "live": 0.55,
+    "script": 0.35,
+    "audience": 0.5
+   },
+   "video_id": "UPnSq5x7t4o",
+   "words": [
+    "broke",
+    "during",
+    "fantastic",
+    "freezes",
+    "friday",
+    "killed",
+    "lmao",
+    "malone",
+    "music",
+    "playing",
+    "post"
+   ]
+  },
+  "FTxJPQ6OehI@50": {
+   "title": "Jynxzi Gets Disappointed By Hi-Vise \ud83d\ude2d\ud83d\udc80",
+   "source": "jynxzi",
+   "post_utc": "2026-12-12 09:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "crop43",
+    "test": "layout"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.73,
+    "live": 0.55,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -4145,9 +4228,14 @@
  },
  "own_results": [
   {
+   "title": "xQc Calls Out GTA 6 30fps Haters \ud83d\udc80",
+   "views": 0,
+   "lift": 0.0
+  },
+  {
    "title": "Speed Spots His Favorite Uncle In Shanghai \ud83d\ude2d",
-   "views": 28,
-   "lift": 9.33
+   "views": 32,
+   "lift": 10.67
   },
   {
    "title": "Jynxzi Catches Fan Trying To Enter His Hotel Room \ud83d\ude2d",
@@ -4288,11 +4376,6 @@
    "title": "Jynxzi Didn't See This Coming At Biggest Announcement Ever \ud83d\ude31",
    "views": 22,
    "lift": 7.33
-  },
-  {
-   "title": "Kai Cenat Didn't See This Coming \ud83d\ude31",
-   "views": 0,
-   "lift": 0.0
   }
  ],
  "tiktok": {
@@ -4310,75 +4393,6 @@
   }
  },
  "chat_spikes": {
-  "qSyo5d-dVzA": [],
-  "H-4PyJlhI9g": [
-   {
-    "t": 24214,
-    "ratio": 4.0,
-    "msgs": 194,
-    "sample": []
-   },
-   {
-    "t": 7929,
-    "ratio": 4.0,
-    "msgs": 249,
-    "sample": [
-     "Lmaoo ",
-     "Lmao ",
-     "wtf",
-     "BRO YOU PLAYING THIS LIKE FORTNITE!!!!",
-     "Bro"
-    ]
-   },
-   {
-    "t": 11984,
-    "ratio": 4.0,
-    "msgs": 87,
-    "sample": [
-     "Ayoo ",
-     "bro i just came",
-     "W",
-     "Yo ",
-     "yoooooo"
-    ]
-   },
-   {
-    "t": 5759,
-    "ratio": 3.7,
-    "msgs": 94,
-    "sample": [
-     "A yo",
-     "w",
-     "holy GOONER",
-     "bro wtf",
-     "Ww"
-    ]
-   },
-   {
-    "t": 9684,
-    "ratio": 3.7,
-    "msgs": 138,
-    "sample": [
-     "lmao",
-     "Dude wtf",
-     "lmaoo",
-     "Bro just went flying",
-     "LMAO"
-    ]
-   },
-   {
-    "t": 2264,
-    "ratio": 3.7,
-    "msgs": 71,
-    "sample": [
-     "W",
-     "W",
-     "W",
-     "Ww",
-     "W"
-    ]
-   }
-  ],
   "VZqAPdUvqnQ": [],
   "hwSg39yIBGU": [],
   "OIeLbmyraRQ": [],
@@ -5471,6 +5485,93 @@
     "ratio": 4.1,
     "msgs": 35,
     "sample": []
+   }
+  ],
+  "MAkZ9PbEpWI": [
+   {
+    "t": 339,
+    "ratio": 2.9,
+    "msgs": 367,
+    "sample": [
+     "W",
+     "YOO 1ST",
+     "W",
+     "w",
+     "W"
+    ]
+   }
+  ],
+  "FTxJPQ6OehI": [
+   {
+    "t": 1509,
+    "ratio": 9.3,
+    "msgs": 92,
+    "sample": [
+     "l",
+     "L",
+     "L hivise ",
+     "L fr ",
+     "L"
+    ]
+   },
+   {
+    "t": 13699,
+    "ratio": 8.7,
+    "msgs": 60,
+    "sample": [
+     "L LAG",
+     "LMAO",
+     "Bro killed his stream with post Malone ",
+     "Bro said mute jammer xD",
+     "Bro getting ddosed "
+    ]
+   },
+   {
+    "t": 6274,
+    "ratio": 7.6,
+    "msgs": 59,
+    "sample": [
+     "w",
+     "BROOOO PLEASE",
+     "W actually a win against someone higher",
+     "yo do you remember anything on 2011"
+    ]
+   },
+   {
+    "t": 11814,
+    "ratio": 5.1,
+    "msgs": 23,
+    "sample": [
+     "yooooo",
+     "W JYNXZI",
+     "BRO WHY YOU SORRY HE IS JUST ACTING LIKE HE TUFF OR SMTH",
+     "L people ",
+     "L GROWN AS MAN"
+    ]
+   },
+   {
+    "t": 2839,
+    "ratio": 4.4,
+    "msgs": 33,
+    "sample": [
+     "l vale",
+     "L VAPE",
+     "l HASISH",
+     "l weed ",
+     "w coke"
+    ]
+   },
+   {
+    "t": 12384,
+    "ratio": 4.1,
+    "msgs": 13,
+    "sample": [
+     "W JYNXZI",
+     "w seed",
+     "L",
+     "W junko and w kid",
+     "w"
+    ]
    }
   ]
  },

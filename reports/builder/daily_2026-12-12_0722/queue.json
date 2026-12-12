@@ -1,0 +1,347 @@
+[
+ {
+  "id": 1,
+  "source": "ishowspeed",
+  "creator": "IShowSpeed",
+  "platform": "youtube",
+  "video_id": "MAkZ9PbEpWI",
+  "video_title": "irl stream in China 🇨🇳 GUANGZHOU (English Subtitles)",
+  "url": "https://www.youtube.com/watch?v=MAkZ9PbEpWI&t=339s",
+  "moment": "5:39",
+  "start": 333,
+  "end": 363,
+  "rank": 31.57,
+  "signal": "chat went 2.9x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "W",
+   "YOO 1ST",
+   "W"
+  ],
+  "stream_age_h": 22.7,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 0.86,
+   "study": 1.0,
+   "analytics": 0.78,
+   "live": 0.46,
+   "script": 0.65,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.86,
+    "why": "Speed clips pull 2,158,384 views/hour this week, up 31% since the last scan; matches what's viral now: china"
+   },
+   "study": {
+    "score": 1.0,
+    "why": "8 of the top channels' breakout Shorts are Speed clips; Speed is in 105 of their recent titles"
+   },
+   "analytics": {
+    "score": 0.78,
+    "why": "Speed clips spread 1.1x our typical clip; chat spike moments do 1.4x; no clear premise, may be visual-only; news people search for (guest English Subtitles), like our only 50+ view Short; stream is 23h old"
+   },
+   "live": {
+    "score": 0.46,
+    "why": "chat went 2.9x"
+   },
+   "script": {
+    "score": 0.65,
+    "why": "draft title: \"Speed At China Guangzhou (english Subtitles) 🔥\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-12T07:22:12Z",
+  "council_why": "IShowSpeed's clips are highly trending and have a strong chat response, making them a top choice.",
+  "post_utc": "2026-12-12 13:00",
+  "post_local": "Sat 08:00 AM ET",
+  "title": "Speed Celebrates First Big Win in Guangzhou 😭🏆",
+  "hook": "HE ACTUALLY PULLED IT OFF",
+  "context": "Speed IRL stream in Guangzhou, China",
+  "take": "Nobody thought he was taking home a victory here, but Speed managed to turn Guangzhou completely upside down.",
+  "summary": "Speed secures a massive win during his IRL stream in Guangzhou, China, shouting out Shaoxin to celebrate.",
+  "tiktok_caption": "Speed celebrates his unexpected win in Guangzhou China",
+  "hashtags": [
+   "#ishowspeed",
+   "#shorts",
+   "#funny"
+  ],
+  "tags": [
+   "ishowspeed",
+   "speed",
+   "ishowspeed china",
+   "speed china stream",
+   "guangzhou",
+   "irl stream",
+   "speed funny moments",
+   "shaoxin",
+   "speed in china"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Speed secures a massive win during his IRL stream in Guangzhou, China, shouting out Shaoxin to celebrate.\n\nFull stream by IShowSpeed: https://www.youtube.com/watch?v=MAkZ9PbEpWI&t=339s\nGo support IShowSpeed, all credit to them.\n\n#ishowspeed #shorts #funny #speed",
+  "key": "MAkZ9PbEpWI@11",
+  "permission": "fan clipping is widespread and tolerated; no official paid program found (Oct 2026)",
+  "payoff": "He came all the way across the world just to secure the most chaotic win of his life.",
+  "aside": "He barely learned the phrase five minutes earlier.",
+  "aside_after": "Shaoxin, Shaoxin!",
+  "script_source": "transcript",
+  "upload_tags": [
+   "ishowspeed",
+   "speed",
+   "ishowspeed china",
+   "speed china stream",
+   "guangzhou",
+   "irl stream",
+   "speed funny moments",
+   "shaoxin",
+   "speed in china",
+   "shorts"
+  ],
+  "held": "copyright: only 24% of the clip is speech (likely music or noise, and nothing to react to)"
+ },
+ {
+  "id": 2,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "FTxJPQ6OehI",
+  "video_title": "FANTASTIC FRIDAY STREAM",
+  "url": "https://www.youtube.com/watch?v=FTxJPQ6OehI&t=13699s",
+  "moment": "3:48:19",
+  "start": 13693,
+  "end": 13723,
+  "rank": 79.27,
+  "signal": "chat went 8.7x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "L LAG",
+   "LMAO",
+   "Bro killed his stream with post Malone "
+  ],
+  "stream_age_h": 5.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.35,
+   "layout": "face34",
+   "test": "gap"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.98,
+   "live": 0.55,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Jynxzi clips pull 71,969 views/hour this week, up 143938% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.98,
+    "why": "Jynxzi clips spread 1.6x our typical clip; chat spike moments do 1.4x; no clear premise, may be visual-only; news people search for (guest FANTASTIC FRIDAY), like our only 50+ view Short; stream is 6h old (fresh)"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 8.7x"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Jynxzi At Fantastic Friday 😭\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-12T07:22:12Z",
+  "council_why": "Jynxzi's clips have a high chat spike and a strong view spread, indicating potential for high engagement.",
+  "post_utc": "2026-12-12 17:00",
+  "post_local": "Sat 12:00 PM ET",
+  "title": "Jynxzi Freezes Stream Playing Post Malone 😭💀",
+  "hook": "THE MUSIC BROKE HIS PC",
+  "context": "Jynxzi during his Fantastic Friday stream",
+  "take": "Hitting play on high-bitrate audio during a live broadcast was clearly a mistake his setup could not handle.",
+  "summary": "Jynxzi tries queuing up Post Malone during his Fantastic Friday stream and immediately wrecks his stream connection. Watch the lag spike freeze everything mid-broadcast.",
+  "tiktok_caption": "Jynxzi instantly breaking his stream with Post Malone audio",
+  "hashtags": [
+   "#jynxzi",
+   "#jynxzifunnymoments",
+   "#shorts"
+  ],
+  "tags": [
+   "Jynxzi",
+   "Jynxzi funny moments",
+   "Jynxzi clips",
+   "Post Malone",
+   "stream lag",
+   "Fantastic Friday",
+   "Jynxzi stream",
+   "Twitch clips"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Jynxzi tries queuing up Post Malone during his Fantastic Friday stream and immediately wrecks his stream connection. Watch the lag spike freeze everything mid-broadcast.\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=FTxJPQ6OehI&t=13699s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #jynxzifunnymoments #shorts",
+  "key": "FTxJPQ6OehI@456",
+  "permission": "fan clipping tolerated; check for a Whop campaign",
+  "payoff": "Blaming the game lag is easy, but blasting Post Malone at max volume was the real culprit behind that freeze.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "Jynxzi",
+   "Jynxzi funny moments",
+   "Jynxzi clips",
+   "Post Malone",
+   "stream lag",
+   "Fantastic Friday",
+   "Jynxzi stream",
+   "Twitch clips",
+   "jynxzi",
+   "shorts"
+  ],
+  "youtube_id": "UPnSq5x7t4o"
+ },
+ {
+  "id": 3,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "FTxJPQ6OehI",
+  "video_title": "FANTASTIC FRIDAY STREAM",
+  "url": "https://www.youtube.com/watch?v=FTxJPQ6OehI&t=1509s",
+  "moment": "25:09",
+  "start": 1503,
+  "end": 1533,
+  "rank": 58.12,
+  "signal": "chat went 9.3x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "l",
+   "L",
+   "L hivise "
+  ],
+  "stream_age_h": 5.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "crop43",
+   "test": "layout"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.73,
+   "live": 0.55,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Jynxzi clips pull 71,969 views/hour this week, up 143938% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.73,
+    "why": "Jynxzi clips spread 1.6x our typical clip; chat spike moments do 1.4x; no clear premise, may be visual-only; stream is 6h old (fresh)"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 9.3x"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Jynxzi At Fantastic Friday 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-12T07:22:12Z",
+  "council_why": "Jynxzi's clips have a high chat spike and a strong view spread, indicating potential for high engagement, and this clip is from a fresh stream.",
+  "post_utc": "2026-12-12 09:00",
+  "post_local": "Sat 04:00 AM ET",
+  "title": "Jynxzi Gets Disappointed By Hi-Vise 😭💀",
+  "hook": "WORST CALLOUT OF THE MATCH",
+  "context": "Jynxzi early in his Fantastic Friday stream",
+  "take": "Relying on random teammate calls twenty minutes into ranked is a guaranteed recipe for immediate heartbreak.",
+  "summary": "Jynxzi runs into trouble twenty minutes into his Fantastic Friday broadcast thanks to an unfortunate play from Hi-Vise. Chat immediately responds with an endless wall of Ls.",
+  "tiktok_caption": "Jynxzi trusting Hi-Vise during ranked gameplay",
+  "hashtags": [
+   "#jynxzi",
+   "#jynxzifunnymoments",
+   "#shorts"
+  ],
+  "tags": [
+   "Jynxzi",
+   "Jynxzi funny moments",
+   "Jynxzi clips",
+   "HiVise",
+   "Rainbow Six Siege",
+   "Fantastic Friday",
+   "Jynxzi ranked",
+   "Twitch highlights"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Jynxzi runs into trouble twenty minutes into his Fantastic Friday broadcast thanks to an unfortunate play from Hi-Vise. Chat immediately responds with an endless wall of Ls.\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=FTxJPQ6OehI&t=1509s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #jynxzifunnymoments #shorts",
+  "key": "FTxJPQ6OehI@50",
+  "permission": "fan clipping tolerated; check for a Whop campaign",
+  "payoff": "Chat flooded the screen with Ls because trusting Hi-Vise was doomed from the second the callout was made.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "Jynxzi",
+   "Jynxzi funny moments",
+   "Jynxzi clips",
+   "HiVise",
+   "Rainbow Six Siege",
+   "Fantastic Friday",
+   "Jynxzi ranked",
+   "Twitch highlights",
+   "jynxzi",
+   "shorts"
+  ]
+ }
+]
