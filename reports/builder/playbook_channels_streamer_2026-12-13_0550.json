@@ -1,0 +1,345 @@
+{
+ "study_run": "channels_streamer_2026-12-13_0550",
+ "median_seconds": 27,
+ "length": [
+  {
+   "bucket": "0-15s",
+   "videos": 58,
+   "channels": 5,
+   "median_views": 242675,
+   "median_lift": 0.95
+  },
+  {
+   "bucket": "15-30s",
+   "videos": 229,
+   "channels": 9,
+   "median_views": 424871,
+   "median_lift": 1.01
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 109,
+   "channels": 8,
+   "median_views": 301802,
+   "median_lift": 0.85
+  },
+  {
+   "bucket": "45-60s",
+   "videos": 53,
+   "channels": 3,
+   "median_views": 1973661,
+   "median_lift": 1.3
+  },
+  {
+   "bucket": "3min+",
+   "videos": 48,
+   "channels": 1,
+   "median_views": 2605071,
+   "median_lift": 1.0
+  }
+ ],
+ "cadence_median": 1.0899999999999999,
+ "cadence_p75": 1.36,
+ "top_hours": [
+  [
+   5,
+   3.957176314942611
+  ],
+  [
+   22,
+   1.513642856240387
+  ],
+  [
+   14,
+   1.3149851441340341
+  ],
+  [
+   16,
+   1.149838930870151
+  ]
+ ],
+ "hashtags": [
+  [
+   "#ishowspeed",
+   403
+  ],
+  [
+   "#edit",
+   384
+  ],
+  [
+   "#kaicenat",
+   148
+  ],
+  [
+   "#shorts",
+   133
+  ],
+  [
+   "#funny",
+   125
+  ],
+  [
+   "#rakai",
+   90
+  ],
+  [
+   "#wholesome",
+   81
+  ],
+  [
+   "#ray",
+   61
+  ],
+  [
+   "#speed",
+   52
+  ],
+  [
+   "#ishowspeedshorts",
+   50
+  ],
+  [
+   "#speedyp",
+   50
+  ],
+  [
+   "#ishowspeedwannabe",
+   50
+  ]
+ ],
+ "hooks": [
+  [
+   "kai cenat was",
+   2
+  ],
+  [
+   "they laughed at",
+   2
+  ],
+  [
+   "bro actually risked",
+   2
+  ]
+ ],
+ "title_chars": 51,
+ "title_cmp": {
+  "emoji": [
+   1.0,
+   0.99
+  ],
+  "question": [
+   0.03,
+   0.06
+  ],
+  "exclaim": [
+   0.14,
+   0.14
+  ],
+  "number": [
+   0.09,
+   0.07
+  ],
+  "quote": [
+   0.02,
+   0.03
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.0
+  ]
+ },
+ "sources": [
+  [
+   "ishowspeed",
+   205
+  ],
+  [
+   "wholesome",
+   70
+  ],
+  [
+   "kai cenat",
+   52
+  ],
+  [
+   "rakai",
+   49
+  ],
+  [
+   "tota",
+   33
+  ],
+  [
+   "gta 6",
+   20
+  ],
+  [
+   "ronaldo",
+   12
+  ],
+  [
+   "reece",
+   8
+  ],
+  [
+   "agent00",
+   6
+  ],
+  [
+   "jamal",
+   6
+  ],
+  [
+   "messi",
+   6
+  ],
+  [
+   "pudgie",
+   5
+  ],
+  [
+   "speed wholesome",
+   5
+  ],
+  [
+   "backflip",
+   5
+  ],
+  [
+   "reggie",
+   4
+  ]
+ ],
+ "winners": [
+  {
+   "title": "Amy X Speed Most Lovely Moment \u2764\ufe0f #ishowspeed #amy #wholesome",
+   "views": 29475224,
+   "lift": 423.1,
+   "seconds": 54,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Speed Made Sure His Fan Got His Phone Back \u2764\ufe0f#ishowspeed #edit",
+   "views": 24288502,
+   "lift": 264.7,
+   "seconds": 30,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Speed Leaked KSI's Number \ud83d\ude02 #ishowspeed #ksi #kaicenat",
+   "views": 18226719,
+   "lift": 261.6,
+   "seconds": 47,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Kai Cenat\u2019s Cameraman Has WAY Too Much Aura \ud83d\ude2d\ud83d\udc80",
+   "views": 18695427,
+   "lift": 191.2,
+   "seconds": 10,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Bro Is Multitalented \ud83d\udd25 #ishowspeed #edit #backflip",
+   "views": 11999905,
+   "lift": 172.3,
+   "seconds": 42,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Speed's GTA 6 Giveaway Lovely Moment \u2764\ufe0f #ishowspeed #wholesome #edit",
+   "views": 9744079,
+   "lift": 139.9,
+   "seconds": 55,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Druski DESTROYED Kevin Hart\u2019s $600,000 Chair \ud83d\udc80",
+   "views": 11660676,
+   "lift": 119.2,
+   "seconds": 13,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Speed Loves Korean \u2764\ufe0f #ishowspeed #edit",
+   "views": 7476091,
+   "lift": 107.3,
+   "seconds": 30,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "His DAD Raised Him Right \u2764\ufe0f #ishowspeed #edit",
+   "views": 6992927,
+   "lift": 100.4,
+   "seconds": 57,
+   "channel": "Twitch Clipe"
+  },
+  {
+   "title": "Speed can speak their language \u2764\ufe0f\u2764\ufe0f#ishowspeed #edit #wholesome",
+   "views": 10817165,
+   "lift": 84.7,
+   "seconds": 17,
+   "channel": "Jiro"
+  },
+  {
+   "title": "Speed Lost His Shoes But His Fan Did Something Amazing \u2764\ufe0f#ishowspeed #edit",
+   "views": 7142653,
+   "lift": 77.8,
+   "seconds": 32,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Agent00 Is ALREADY Using Cheat Codes In GTA 6! \ud83d\ude2d\ud83d\udc80",
+   "views": 7227344,
+   "lift": 73.9,
+   "seconds": 9,
+   "channel": "ClipMadeHim"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "speed zone 313",
+   "age_months": 5.0,
+   "median_views": 91757,
+   "views_30d": 64535219,
+   "uploads_per_day": 1.36
+  },
+  {
+   "name": "Storm Origin ",
+   "age_months": 2.9,
+   "median_views": 50515,
+   "views_30d": 37746262,
+   "uploads_per_day": 0.69
+  },
+  {
+   "name": "Nexxo Recaps",
+   "age_months": 11.1,
+   "median_views": 2842708,
+   "views_30d": 33538919,
+   "uploads_per_day": 0.68
+  },
+  {
+   "name": "Clip Volume",
+   "age_months": 4.1,
+   "median_views": 2786,
+   "views_30d": 17054139,
+   "uploads_per_day": 0.52
+  },
+  {
+   "name": "Speedclips",
+   "age_months": 0.7,
+   "median_views": 2335,
+   "views_30d": 13430042,
+   "uploads_per_day": 1.21
+  },
+  {
+   "name": "aztrooshorts",
+   "age_months": 10.9,
+   "median_views": 59783,
+   "views_30d": 10784660,
+   "uploads_per_day": 0.66
+  }
+ ],
+ "benchmark_median_views": 35620
+}

@@ -2,22 +2,22 @@
  "source_weight": {
   "jynxzi": 2.99,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.9,
+  "ishowspeed": 0.94,
   "stableronaldo": 0.51,
   "caseoh": 2.99,
-  "xqc": 1.18,
-  "lacy": 2.78
+  "xqc": 0.83,
+  "lacy": 2.87
  },
  "slot_weight": {
-  "2": 0.68,
+  "2": 0.67,
   "21": 2.42,
-  "8": 0.37,
+  "8": 0.36,
   "4": 0.34,
-  "22": 1.22,
+  "22": 1.53,
   "17": 2.99,
-  "6": 2.87,
+  "6": 2.92,
   "1": 0.31,
-  "5": 1.02,
+  "5": 1.01,
   "13": 2.99
  },
  "used_moments": [
@@ -221,7 +221,10 @@
   "2954414925@394",
   "MAkZ9PbEpWI@11",
   "FTxJPQ6OehI@456",
-  "FTxJPQ6OehI@50"
+  "FTxJPQ6OehI@50",
+  "2955993435@441",
+  "2955323009@172",
+  "lcssrhC9Kas@357"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -4043,6 +4046,83 @@
     "script": 0.35,
     "audience": 0.5
    }
+  },
+  "2955993435@441": {
+   "title": "Peanut Defends His Joke Setup Mid Stream \ud83d\ude2d",
+   "source": "theburntpeanut",
+   "post_utc": "2026-12-13 13:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.7,
+    "live": 0.1,
+    "script": 0.35,
+    "audience": 0.5
+   },
+   "video_id": "vSR1PzhLFFE",
+   "words": [
+    "breaks",
+    "defends",
+    "doubled",
+    "down",
+    "hitler's",
+    "joke",
+    "setup",
+    "timing"
+   ]
+  },
+  "2955323009@172": {
+   "title": "CaseOh Loses His Composure Over A Midnight Snack \ud83d\ude2d",
+   "source": "caseoh",
+   "post_utc": "2026-12-13 06:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "slow",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "beat"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.54,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "lcssrhC9Kas@357": {
+   "title": "Jynxzi Spots A Bizarre Mute Jammer In Solo Q \ud83d\ude2d",
+   "source": "jynxzi",
+   "post_utc": "2026-12-13 16:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 2,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "caption_words"
+   },
+   "council": {
+    "trend": 0.0,
+    "study": 0.25,
+    "analytics": 0.74,
+    "live": 0.55,
+    "script": 0.65,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -4228,6 +4308,11 @@
  },
  "own_results": [
   {
+   "title": "CaseOh Spots The Creature Moving Mid Game \ud83d\ude2d",
+   "views": 20,
+   "lift": 6.67
+  },
+  {
    "title": "xQc Calls Out GTA 6 30fps Haters \ud83d\udc80",
    "views": 0,
    "lift": 0.0
@@ -4244,8 +4329,8 @@
   },
   {
    "title": "CaseOh Defends Josh Getting Snapped Up \ud83d\ude2d",
-   "views": 8,
-   "lift": 2.67
+   "views": 9,
+   "lift": 3.0
   },
   {
    "title": "Jynxzi Shows Hoodie Aura \ud83d\ude02",
@@ -4371,11 +4456,6 @@
    "title": "Kai Cenat Goes Crazy \ud83d\udd25",
    "views": 0,
    "lift": 0.0
-  },
-  {
-   "title": "Jynxzi Didn't See This Coming At Biggest Announcement Ever \ud83d\ude31",
-   "views": 22,
-   "lift": 7.33
   }
  ],
  "tiktok": {
@@ -4393,8 +4473,6 @@
   }
  },
  "chat_spikes": {
-  "VZqAPdUvqnQ": [],
-  "hwSg39yIBGU": [],
   "OIeLbmyraRQ": [],
   "yX4DH_msPkI": [
    {
@@ -5571,6 +5649,62 @@
      "L",
      "W junko and w kid",
      "w"
+    ]
+   }
+  ],
+  "lKowgSsx8PY": [],
+  "lcssrhC9Kas": [
+   {
+    "t": 10719,
+    "ratio": 4.8,
+    "msgs": 36,
+    "sample": [
+     "men wtf",
+     "mute jammer w hivise"
+    ]
+   },
+   {
+    "t": 7554,
+    "ratio": 4.5,
+    "msgs": 36,
+    "sample": [
+     "holy fuck",
+     "holy busn",
+     "nahhhhhhh unlucky",
+     "LMAO",
+     "HOLY SELL"
+    ]
+   },
+   {
+    "t": 1034,
+    "ratio": 4.3,
+    "msgs": 26,
+    "sample": [
+     "jynxzi ima go bald like yo",
+     "What?",
+     "bro is the easiest ragebaited streamer on earth"
+    ]
+   },
+   {
+    "t": 14284,
+    "ratio": 4.2,
+    "msgs": 29,
+    "sample": [
+     "L",
+     "I join stream and he ends it lmao",
+     "L",
+     "L",
+     "wtf :rolling_on_the_floor_laughing:"
+    ]
+   },
+   {
+    "t": 11414,
+    "ratio": 4.0,
+    "msgs": 34,
+    "sample": [
+     "guys I need answers browns stuff keeps pulling out of my as I don't know what It is",
+     "what r u playing",
+     "w boggles"
     ]
    }
   ]

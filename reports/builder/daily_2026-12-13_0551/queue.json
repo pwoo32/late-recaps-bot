@@ -1,0 +1,339 @@
+[
+ {
+  "id": 1,
+  "source": "theburntpeanut",
+  "creator": "TheBurntPeanut",
+  "platform": "twitch",
+  "video_id": "2955993435",
+  "video_title": "Hitler's Son",
+  "url": "https://www.twitch.tv/videos/2955993435?t=3h40m42s",
+  "moment": "3:40:42",
+  "start": 13236,
+  "end": 13266,
+  "rank": 17.22,
+  "signal": "Twitch clip, 215 views (8/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Hitler's Son"
+  ],
+  "stream_age_h": 28.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.7,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Peanut clips pull 777 views/hour this week, up 1554% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Peanut"
+   },
+   "analytics": {
+    "score": 0.7,
+    "why": "Peanut clips spread 1.1x our typical clip; no clear premise, may be visual-only; news people search for (guest Hitler's Son), like our only 50+ view Short; stream is 28h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 8/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Peanut At Hitler's Son 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-13T05:51:03Z",
+  "council_why": "TheBurntPeanut's clips are showing a significant increase in views, and the 'Hitler's Son' clip has a clear premise and a strong chat spike, making it highly likely to perform well.",
+  "post_utc": "2026-12-13 13:00",
+  "post_local": "Sun 08:00 AM ET",
+  "title": "Peanut Defends His Joke Setup Mid Stream 😭",
+  "hook": "HE DOUBLED DOWN ON IT",
+  "context": "Peanut breaks down his joke timing mid stream",
+  "take": "Defending an awful setup never works, but watching him try to salvage the connection makes it ten times worse.",
+  "summary": "Peanut tries to justify his comedic timing and explain the connection between two jokes during his livestream.",
+  "tiktok_caption": "Peanut really tried to give a full defense for his joke setup",
+  "hashtags": [
+   "#shorts",
+   "#funny",
+   "#edit"
+  ],
+  "tags": [
+   "theburntpeanut",
+   "peanut",
+   "burnt peanut",
+   "twitch",
+   "streamer",
+   "clips",
+   "funny stream moments",
+   "hitlers son"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Peanut tries to justify his comedic timing and explain the connection between two jokes during his livestream.\n\nFull stream by TheBurntPeanut: https://www.twitch.tv/videos/2955993435?t=3h40m42s\nGo support TheBurntPeanut, all credit to them.\n\n#shorts #funny #edit #theburntpeanut #burntpeanut",
+  "key": "2955993435@441",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Trying to explain away bad comedy timing always ends up sounding like a full courtroom defense.",
+  "aside": "He knew immediately the punchline crashed and burned.",
+  "aside_after": "I'm bringing in two drills",
+  "script_source": "transcript",
+  "upload_tags": [
+   "theburntpeanut",
+   "peanut",
+   "burnt peanut",
+   "twitch",
+   "streamer",
+   "clips",
+   "funny stream moments",
+   "hitlers son",
+   "the burnt peanut",
+   "shorts"
+  ],
+  "youtube_id": "vSR1PzhLFFE"
+ },
+ {
+  "id": 2,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2955323009",
+  "video_title": "slobbering",
+  "url": "https://www.twitch.tv/videos/2955323009?t=1h26m18s",
+  "moment": "1:26:18",
+  "start": 5172,
+  "end": 5202,
+  "rank": 42.45,
+  "signal": "Twitch clip, 7,877 views (202/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "slobbering"
+  ],
+  "stream_age_h": 39.0,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "beat"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.54,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "CaseOh clips pull 3,206 views/hour this week, up 6413% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.54,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; stream is 39h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 202/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At Slobbering 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-13T05:51:03Z",
+  "council_why": "CaseOh's clips are also showing a strong increase in views, and 'Slobbering' has a clear visual premise, which could attract a wide audience.",
+  "post_utc": "2026-12-13 06:00",
+  "post_local": "Sun 01:00 AM ET",
+  "title": "CaseOh Loses His Composure Over A Midnight Snack 😭",
+  "hook": "HE CANNOT CONTROL HIS APPETITE",
+  "context": "CaseOh mid stream late at night",
+  "take": "Nobody gets this genuinely emotional over a quick meal unless they have been fasting all afternoon.",
+  "summary": "CaseOh completely loses his composure while eating on stream. Watch his reaction during the late night broadcast.",
+  "tiktok_caption": "CaseOh simply cannot resist the late night food craving",
+  "hashtags": [
+   "#caseoh",
+   "#caseohgames",
+   "#funny"
+  ],
+  "tags": [
+   "caseoh",
+   "caseoh clips",
+   "caseoh funny moments",
+   "caseoh stream",
+   "caseoh eating",
+   "twitch clips",
+   "caseoh rage",
+   "caseoh moments"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "CaseOh completely loses his composure while eating on stream. Watch his reaction during the late night broadcast.\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2955323009?t=1h26m18s\nGo support CaseOh, all credit to them.\n\n#caseoh #caseohgames #funny #shorts",
+  "key": "2955323009@172",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "That is the sound of a man completely taken over by pure gluttony.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "caseoh",
+   "caseoh clips",
+   "caseoh funny moments",
+   "caseoh stream",
+   "caseoh eating",
+   "twitch clips",
+   "caseoh rage",
+   "caseoh moments",
+   "case oh",
+   "shorts"
+  ]
+ },
+ {
+  "id": 3,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "lcssrhC9Kas",
+  "video_title": "SOLO Q TO DIAMOND",
+  "url": "https://www.youtube.com/watch?v=lcssrhC9Kas&t=10719s",
+  "moment": "2:58:39",
+  "start": 10713,
+  "end": 10743,
+  "rank": 16.03,
+  "signal": "chat went 4.8x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "men wtf",
+   "mute jammer w hivise"
+  ],
+  "stream_age_h": 4.3,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 0.0,
+   "study": 0.25,
+   "analytics": 0.74,
+   "live": 0.55,
+   "script": 0.65,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.0,
+    "why": "Jynxzi clips pull 1,560 views/hour this week, down 98% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.74,
+    "why": "Jynxzi clips spread 1.7x our typical clip; chat spike moments do 1.4x; no clear premise, may be visual-only; stream is 4h old (fresh)"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 4.8x"
+   },
+   "script": {
+    "score": 0.65,
+    "why": "draft title: \"Jynxzi At Solo Q TO Diamond 😱\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-13T05:51:03Z",
+  "council_why": "Jynxzi's 'SOLO Q TO DIAMOND' clip has a clear spoken premise and a chat spike, which could drive engagement and views, despite the trend researcher's caution.",
+  "post_utc": "2026-12-13 16:00",
+  "post_local": "Sun 11:00 AM ET",
+  "title": "Jynxzi Spots A Bizarre Mute Jammer In Solo Q 😭",
+  "hook": "WORST MUTE JAMMER IN RANKED HISTORY",
+  "context": "Jynxzi solo queue ranked match",
+  "take": "One botched utility placement can ruin an entire diamond rank push before the round even starts.",
+  "summary": "Jynxzi spots an awful Mute jammer setup during his solo queue ranked game in Rainbow Six Siege. His reaction to the team defense.",
+  "tiktok_caption": "Jynxzi discovering the worst Mute setup in his solo q match",
+  "hashtags": [
+   "#jynxzi",
+   "#r6siege",
+   "#shorts"
+  ],
+  "tags": [
+   "jynxzi",
+   "jynxzi clips",
+   "jynxzi r6",
+   "rainbow six siege",
+   "jynxzi funny moments",
+   "r6 solo q",
+   "mute jammer",
+   "jynxzi ranked"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Jynxzi spots an awful Mute jammer setup during his solo queue ranked game in Rainbow Six Siege. His reaction to the team defense.\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=lcssrhC9Kas&t=10719s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #r6siege #shorts",
+  "key": "lcssrhC9Kas@357",
+  "permission": "fan clipping tolerated; check for a Whop campaign",
+  "payoff": "Throwing down a jammer directly on site debris guarantees nobody hits champ this season.",
+  "aside": "This single mistake completely blew open their entire site hold.",
+  "aside_after": "Bomb compromised plan",
+  "script_source": "captions",
+  "upload_tags": [
+   "jynxzi",
+   "jynxzi clips",
+   "jynxzi r6",
+   "rainbow six siege",
+   "jynxzi funny moments",
+   "r6 solo q",
+   "mute jammer",
+   "jynxzi ranked",
+   "shorts"
+  ]
+ }
+]

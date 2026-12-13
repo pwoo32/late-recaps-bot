@@ -1,0 +1,252 @@
+[
+ {
+  "id": 1,
+  "source": "theburntpeanut",
+  "creator": "TheBurntPeanut",
+  "platform": "twitch",
+  "video_id": "2955993435",
+  "video_title": "Hitler's Son",
+  "url": "https://www.twitch.tv/videos/2955993435?t=3h40m42s",
+  "moment": "3:40:42",
+  "start": 13236,
+  "end": 13266,
+  "rank": 17.22,
+  "signal": "Twitch clip, 215 views (8/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Hitler's Son"
+  ],
+  "stream_age_h": 28.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.7,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Peanut clips pull 777 views/hour this week, up 1554% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Peanut"
+   },
+   "analytics": {
+    "score": 0.7,
+    "why": "Peanut clips spread 1.1x our typical clip; no clear premise, may be visual-only; news people search for (guest Hitler's Son), like our only 50+ view Short; stream is 28h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 8/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Peanut At Hitler's Son 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-13T05:51:03Z",
+  "council_why": "TheBurntPeanut's clips are showing a significant increase in views, and the 'Hitler's Son' clip has a clear premise and a strong chat spike, making it highly likely to perform well.",
+  "post_utc": "2026-12-13 13:00",
+  "post_local": "Sun 08:00 AM ET",
+  "title": "Peanut Hitler's Son 🤯",
+  "hook": "HITLER'S SON",
+  "context": "TheBurntPeanut live, Hitler's Son",
+  "take": "Peanut really thought this was a good idea.",
+  "summary": "TheBurntPeanut live: Hitler's Son",
+  "tiktok_caption": "Peanut in Hitler's Son.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "TheBurntPeanut live, Hitler's Son\n\nFull stream by TheBurntPeanut: https://www.twitch.tv/videos/2955993435?t=3h40m42s\nGo support TheBurntPeanut, all credit to them.\n\n#theburntpeanut #burntpeanut #ishowspeed #edit #kaicenat #shorts",
+  "key": "2955993435@441",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 2,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2955323009",
+  "video_title": "slobbering",
+  "url": "https://www.twitch.tv/videos/2955323009?t=1h26m18s",
+  "moment": "1:26:18",
+  "start": 5172,
+  "end": 5202,
+  "rank": 42.45,
+  "signal": "Twitch clip, 7,877 views (202/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "slobbering"
+  ],
+  "stream_age_h": 39.0,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "beat"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.54,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "CaseOh clips pull 3,206 views/hour this week, up 6413% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.54,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; stream is 39h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 202/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At Slobbering 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-13T05:51:03Z",
+  "council_why": "CaseOh's clips are also showing a strong increase in views, and 'Slobbering' has a clear visual premise, which could attract a wide audience.",
+  "post_utc": "2026-12-13 06:00",
+  "post_local": "Sun 01:00 AM ET",
+  "title": "CaseOh slobbering 🤯",
+  "hook": "SLOBBERING",
+  "context": "CaseOh live, slobbering",
+  "take": "Nobody in the room saw this coming.",
+  "summary": "CaseOh live: slobbering",
+  "tiktok_caption": "CaseOh in slobbering.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "CaseOh live, slobbering\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2955323009?t=1h26m18s\nGo support CaseOh, all credit to them.\n\n#caseoh #ishowspeed #edit #kaicenat #shorts",
+  "key": "2955323009@172",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 3,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "lcssrhC9Kas",
+  "video_title": "SOLO Q TO DIAMOND",
+  "url": "https://www.youtube.com/watch?v=lcssrhC9Kas&t=10719s",
+  "moment": "2:58:39",
+  "start": 10713,
+  "end": 10743,
+  "rank": 16.03,
+  "signal": "chat went 4.8x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "men wtf",
+   "mute jammer w hivise"
+  ],
+  "stream_age_h": 4.3,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 0.0,
+   "study": 0.25,
+   "analytics": 0.74,
+   "live": 0.55,
+   "script": 0.65,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.0,
+    "why": "Jynxzi clips pull 1,560 views/hour this week, down 98% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.74,
+    "why": "Jynxzi clips spread 1.7x our typical clip; chat spike moments do 1.4x; no clear premise, may be visual-only; stream is 4h old (fresh)"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 4.8x"
+   },
+   "script": {
+    "score": 0.65,
+    "why": "draft title: \"Jynxzi At Solo Q TO Diamond 😱\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-13T05:51:03Z",
+  "council_why": "Jynxzi's 'SOLO Q TO DIAMOND' clip has a clear spoken premise and a chat spike, which could drive engagement and views, despite the trend researcher's caution.",
+  "post_utc": "2026-12-13 16:00",
+  "post_local": "Sun 11:00 AM ET",
+  "title": "Jynxzi men wtf 🤯",
+  "hook": "MEN WTF",
+  "context": "Jynxzi live, SOLO Q TO DIAMOND",
+  "take": "Keep your eyes on Jynxzi right here.",
+  "summary": "Jynxzi live: SOLO Q TO DIAMOND",
+  "tiktok_caption": "Jynxzi in SOLO Q TO DIAMOND.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Jynxzi live, SOLO Q TO DIAMOND\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=lcssrhC9Kas&t=10719s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #ishowspeed #edit #kaicenat #shorts",
+  "key": "lcssrhC9Kas@357",
+  "permission": "fan clipping tolerated; check for a Whop campaign"
+ }
+]
