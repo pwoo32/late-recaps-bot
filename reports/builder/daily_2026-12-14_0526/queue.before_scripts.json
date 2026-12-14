@@ -1,0 +1,251 @@
+[
+ {
+  "id": 1,
+  "source": "lacy",
+  "creator": "Lacy",
+  "platform": "twitch",
+  "video_id": "2958185384",
+  "video_title": "Silky said that someone put their bag in their overhead locker and they took their bag out.",
+  "url": "https://www.twitch.tv/videos/2958185384?t=0h28m29s",
+  "moment": "28:29",
+  "start": 1703,
+  "end": 1733,
+  "rank": 17.25,
+  "signal": "Twitch clip, 1,145 views (298/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Silky said that someone put their bag in their overhead locker and they took their bag out."
+  ],
+  "stream_age_h": 3.8,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.57,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Lacy clips pull 8,451 views/hour this week, up 1610% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Lacy"
+   },
+   "analytics": {
+    "score": 0.57,
+    "why": "Lacy clips spread 1.0x our typical clip; no clear premise, may be visual-only; stream is 4h old (fresh)"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 298/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Lacy At Silky Said That Someone 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-14T05:26:23Z",
+  "council_why": "Lacy's clips are pulling exceptionally high views, up 1610% this week, and her clip from 'Silky said that someone put their bag in their overhead locker and the' has a clear, albeit brief, premise that could grab a scroller's attention.",
+  "post_utc": "2026-12-14 13:00",
+  "post_local": "Mon 08:00 AM ET",
+  "title": "Lacy Silky said that someone put their bag in 🤯",
+  "hook": "SILKY SAID THAT SOMEONE PUT THEIR BAG IN",
+  "context": "Lacy live, Silky said that someone put their bag in their overhead lock",
+  "take": "Nobody in the room saw this coming.",
+  "summary": "Lacy live: Silky said that someone put their bag in their overhead locker and they took their bag out.",
+  "tiktok_caption": "Lacy in Silky said that someone put their bag in their overhead locker and they took their bag out..",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Lacy live, Silky said that someone put their bag in their overhead lock\n\nFull stream by Lacy: https://www.twitch.tv/videos/2958185384?t=0h28m29s\nGo support Lacy, all credit to them.\n\n#lacy #ishowspeed #edit #shorts #kaicenat",
+  "key": "2958185384@56",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 2,
+  "source": "lacy",
+  "creator": "Lacy",
+  "platform": "twitch_clip",
+  "video_id": "PiliableTubularRamenFunRun-74kUxX-R4zpD9Eqg",
+  "video_title": "a",
+  "url": "https://www.twitch.tv/lacy/clip/PiliableTubularRamenFunRun-74kUxX-R4zpD9Eqg",
+  "moment": "0:00",
+  "start": 0,
+  "end": 35,
+  "rank": 29.83,
+  "signal": "Twitch clip, 2,116 views (69/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "a"
+  ],
+  "stream_age_h": 30.6,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.52,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Lacy clips pull 8,451 views/hour this week, up 1610% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Lacy"
+   },
+   "analytics": {
+    "score": 0.52,
+    "why": "Lacy clips spread 1.0x our typical clip; Twitch clip moments do 1.6x; no clear premise, may be visual-only; stream is 31h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 69/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Lacy Is Left Speechless 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-14T05:26:23Z",
+  "council_why": "Lacy's clip from 'a' at 0:00 has the highest trend researcher score and a strong track record of high views, making it a safe bet for high engagement.",
+  "post_utc": "2026-12-14 17:00",
+  "post_local": "Mon 12:00 PM ET",
+  "title": "Lacy a 🤯",
+  "hook": "A",
+  "context": "Lacy live, a",
+  "take": "This is why chat can't stop clipping Lacy.",
+  "summary": "Lacy live: a",
+  "tiktok_caption": "Lacy in a.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Lacy live, a\n\nFull stream by Lacy: https://www.twitch.tv/lacy/clip/PiliableTubularRamenFunRun-74kUxX-R4zpD9Eqg\nGo support Lacy, all credit to them.\n\n#lacy #ishowspeed #edit #shorts #kaicenat",
+  "key": "PiliableTubularRamenFunRun-74kUxX-R4zpD9Eqg@0",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 3,
+  "source": "plaqueboymax",
+  "creator": "PlaqueBoyMax",
+  "platform": "twitch",
+  "video_id": "2954333141",
+  "video_title": "Tari Blocking Max",
+  "url": "https://www.twitch.tv/videos/2954333141?t=0h56m51s",
+  "moment": "56:51",
+  "start": 3405,
+  "end": 3435,
+  "rank": 7.71,
+  "signal": "Twitch clip, 269 views (3/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Tari Blocking Max"
+  ],
+  "stream_age_h": 99.1,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.35,
+   "layout": "face34",
+   "test": "gap"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.57,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Max clips pull 2,795 views/hour this week, up 5590% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Max"
+   },
+   "analytics": {
+    "score": 0.57,
+    "why": "no track record for Max on our channel yet; no clear premise, may be visual-only; news people search for (guest Tari Blocking), like our only 50+ view Short; stream is 99h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 3/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Max At Tari Blocking 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-14T05:26:23Z",
+  "council_why": "PlaqueBoyMax's clip from 'Tari Blocking Max' has a high trend researcher score and a unique premise, which could attract viewers looking for specific content, even though his channel is less established on this platform.",
+  "post_utc": "2026-12-14 06:00",
+  "post_local": "Mon 01:00 AM ET",
+  "title": "Max Tari Blocking Max 🤯",
+  "hook": "TARI BLOCKING MAX",
+  "context": "PlaqueBoyMax live, Tari Blocking Max",
+  "take": "Max had no idea what was about to happen.",
+  "summary": "PlaqueBoyMax live: Tari Blocking Max",
+  "tiktok_caption": "Max in Tari Blocking Max.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "PlaqueBoyMax live, Tari Blocking Max\n\nFull stream by PlaqueBoyMax: https://www.twitch.tv/videos/2954333141?t=0h56m51s\nGo support PlaqueBoyMax, all credit to them.\n\n#plaqueboymax #ishowspeed #edit #shorts #kaicenat",
+  "key": "2954333141@113",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ }
+]

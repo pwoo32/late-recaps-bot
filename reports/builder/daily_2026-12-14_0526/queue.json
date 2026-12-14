@@ -1,0 +1,337 @@
+[
+ {
+  "id": 1,
+  "source": "lacy",
+  "creator": "Lacy",
+  "platform": "twitch",
+  "video_id": "2958185384",
+  "video_title": "Silky said that someone put their bag in their overhead locker and they took their bag out.",
+  "url": "https://www.twitch.tv/videos/2958185384?t=0h28m29s",
+  "moment": "28:29",
+  "start": 1703,
+  "end": 1733,
+  "rank": 17.25,
+  "signal": "Twitch clip, 1,145 views (298/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Silky said that someone put their bag in their overhead locker and they took their bag out."
+  ],
+  "stream_age_h": 3.8,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.57,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Lacy clips pull 8,451 views/hour this week, up 1610% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Lacy"
+   },
+   "analytics": {
+    "score": 0.57,
+    "why": "Lacy clips spread 1.0x our typical clip; no clear premise, may be visual-only; stream is 4h old (fresh)"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 298/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Lacy At Silky Said That Someone 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-14T05:26:23Z",
+  "council_why": "Lacy's clips are pulling exceptionally high views, up 1610% this week, and her clip from 'Silky said that someone put their bag in their overhead locker and the' has a clear, albeit brief, premise that could grab a scroller's attention.",
+  "post_utc": "2026-12-14 13:00",
+  "post_local": "Mon 08:00 AM ET",
+  "title": "Lacy At Silky Said That Someone 🔥",
+  "hook": "DID HE REALLY DO THAT",
+  "context": "Lacy live: Silky Said That Someone Put Their Bag in Their Overhead Locker and They Took Their Bag Out",
+  "take": "Lacy says “I'm gonna give you” and that's the line everything turns on.",
+  "summary": "Lacy during \"Silky said that someone put their bag in their overhead locker and they took the\". Silky said that someone put their bag in their overhead locker and they took their bag out.",
+  "tiktok_caption": "Lacy At Silky Said That Someone | Silky said that someone put their bag in their overhead locker 🔥 Rate this 1-10",
+  "hashtags": [
+   "#lacy",
+   "#silkysomeoneput"
+  ],
+  "tags": [
+   "lacy",
+   "silky",
+   "someone",
+   "overhead",
+   "locker",
+   "lacy clips",
+   "streamer clips"
+  ],
+  "draft": false,
+  "writer": "free",
+  "description": "Lacy during \"Silky said that someone put their bag in their overhead locker and they took the\". Silky said that someone put their bag in their overhead locker and they took their bag out.\n\nFull stream by Lacy: https://www.twitch.tv/videos/2958185384?t=0h28m29s\nGo support Lacy, all credit to them.\n\n#lacy #silkysomeoneput #shorts",
+  "key": "2958185384@56",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Best moment of Lacy's Silky Said That Someone so far, or not even close?",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "transcript",
+  "upload_tags": [
+   "lacy",
+   "silky",
+   "someone",
+   "overhead",
+   "locker",
+   "lacy clips",
+   "streamer clips",
+   "shorts"
+  ],
+  "held": "originality: stock line \"DID HE REALLY DO THAT\" could go on any clip; the script needs something specific to this one; originality: template narration (\"the line everything turns on\"); YouTube counts template voice-overs as adding nothing; originality: the script came from the fill-in writer, not a model, so the narration is a template (set GEMINI_API_KEY or GROQ_API_KEY, both free)"
+ },
+ {
+  "id": 2,
+  "source": "lacy",
+  "creator": "Lacy",
+  "platform": "twitch_clip",
+  "video_id": "PiliableTubularRamenFunRun-74kUxX-R4zpD9Eqg",
+  "video_title": "a",
+  "url": "https://www.twitch.tv/lacy/clip/PiliableTubularRamenFunRun-74kUxX-R4zpD9Eqg",
+  "moment": "0:00",
+  "start": 0,
+  "end": 35,
+  "rank": 29.83,
+  "signal": "Twitch clip, 2,116 views (69/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "a"
+  ],
+  "stream_age_h": 30.6,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.52,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Lacy clips pull 8,451 views/hour this week, up 1610% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Lacy"
+   },
+   "analytics": {
+    "score": 0.52,
+    "why": "Lacy clips spread 1.0x our typical clip; Twitch clip moments do 1.6x; no clear premise, may be visual-only; stream is 31h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 69/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Lacy Is Left Speechless 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-14T05:26:23Z",
+  "council_why": "Lacy's clip from 'a' at 0:00 has the highest trend researcher score and a strong track record of high views, making it a safe bet for high engagement.",
+  "post_utc": "2026-12-14 17:00",
+  "post_local": "Mon 12:00 PM ET",
+  "title": "Lacy Finds Out Another Streamer Denied Watching Him 😭",
+  "hook": "CAUGHT IN HIS TOP FIVE",
+  "context": "Lacy checks another streamer's recap on Twitch",
+  "take": "Nothing hurts a streamer's ego faster than showing up on someone's recap just to hear them immediately apologize for it.",
+  "summary": "Lacy reacts after appearing in another creator's top five most watched Twitch recap only to watch them deny tuning in. Lacy questions why multiple streamers keep pretending they never watch his streams.",
+  "tiktok_caption": "Lacy reacts after another streamer gets caught having him in their top five most watched",
+  "hashtags": [
+   "#shorts",
+   "#clips",
+   "#viral"
+  ],
+  "tags": [
+   "Lacy",
+   "Lacy Twitch",
+   "Lacy clips",
+   "Lacy funny moments",
+   "Twitch recap",
+   "Jynxzi",
+   "Twitch drama",
+   "streamer clips"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Lacy reacts after appearing in another creator's top five most watched Twitch recap only to watch them deny tuning in. Lacy questions why multiple streamers keep pretending they never watch his streams.\n\nFull stream by Lacy: https://www.twitch.tv/lacy/clip/PiliableTubularRamenFunRun-74kUxX-R4zpD9Eqg\nGo support Lacy, all credit to them.\n\n#shorts #clips #viral #lacy",
+  "key": "PiliableTubularRamenFunRun-74kUxX-R4zpD9Eqg@0",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Getting exposed in the top five watched channels only to get hit with the public denial is brutal.",
+  "aside": "He got caught red-handed in the stats and still tried backing out.",
+  "aside_after": "I'm so sorry. I tune",
+  "script_source": "transcript",
+  "upload_tags": [
+   "Lacy",
+   "Lacy Twitch",
+   "Lacy clips",
+   "Lacy funny moments",
+   "Twitch recap",
+   "Jynxzi",
+   "Twitch drama",
+   "streamer clips",
+   "lacy",
+   "shorts"
+  ],
+  "youtube_id": "FridSTln5-A"
+ },
+ {
+  "id": 3,
+  "source": "plaqueboymax",
+  "creator": "PlaqueBoyMax",
+  "platform": "twitch",
+  "video_id": "2954333141",
+  "video_title": "Tari Blocking Max",
+  "url": "https://www.twitch.tv/videos/2954333141?t=0h56m51s",
+  "moment": "56:51",
+  "start": 3405,
+  "end": 3435,
+  "rank": 7.71,
+  "signal": "Twitch clip, 269 views (3/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Tari Blocking Max"
+  ],
+  "stream_age_h": 99.1,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.35,
+   "layout": "face34",
+   "test": "gap"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.57,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Max clips pull 2,795 views/hour this week, up 5590% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Max"
+   },
+   "analytics": {
+    "score": 0.57,
+    "why": "no track record for Max on our channel yet; no clear premise, may be visual-only; news people search for (guest Tari Blocking), like our only 50+ view Short; stream is 99h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 3/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Max At Tari Blocking 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-14T05:26:23Z",
+  "council_why": "PlaqueBoyMax's clip from 'Tari Blocking Max' has a high trend researcher score and a unique premise, which could attract viewers looking for specific content, even though his channel is less established on this platform.",
+  "post_utc": "2026-12-14 06:00",
+  "post_local": "Mon 01:00 AM ET",
+  "title": "Max Gets Blocked By Tari Mid Stream 😭🏀",
+  "hook": "TARI COMPLETELY SHUTS DOWN MAX",
+  "context": "Max matches up against Tari",
+  "take": "Talking trash before making a play guarantees immediate karma, and Max finds that out the hard way against Tari.",
+  "summary": "PlaqueBoyMax gets completely blocked by Tari during their stream matchup.",
+  "tiktok_caption": "Tari really blocked PlaqueBoyMax like that on stream.",
+  "hashtags": [
+   "#shorts",
+   "#viral",
+   "#clips"
+  ],
+  "tags": [
+   "PlaqueBoyMax",
+   "Max",
+   "Tari",
+   "Tari Blocking Max",
+   "PlaqueBoyMax basketball",
+   "PlaqueBoyMax clips",
+   "Twitch highlights",
+   "streamer sports"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "PlaqueBoyMax gets completely blocked by Tari during their stream matchup.\n\nFull stream by PlaqueBoyMax: https://www.twitch.tv/videos/2954333141?t=0h56m51s\nGo support PlaqueBoyMax, all credit to them.\n\n#shorts #viral #clips #plaqueboymax",
+  "key": "2954333141@113",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Getting completely rejected on camera like that means chat is never letting Max live this down.",
+  "aside": "Tari anticipated every single step Max took right before the block.",
+  "aside_after": "Tari Blocking Max",
+  "script_source": "comments",
+  "upload_tags": [
+   "PlaqueBoyMax",
+   "Max",
+   "Tari",
+   "Tari Blocking Max",
+   "PlaqueBoyMax basketball",
+   "PlaqueBoyMax clips",
+   "Twitch highlights",
+   "streamer sports",
+   "plaqueboymax",
+   "plaque boy max",
+   "shorts"
+  ]
+ }
+]

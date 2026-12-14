@@ -2,20 +2,20 @@
  "source_weight": {
   "jynxzi": 2.99,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.94,
+  "ishowspeed": 0.96,
   "stableronaldo": 0.51,
   "caseoh": 2.99,
-  "xqc": 0.83,
-  "lacy": 2.87
+  "xqc": 0.62,
+  "lacy": 2.92
  },
  "slot_weight": {
   "2": 0.67,
   "21": 2.42,
-  "8": 0.36,
+  "8": 0.35,
   "4": 0.34,
-  "22": 1.53,
+  "22": 1.72,
   "17": 2.99,
-  "6": 2.92,
+  "6": 2.95,
   "1": 0.31,
   "5": 1.01,
   "13": 2.99
@@ -224,7 +224,10 @@
   "FTxJPQ6OehI@50",
   "2955993435@441",
   "2955323009@172",
-  "lcssrhC9Kas@357"
+  "lcssrhC9Kas@357",
+  "2958185384@56",
+  "PiliableTubularRamenFunRun-74kUxX-R4zpD9Eqg@0",
+  "2954333141@113"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -4123,6 +4126,84 @@
     "script": 0.65,
     "audience": 0.5
    }
+  },
+  "2958185384@56": {
+   "title": "Lacy Reacts To Silky Plane Bin Drama \ud83d\ude2d\u2708\ufe0f",
+   "source": "lacy",
+   "post_utc": "2026-12-14 13:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.57,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "PiliableTubularRamenFunRun-74kUxX-R4zpD9Eqg@0": {
+   "title": "Lacy Finds Out Another Streamer Denied Watching Him \ud83d\ude2d",
+   "source": "lacy",
+   "post_utc": "2026-12-14 17:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 2,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "caption_words"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.52,
+    "live": 0.1,
+    "script": 0.35,
+    "audience": 0.5
+   },
+   "video_id": "FridSTln5-A",
+   "words": [
+    "another",
+    "caught",
+    "checks",
+    "denied",
+    "five",
+    "recap",
+    "streamer's",
+    "twitch",
+    "watching"
+   ]
+  },
+  "2954333141@113": {
+   "title": "Max Gets Blocked By Tari Mid Stream \ud83d\ude2d\ud83c\udfc0",
+   "source": "plaqueboymax",
+   "post_utc": "2026-12-14 06:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.35,
+    "layout": "face34",
+    "test": "gap"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.57,
+    "live": 0.1,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -4310,9 +4391,14 @@
  },
  "own_results": [
   {
+   "title": "Jynxzi Freezes Stream Playing Post Malone \ud83d\ude2d\ud83d\udc80",
+   "views": 0,
+   "lift": 0.0
+  },
+  {
    "title": "CaseOh Spots The Creature Moving Mid Game \ud83d\ude2d",
-   "views": 20,
-   "lift": 6.67
+   "views": 21,
+   "lift": 7.0
   },
   {
    "title": "xQc Calls Out GTA 6 30fps Haters \ud83d\udc80",
@@ -4336,13 +4422,13 @@
   },
   {
    "title": "Jynxzi Shows Hoodie Aura \ud83d\ude02",
-   "views": 3,
-   "lift": 1.0
+   "views": 4,
+   "lift": 1.33
   },
   {
    "title": "Lacy Defends Yugi In The FaZe Courthouse \ud83d\ude2d",
-   "views": 21,
-   "lift": 7.0
+   "views": 23,
+   "lift": 7.67
   },
   {
    "title": "Jynxzi Prepares For Vegas Flight \u2708\ufe0f\ud83d\ude02",
@@ -4453,11 +4539,6 @@
    "title": "Jynxzi: \"Evan Burger\" \ud83d\ude31",
    "views": 9,
    "lift": 3.0
-  },
-  {
-   "title": "Kai Cenat Goes Crazy \ud83d\udd25",
-   "views": 0,
-   "lift": 0.0
   }
  ],
  "tiktok": {
@@ -4475,7 +4556,6 @@
   }
  },
  "chat_spikes": {
-  "OIeLbmyraRQ": [],
   "yX4DH_msPkI": [
    {
     "t": 41609,
@@ -5709,7 +5789,8 @@
      "w boggles"
     ]
    }
-  ]
+  ],
+  "UvtzFNTCESE": []
  },
  "edit": {
   "stats": {
