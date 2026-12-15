@@ -495,7 +495,16 @@ def cmd_run(args):
     if not args.no_llm:
         since = parse_time(state["last_comment_at"]) or now - timedelta(days=7)
         titles = {v["id"]: v["snippet"]["title"] for v in vids}
-        comments, mine_on = new_comments(yt, ch["id"], since - timedelta(hours=1), titles, state)
+        try:
+            comments, mine_on = new_comments(yt, ch["id"], since - timedelta(hours=1), titles, state)
+        except g["HttpError"] as e:
+            if e.resp.status != 403:
+                raise
+            # The comment-access sign-in (ACTIVITY_TOKEN) expired, so we fell back to a read-only sign-in that can't
+            # list comments. Keep going with first comments and community drafts instead of crashing the step.
+            print("Can't read comments: the comment sign-in expired or lacks access. On the PC run "
+                  "`python channel_activity_agent.py auth`, then `python cloud_setup.py`.")
+            comments, mine_on = [], set()
         fresh = [v for t, v in sched["public"] if hours(now - t) <= 72
                  and v["id"] not in state["first_commented"] and v["id"] not in mine_on]
         community_age = hours(now - parse_time(state["community_at"])) if state["community_at"] else 999
