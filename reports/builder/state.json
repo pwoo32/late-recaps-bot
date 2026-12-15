@@ -4282,8 +4282,8 @@
   "@TheDiaryOfACEO": "UCGq-a57w-aPwyi3pW7XLiHw"
  },
  "review": {
-  "at": "2026-12-15 08:41",
-  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-12-15_0841/report.md",
+  "at": "2026-12-15 11:47",
+  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-12-15_1147/report.md",
   "lessons": {
    "titles": [
     "Creator name first, then a bet or question in plain verbs, and never the result. Add a named guest or celebrity when one exists.",
@@ -4335,6 +4335,7 @@
    "xQc (creator): 3 clips, 1 got a real feed test, typically 1 views, 0.7x our typical clip, 36% stayed past the swipe",
    "viewer timestamp comments (found by): 37 clips, 6 got a real feed test, typically 2 views, 0.8x our typical clip, 55% stayed past the swipe",
    "stake or challenge (hook): 9 clips, 2 got a real feed test, typically 2 views, 0.8x our typical clip, 41% stayed past the swipe",
+   "under 12h (stream age at post): 18 clips, 4 got a real feed test, typically 3 views, 0.8x our typical clip, 44% stayed past the swipe",
    "afternoon (noon-5pm ET) (post time): 3 clips, typically 0 views, 0.1x our typical TikTok clip (on TikTok)",
    "generic tease (WAIT FOR IT...) (hook): 3 clips, typically 2 views, 0.2x our typical TikTok clip (on TikTok)",
    "under 12h (stream age at post): 4 clips, typically 3 views, 0.3x our typical TikTok clip (on TikTok)",
@@ -4374,7 +4375,7 @@
   },
   "levers": {
    "found by": {
-    "Twitch clip": 1.56,
+    "Twitch clip": 1.57,
     "chat spike": 1.22,
     "viewer timestamp comments": 0.76
    },
@@ -4615,7 +4616,7 @@
   "mode": "inbox",
   "stalled": {
    "since": "2026-11-14",
-   "checked": "2026-12-15 08:41",
+   "checked": "2026-12-15 11:47",
    "views": [
     1,
     0,
