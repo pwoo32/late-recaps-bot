@@ -1,0 +1,327 @@
+[
+ {
+  "id": 1,
+  "source": "lacy",
+  "creator": "Lacy",
+  "platform": "twitch",
+  "video_id": "2958185384",
+  "video_title": "a",
+  "url": "https://www.twitch.tv/videos/2958185384?t=0h10m4s",
+  "moment": "10:04",
+  "start": 598,
+  "end": 628,
+  "rank": 20.99,
+  "signal": "Twitch clip, 3,261 views (94/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "a"
+  ],
+  "stream_age_h": 34.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.42,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Lacy clips pull 44,226 views/hour this week, up 421% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Lacy"
+   },
+   "analytics": {
+    "score": 0.42,
+    "why": "Lacy clips spread 1.0x our typical clip; no clear premise, may be visual-only; stream is 34h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 94/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Lacy Didn't See This Coming 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-15T11:47:15Z",
+  "council_why": "Lacy's clips have seen a significant increase in views, and her stream is still fresh, making her content more likely to go viral.",
+  "post_utc": "2026-12-15 20:00",
+  "post_local": "Tue 03:00 PM ET",
+  "title": "Lacy Exposes How Silky Uses The Urinal 😭",
+  "hook": "SILKY'S BAZARRE URINAL HABIT EXPOSED",
+  "context": "Lacy reveals what he saw Silky doing in the bathroom.",
+  "take": "Two-handed stance at the urinal is crazy work, especially when your friend catches you doing it in public.",
+  "summary": "Lacy exposes Silky for using a two-handed baseball bat grip while peeing at the urinal in the bathroom.",
+  "tiktok_caption": "Lacy caught Silky using a two-handed grip at the urinal like he's at bat. Why is he holding it like a baseball bat? #lacy #livestream #lacyclips #streamerclips #silky",
+  "hashtags": [
+   "#lacy",
+   "#silky",
+   "#shorts"
+  ],
+  "tags": [
+   "lacy",
+   "silky",
+   "lacy stream",
+   "lacy exposes silky",
+   "silky urinal",
+   "lacy silky",
+   "lacy clip",
+   "streamer clips"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Lacy exposes Silky for using a two-handed baseball bat grip while peeing at the urinal in the bathroom.\n\nFull stream by Lacy: https://www.twitch.tv/videos/2958185384?t=0h10m4s\nGo support Lacy, all credit to them.\n\n#lacy #silky #shorts",
+  "key": "2958185384@20",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "There is absolutely no world where you need a two-handed grip for that, Silky.",
+  "aside": "He walked into the bathroom and saw Silky standing like a power hitter.",
+  "aside_after": "holding a baseball bat going pee",
+  "script_source": "transcript",
+  "upload_tags": [
+   "lacy",
+   "silky",
+   "lacy stream",
+   "lacy exposes silky",
+   "silky urinal",
+   "lacy silky",
+   "lacy clip",
+   "streamer clips",
+   "shorts"
+  ],
+  "youtube_id": "dWDV-xndBy8",
+  "tiktok_id": "v_inbox_file~v2.7719500631764912142",
+  "tiktok_post_at": "2026-12-15T12:00-05:00"
+ },
+ {
+  "id": 2,
+  "source": "xqc",
+  "creator": "xQc",
+  "platform": "kick_clip",
+  "video_id": "clip_01M9VCFJTZ2NRF3CW8RBNX8051",
+  "video_title": "fihshdkq",
+  "url": "https://kick.com/xqc/clips/clip_01M9VCFJTZ2NRF3CW8RBNX8051",
+  "moment": "0:00",
+  "start": 0,
+  "end": 35,
+  "rank": 20.78,
+  "signal": "Twitch clip, 7,695 views (601/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "fihshdkq"
+  ],
+  "stream_age_h": 12.8,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "crop43",
+   "test": "layout"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.45,
+   "live": 0.13,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "xQc clips pull 819 views/hour this week, up 1638% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with xQc"
+   },
+   "analytics": {
+    "score": 0.45,
+    "why": "xQc clips spread 0.7x our typical clip; no clear premise, may be visual-only; stream is 13h old"
+   },
+   "live": {
+    "score": 0.13,
+    "why": "Twitch clip at 601/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"xQc Can't Believe What Just Happened 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-15T11:47:15Z",
+  "council_why": "xQc's clips are performing exceptionally well, and his stream is still relatively new, which could lead to a surge in views.",
+  "post_utc": "2026-12-15 13:00",
+  "post_local": "Tue 08:00 AM ET",
+  "title": "xQc Didn't See This Coming 😱",
+  "hook": "WAIT FOR THE END",
+  "context": "xQc live on Kick",
+  "take": "",
+  "summary": "xQc during \"fihshdkq\".",
+  "tiktok_caption": "xQc 😳 Was this real?",
+  "hashtags": [
+   "#xqc"
+  ],
+  "tags": [
+   "xqc",
+   "xqc clips",
+   "streamer clips"
+  ],
+  "draft": false,
+  "writer": "free",
+  "description": "xQc during \"fihshdkq\".\n\nFull stream by xQc: https://kick.com/xqc/clips/clip_01M9VCFJTZ2NRF3CW8RBNX8051\nGo support xQc, all credit to them.\n\n#xqc #shorts",
+  "key": "clip_01M9VCFJTZ2NRF3CW8RBNX8051@0",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "xqc",
+   "xqc clips",
+   "streamer clips",
+   "shorts"
+  ]
+ },
+ {
+  "id": 3,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2959157269",
+  "video_title": "How'd they know?",
+  "url": "https://www.twitch.tv/videos/2959157269?t=1h0m3s",
+  "moment": "1:00:03",
+  "start": 3596,
+  "end": 3631,
+  "rank": 14.36,
+  "signal": "Twitch clip, 1,465 views (190/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "How'd they know?"
+  ],
+  "stream_age_h": 7.7,
+  "spike": false,
+  "recipe": {
+   "length": 35,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "length"
+  },
+  "council": {
+   "trend": 0.11,
+   "study": 0.25,
+   "analytics": 0.89,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.11,
+    "why": "CaseOh clips pull 2,302 views/hour this week, down 18% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.89,
+    "why": "CaseOh clips spread 2.0x our typical clip; has a spoken premise (bet/question/challenge); stream is 8h old (fresh)"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 190/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At How'd They Know? 🔥\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-15T11:47:15Z",
+  "council_why": "CaseOh's clips have a clear premise and are still fresh, which could attract more views and engagement.",
+  "post_utc": "2026-12-15 17:00",
+  "post_local": "Tue 12:00 PM ET",
+  "title": "CaseOh Realizes The Game Knows Everything 😭",
+  "hook": "HOW DID THEY FIGURE OUT",
+  "context": "CaseOh playing late night horror games",
+  "take": "The developers clearly watched his streams beforehand because they specifically placed that exact prompt to trap him.",
+  "summary": "CaseOh gets shocked when an in-game secret calls him out directly. Watch the full moment from the horror playthrough.",
+  "tiktok_caption": "CaseOh realizes the horror game developers knew way too much about him.",
+  "hashtags": [
+   "#shorts",
+   "#funny",
+   "#clips"
+  ],
+  "tags": [
+   "caseoh",
+   "caseoh clips",
+   "caseoh funny moments",
+   "caseoh horror games",
+   "caseoh stream",
+   "twitch",
+   "gaming clips",
+   "funny moments"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "CaseOh gets shocked when an in-game secret calls him out directly. Watch the full moment from the horror playthrough.\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2959157269?t=1h0m3s\nGo support CaseOh, all credit to them.\n\n#shorts #funny #clips #caseoh",
+  "key": "2959157269@120",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "There is zero chance that detail was a coincidence after the way he reacted.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "caseoh",
+   "caseoh clips",
+   "caseoh funny moments",
+   "caseoh horror games",
+   "caseoh stream",
+   "twitch",
+   "gaming clips",
+   "funny moments",
+   "case oh",
+   "shorts"
+  ]
+ }
+]

@@ -1,0 +1,251 @@
+[
+ {
+  "id": 1,
+  "source": "lacy",
+  "creator": "Lacy",
+  "platform": "twitch",
+  "video_id": "2958185384",
+  "video_title": "a",
+  "url": "https://www.twitch.tv/videos/2958185384?t=0h10m4s",
+  "moment": "10:04",
+  "start": 598,
+  "end": 628,
+  "rank": 20.99,
+  "signal": "Twitch clip, 3,261 views (94/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "a"
+  ],
+  "stream_age_h": 34.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.42,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Lacy clips pull 44,226 views/hour this week, up 421% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Lacy"
+   },
+   "analytics": {
+    "score": 0.42,
+    "why": "Lacy clips spread 1.0x our typical clip; no clear premise, may be visual-only; stream is 34h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 94/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Lacy Didn't See This Coming 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-15T11:47:15Z",
+  "council_why": "Lacy's clips have seen a significant increase in views, and her stream is still fresh, making her content more likely to go viral.",
+  "post_utc": "2026-12-15 20:00",
+  "post_local": "Tue 03:00 PM ET",
+  "title": "Lacy a 🤯",
+  "hook": "A",
+  "context": "Lacy live, a",
+  "take": "Nobody in the room saw this coming.",
+  "summary": "Lacy live: a",
+  "tiktok_caption": "Lacy in a.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Lacy live, a\n\nFull stream by Lacy: https://www.twitch.tv/videos/2958185384?t=0h10m4s\nGo support Lacy, all credit to them.\n\n#lacy #ishowspeed #edit #shorts #kaicenat",
+  "key": "2958185384@20",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 2,
+  "source": "xqc",
+  "creator": "xQc",
+  "platform": "kick_clip",
+  "video_id": "clip_01M9VCFJTZ2NRF3CW8RBNX8051",
+  "video_title": "fihshdkq",
+  "url": "https://kick.com/xqc/clips/clip_01M9VCFJTZ2NRF3CW8RBNX8051",
+  "moment": "0:00",
+  "start": 0,
+  "end": 35,
+  "rank": 20.78,
+  "signal": "Twitch clip, 7,695 views (601/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "fihshdkq"
+  ],
+  "stream_age_h": 12.8,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "crop43",
+   "test": "layout"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.45,
+   "live": 0.13,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "xQc clips pull 819 views/hour this week, up 1638% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with xQc"
+   },
+   "analytics": {
+    "score": 0.45,
+    "why": "xQc clips spread 0.7x our typical clip; no clear premise, may be visual-only; stream is 13h old"
+   },
+   "live": {
+    "score": 0.13,
+    "why": "Twitch clip at 601/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"xQc Can't Believe What Just Happened 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-15T11:47:15Z",
+  "council_why": "xQc's clips are performing exceptionally well, and his stream is still relatively new, which could lead to a surge in views.",
+  "post_utc": "2026-12-15 13:00",
+  "post_local": "Tue 08:00 AM ET",
+  "title": "xQc fihshdkq 🤯",
+  "hook": "FIHSHDKQ",
+  "context": "xQc live, fihshdkq",
+  "take": "This is why chat can't stop clipping xQc.",
+  "summary": "xQc live: fihshdkq",
+  "tiktok_caption": "xQc in fihshdkq.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "xQc live, fihshdkq\n\nFull stream by xQc: https://kick.com/xqc/clips/clip_01M9VCFJTZ2NRF3CW8RBNX8051\nGo support xQc, all credit to them.\n\n#xqc #ishowspeed #edit #shorts #kaicenat",
+  "key": "clip_01M9VCFJTZ2NRF3CW8RBNX8051@0",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 3,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2959157269",
+  "video_title": "How'd they know?",
+  "url": "https://www.twitch.tv/videos/2959157269?t=1h0m3s",
+  "moment": "1:00:03",
+  "start": 3596,
+  "end": 3631,
+  "rank": 14.36,
+  "signal": "Twitch clip, 1,465 views (190/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "How'd they know?"
+  ],
+  "stream_age_h": 7.7,
+  "spike": false,
+  "recipe": {
+   "length": 35,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "length"
+  },
+  "council": {
+   "trend": 0.11,
+   "study": 0.25,
+   "analytics": 0.89,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.11,
+    "why": "CaseOh clips pull 2,302 views/hour this week, down 18% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.89,
+    "why": "CaseOh clips spread 2.0x our typical clip; has a spoken premise (bet/question/challenge); stream is 8h old (fresh)"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 190/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At How'd They Know? 🔥\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-15T11:47:15Z",
+  "council_why": "CaseOh's clips have a clear premise and are still fresh, which could attract more views and engagement.",
+  "post_utc": "2026-12-15 17:00",
+  "post_local": "Tue 12:00 PM ET",
+  "title": "CaseOh How'd they know 🤯",
+  "hook": "HOW'D THEY KNOW",
+  "context": "CaseOh live, How'd they know?",
+  "take": "CaseOh had no idea what was about to happen.",
+  "summary": "CaseOh live: How'd they know?",
+  "tiktok_caption": "CaseOh in How'd they know?.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "CaseOh live, How'd they know?\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2959157269?t=1h0m3s\nGo support CaseOh, all credit to them.\n\n#caseoh #ishowspeed #edit #shorts #kaicenat",
+  "key": "2959157269@120",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ }
+]
