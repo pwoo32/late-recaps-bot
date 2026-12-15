@@ -678,7 +678,8 @@ def write_daily(out_dir, queue, ranked, demand, niche, pb, trend_dir, study_dir,
               f"- **Payoff (AI voice over the held last frame):** {c.get('payoff') or '(none)'}",
               f"- **TikTok caption:** {c.get('tiktok_caption', '')}",
               f"- **Edit:** {c['recipe']['length']}s, punch {c['recipe']['punch']}, {c['recipe']['beat']} zooms, "
-              f"{c['recipe']['caption_words']}-word captions, cut silences over {c['recipe']['gap']}s, {c['recipe']['layout']}"
+              f"{c['recipe']['caption_words']}-word captions, cut silences over {c['recipe']['gap']}s, {c['recipe']['layout']}, "
+              f"{c['recipe'].get('open', 'narrated')} open"
               + (f" (testing {c['recipe']['test']})" if c['recipe'].get('test') else " (best settings so far)"),
               f"- **Permission:** {c['permission']}",
               f"- **Make it:** `python channel_builder.py cut {c['id']}` (or `publish` to cut and upload all)",
@@ -1227,6 +1228,28 @@ def audio_seconds(path):
                                  str(path)], capture_output=True, text=True).stdout.strip() or 0)
 
 
+def open_at(words, mode="cold"):
+    """When the opening narrator line starts. "narrated": 0.25s, over the first frame (the format until Dec 2026).
+    "cold" (default): the clip opens on the streamer, at full volume, and our line comes in at the first pause after
+    their opening words (1.2-3.5s in). The review (Dec 15) found a median 45% stayed past the swipe with the biggest
+    drop at ~2s: viewers who swipe in on an AI voice over a ducked stream leave before the moment starts. The take is
+    still said, just after the hook frame shows the moment, so the commentary the gate needs is unchanged."""
+    if mode != "cold" or not words:
+        return 0.25
+    lo, hi = 1.2, 3.5
+    for a, b in zip(words, words[1:]):
+        end = a["end"]
+        if end > hi:
+            break
+        if end >= lo and (b["start"] - end >= 0.25 or a["word"].strip()[-1:] in ".!?"):
+            return round(end + 0.1, 2)
+    if words[0]["start"] > hi:  # nobody talks in the first seconds: don't open on silence, say our line
+        return 0.25
+    # one long opening sentence: come in after the word nearest 2.5s rather than talk over its first half
+    w = min((w for w in words if w["end"] <= hi), key=lambda w: abs(w["end"] - 2.5), default=None)
+    return round(w["end"] + 0.1, 2) if w and w["end"] >= lo else 0.25
+
+
 def narrate(text, out_base, voice=None):
     """Speak the take in the most human free voice available: Chatterbox Turbo in the channel's voice, then Kokoro
     (an open model that sounds like a person talking, read phrase by phrase), then edge-tts (Microsoft neural voices),
@@ -1376,13 +1399,13 @@ def cmd_cut(args):
         if not args.voiceover and clip.get("take"):
             args.voiceover = narrate(clip["take"], base, args.voice)
         if args.voiceover:
-            voices.append((args.voiceover, 0.25))
+            voices.append((args.voiceover, open_at(words, recipe.get("open", "cold"))))
         # The pause-and-explain beat (the channel's signature edit): the picture freezes right after a line and our
         # narrator explains who/what/why before the clip carries on. Commentary woven into the story, not just
         # bolted onto the ends, is what YouTube's Oct 2026 Shorts update counts as the channel's own storytelling.
         if aside_i is not None:
             at = words[aside_i]["end"] + 0.05
-            opening = (0.25 + audio_seconds(args.voiceover)) if args.voiceover else 0.0
+            opening = (voices[0][1] + audio_seconds(args.voiceover)) if args.voiceover else 0.0
             if opening + ASIDE_MIN_GAP <= at <= length - ASIDE_TAIL:
                 said = narrate(clip["aside"], base.with_name(base.name + "_aside"), args.voice)
                 if said:
@@ -1458,9 +1481,13 @@ def cmd_cut(args):
         # Sound like someone talking over the stream, not a voice pasted on top: the voice comes in a beat late,
         # gets the low rumble cut, gentle compression and a level matched to the stream, and the stream dips
         # under it smoothly and swells back over half a second instead of snapping.
-        lead = voices[0][1] if voices[0][1] < 1 else 0.0
+        # With a cold open the stream plays at full volume until the streamer's first line ends, then dips under the
+        # opening narrator line over the 0.25s before it.
+        lead = voices[0][1] if voices[0][1] < 5 else 0.0
         d = (audio_seconds(voices[0][0]) + lead) if lead else 0.0
-        duck = (f"if(lt(t,{lead}),1-0.7*t/{lead},if(lt(t,{d:.2f}),0.3,if(lt(t,{d + 0.5:.2f}),0.3+0.7*(t-{d:.2f})/0.5,1)))"
+        ramp = min(lead, 0.25)
+        duck = (f"if(lt(t,{lead - ramp:.2f}),1,if(lt(t,{lead:.2f}),1-0.7*(t-{lead - ramp:.2f})/{ramp:.2f},"
+                f"if(lt(t,{d:.2f}),0.3,if(lt(t,{d + 0.5:.2f}),0.3+0.7*(t-{d:.2f})/0.5,1))))"
                 if lead else "1")
         af = f"{ain}volume='{duck}':eval=frame" + (f",apad=pad_dur={tail:.2f}" if tail else "") + "[s];"
         for i, (_, at) in enumerate(voices, 1):
@@ -1763,13 +1790,64 @@ TIKTOK_PAUSE_UNTIL = "2026-11-23"
 TIKTOK_SLOW_UNTIL = "2026-11-30"
 
 
-def tiktok_daily_limit(now=None):
-    """Drafts allowed in 24h today: 0 while paused, 1 during the slow week, else TIKTOK_PER_DAY."""
-    today = (now or datetime.now(timezone.utc)).astimezone(LOCAL_TZ).date().isoformat()
-    return 0 if today < TIKTOK_PAUSE_UNTIL else 1 if today < TIKTOK_SLOW_UNTIL else TIKTOK_PER_DAY
+# A new TikTok account warms up before it posts at the full rate: 1 a day for the first week, 2 a day the second.
+# New accounts that open with several reposted clips a day get marked unoriginal before they have any history.
+TIKTOK_WARMUP = ((7, 1), (14, 2))   # (days since the account's first draft, drafts a day)
+
+
+def tiktok_daily_limit(now=None, tt=None):
+    """Drafts allowed in 24h today: 0 while paused, 1 during the slow week, the warm-up rate on a new account, else
+    TIKTOK_PER_DAY."""
+    now = (now or datetime.now(timezone.utc)).astimezone(LOCAL_TZ)
+    today = now.date().isoformat()
+    if today < TIKTOK_PAUSE_UNTIL:
+        return 0
+    if today < TIKTOK_SLOW_UNTIL:
+        return 1
+    since = ((tt or {}).get("account") or {}).get("since")
+    if since:
+        age = (now.date() - datetime.fromisoformat(since).date()).days
+        for days, limit in TIKTOK_WARMUP:
+            if age < days:
+                return limit
+    return TIKTOK_PER_DAY
+
+
+def tiktok_account_check(tt):
+    """Notice when the TikTok sign-in is a different account from the one the state describes (a new account signed in
+    with `tiktok-auth`). The old account's reach hold and history don't apply to it, so clear them and start the
+    warm-up. Returns True when it switched."""
+    import tiktok_upload
+    oid = tiktok_upload.open_id()
+    acct = tt.get("account") or {}
+    if not oid or acct.get("open_id") == oid:
+        return False
+    today = datetime.now(LOCAL_TZ).date().isoformat()
+    switched = bool(acct)
+    if not switched:
+        # First run with this check. Usually it's the account we've posted to all along: keep its hold and skip the
+        # warm-up. But if the new account was signed in before this check ran, it has (almost) no posts yet.
+        try:
+            switched = tiktok_upload.can_read_stats() and len(tiktok_upload.my_videos(limit=20)) < 3
+        except Exception:
+            switched = False
+    if switched:
+        print(f"  TikTok: a new account is signed in. Cleared the old account's reach hold; warm-up from {today} "
+              f"({', '.join(f'{n}/day until day {d}' for d, n in TIKTOK_WARMUP)}, then {TIKTOK_PER_DAY}/day).")
+        tt.pop("stalled", None)
+        if acct:
+            tt.setdefault("previous", []).append(acct)
+        tt["account"] = {"open_id": oid, "since": today}
+    else:
+        tt["account"] = {"open_id": oid, "since": "2026-10-21"}
+    st = load_state()
+    st["tiktok"] = tt
+    save_state(st)
+    return switched
 CLIP_MAX_SECONDS = 35    # Shorts over 45s got 0.8x our typical views; the clips that spread run 30-37s
 TIKTOK_PROBE_HOURS = 72  # while TikTok shows the account to nobody: one test draft this often, nothing else
-TIKTOK_SLOTS = (12, 15, 19, 21.5)  # ET posting times, about 3 hours apart, in the noon and evening windows
+TIKTOK_SLOTS = (17.5, 20, 22.5)  # ET posting times, 2.5h apart. On TikTok evening (1.4x) and late-night (1.3x) posts beat
+# our typical post and afternoon ones got ~0 (review, Dec 15 2026), so no noon or 3 PM slot any more
 
 
 def recent_tiktok(now=None, hours=24):
@@ -1812,6 +1890,10 @@ def post_tiktok(qdir, queue, clips, tt):
     """Send every rendered clip that isn't on TikTok yet (enabled with `tiktok-auth --enable`)."""
     import tiktok_upload
     qfile = qdir / "queue.json"
+    try:
+        tiktok_account_check(tt)
+    except Exception as e:  # TikTok trouble never blocks YouTube
+        print(f"  TikTok: couldn't check which account is signed in ({str(e)[:160]})")
     stalled = tt.get("stalled")
     probe = False
     if stalled and not os.environ.get("TIKTOK_IGNORE_STALL"):
@@ -1844,7 +1926,7 @@ def post_tiktok(qdir, queue, clips, tt):
             # music). From Nov 13 to Nov 23 these rejects were nearly all TikTok got, and every one of them sat at 0.
             print(f"  TikTok skipped for [{c['id']}]: held by the gate ({c['held'][:90]}).")
             continue
-        recent, limit = recent_tiktok(), (1 if probe else tiktok_daily_limit())
+        recent, limit = recent_tiktok(), (1 if probe else tiktok_daily_limit(tt=tt))
         if limit == 0:
             print(f"  TikTok paused until {TIKTOK_PAUSE_UNTIL} so the account can recover; no drafts sent.")
             break
@@ -1883,7 +1965,7 @@ def post_tiktok(qdir, queue, clips, tt):
         print(f"  TikTok: [{c['id']}] " + ("posted" if tt.get("mode") == "direct" else
               "draft in your TikTok inbox. Post it at " +
               datetime.fromisoformat(c["tiktok_post_at"]).strftime("%a %I:%M %p ET") +
-              (", no added sound," if tiktok_daily_limit() == 1 else "") + " with this caption:") +
+              (", no added sound," if tiktok_daily_limit(tt=tt) == 1 else "") + " with this caption:") +
               f"\n    {c['tiktok_caption']}")
 
 

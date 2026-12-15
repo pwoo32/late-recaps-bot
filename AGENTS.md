@@ -14,7 +14,7 @@ Codex or any paid service is needed for the daily run.
 
 YouTube's Oct 1 2026 Shorts update cuts feed reach for channels that mostly re-upload other creators' footage. It
 names template edits and voice-over that only describes the screen as adding nothing. Every Short must carry a real
-take of our own: context the viewer lacks plus an opinion, a joke or a prediction. Each Short also carries a mid-clip pause-and-explain beat
+take of our own: context the viewer lacks plus an opinion, a joke or a prediction. Each Short opens cold on the streamer (our narrator comes in at their first pause, `open_at`), and carries a mid-clip pause-and-explain beat
 (freeze frame + narrator aside, `aside`/`aside_after` in the script) so the commentary runs through the story. The publish gate
 (`originality.py` via `channel_builder.clip_problem`) holds clips that don't. **Do not weaken it to get clips
 posted.** If clips are being held, fix the writer (usually a missing or failing `GEMINI_API_KEY`) or the clip pick.

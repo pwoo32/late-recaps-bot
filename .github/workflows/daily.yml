@@ -137,10 +137,11 @@ jobs:
           [ -n "$REVIEW_TOKEN" ] && printf '%s' "$REVIEW_TOKEN" | sed '1s/^\xEF\xBB\xBF//' > "$d/review_token.json"
           [ -n "$ACTIVITY_TOKEN" ] && printf '%s' "$ACTIVITY_TOKEN" | sed '1s/^\xEF\xBB\xBF//' > "$d/activity_token.json"
           # TikTok: keep the cached login (TikTok rotates refresh tokens), unless the secret is a newer sign-in with a
-          # permission the cached one lacks (Nov 14: video.list added for the review's TikTok views)
+          # permission the cached one lacks (Nov 14: video.list added for the review's TikTok views), or a sign-in
+          # to a different account (Dec 2026: new TikTok account; the cache would otherwise keep posting to the old one)
           if [ -n "$TIKTOK_TOKEN" ]; then
             printf '%s' "$TIKTOK_TOKEN" | sed '1s/^\xEF\xBB\xBF//' > "$RUNNER_TEMP/tt_secret.json"
-            if [ ! -f "$d/tiktok_token.json" ] || python -c "import json,sys; s=lambda f: set(json.load(open(f,encoding='utf-8-sig')).get('scope','').split(',')); sys.exit(0 if s(sys.argv[1]) - s(sys.argv[2]) else 1)" "$RUNNER_TEMP/tt_secret.json" "$d/tiktok_token.json"; then
+            if [ ! -f "$d/tiktok_token.json" ] || python -c "import json,sys; j=lambda f: json.load(open(f,encoding='utf-8-sig')); a,b=j(sys.argv[1]),j(sys.argv[2]); s=lambda t: set(t.get('scope','').split(',')); sys.exit(0 if s(a) - s(b) or a.get('open_id') != b.get('open_id') else 1)" "$RUNNER_TEMP/tt_secret.json" "$d/tiktok_token.json"; then
               cp "$RUNNER_TEMP/tt_secret.json" "$d/tiktok_token.json"; echo "TikTok: using the login from the TIKTOK_TOKEN secret"
             fi
             rm -f "$RUNNER_TEMP/tt_secret.json"

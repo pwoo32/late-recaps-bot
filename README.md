@@ -124,9 +124,9 @@ completed vote and reason from every council agent. Spike queues also invite the
 complete votes are held and must be rebuilt through `daily` or `spike` before publishing.
 
 **Edit tuner** (`tuner.py`): the new format (face-tracked frame, jump cuts, zoom punches, word-highlight captions, no
-narrator setup and payoff lines) stays the default. Each day the best clip gets the best settings found so far and the others each test one
-change: length (20/30/45s), zoom strength and pace, 2- or 3-word captions, how much silence gets cut, face-tracked vs
-wide framing. After 48 hours the review agent scores every clip (views vs your median plus retention) and credits its
+cold open, then narrator setup, pause-and-explain and payoff lines) stays the default. Each day the best clip gets the best settings found so far and the others each test one
+change: length (25/30/35s), zoom strength and pace, 2- or 3-word captions, how much silence gets cut, face-tracked vs
+wide framing, cold open vs narrator-first opening. After 48 hours the review agent scores every clip (views vs your median plus retention) and credits its
 settings. A setting takes over once it beats the default on 3+ clips. The review report shows the scores.
 
 ## Channel builder
@@ -154,10 +154,14 @@ python channel_builder.py run --publish  # the whole day hands-off: refresh repo
   It edits for retention: a tall 3:4 frame that follows the streamer's face (OpenCV), jump cuts over dead air,
   a punch-in/out zoom every 1.5-2.5s, and big captions with the spoken word highlighted. `--plain` turns off the
   cuts and zooms; `--layout crop43` gives the old wide crop.
-- The narrator is always on (`--no-narrate` turns it off, and the publish gate then holds the clip): a setup line over
+- The narrator is always on (`--no-narrate` turns it off, and the publish gate then holds the clip): a setup line near
   the opening and a payoff line (our verdict or a question for the comments) over a held last frame after the moment.
   That voice is what makes a stream cut our own clip instead of a reupload. Pass `--voiceover file.m4a` to use your own
   opening take.
+- Cold open (Dec 15 2026, tuner setting `open`): the clip starts on the streamer at full volume and the setup line comes
+  in at their first pause, 1.2-3.5s in (`channel_builder.open_at`). The review found a median 45% stayed past the
+  swipe, with the biggest drop at 2s, when our AI voice opened every clip over a ducked stream. `open: narrated` is
+  the old format and stays in the tuner as the test arm.
 - Pause-and-explain (Dec 2026): in the middle of the clip the picture freezes for about 3 seconds right after a
   line the writer picks (`aside_after`, quoted from the transcript), a yellow PAUSE tag and our line appear, and the
   narrator explains who that is, what the line means or the history behind it (`aside`), then the clip carries on.
@@ -341,10 +345,15 @@ Modes:
   every one of them got 0-19 views. What to check in the app: Profile > menu >
   Settings and privacy > Account > Account status, and a post's analytics for "Ineligible for For You feed".
 - At most 3 TikTok drafts a day, never two from the same stream within 24 hours, and each draft comes with a posting
-  time (noon, 3 PM, 7 PM or 9:30 PM ET, about 3 hours apart). On Nov 14 six posts in one day, two from one stream,
+  time (5:30 PM, 8 PM or 10:30 PM ET, 2.5 hours apart; Dec 15: evening and late-night posts beat our typical TikTok,
+  afternoon ones got ~0). On Nov 14 six posts in one day, two from one stream,
   left the last three at 0-19 views while the first batch got 2,138.
 - Stock or cut-off titles never reach a caption: "xQc Can't Believe What Just Happened" becomes the line he actually
   says, and first-person stream titles are retold ("REVEALING MY NEW FORTNITE ICON SKIN" -> "Revealing His New...").
+- New TikTok account (Dec 2026): sign in with `python channel_builder.py tiktok-auth --enable --stats` on the PC,
+  then `python cloud_setup.py`. The cloud run swaps in the new login even though it caches the old one (it compares
+  the account id), and the builder notices the new account, clears the old account's reach hold and warms it up:
+  1 draft a day for the first week, 2 a day the second week, then 3 (`TIKTOK_WARMUP`).
 - Clips under 9 seconds don't go to TikTok (they can't hold a viewer, and inbox drafts are capped at 5 a day).
 - The on-screen hook sits 250px from the top so TikTok's "Following | For You" tabs don't cover it.
 - `direct`: posts on its own, with the caption. Until TikTok audits the app, posts are private-only, and the

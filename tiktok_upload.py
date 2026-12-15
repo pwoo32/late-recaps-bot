@@ -220,6 +220,14 @@ def pending_inbox_drafts(builder_dir, exclude_queue=None, now=None, stop_at=MAX_
     return pending, unknown
 
 
+def open_id():
+    """The signed-in TikTok account's id (TikTok returns it with every token), or None when not signed in. The
+    builder uses it to notice a new account and start its warm-up."""
+    if not TOKEN_FILE.exists():
+        return None
+    return json.loads(TOKEN_FILE.read_text(encoding="utf-8-sig")).get("open_id")
+
+
 def can_read_stats():
     """True when the saved login includes video.list (TikTok returns the granted scopes with the token)."""
     if not TOKEN_FILE.exists():
