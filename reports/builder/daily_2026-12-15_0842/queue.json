@@ -1,0 +1,338 @@
+[
+ {
+  "id": 1,
+  "source": "lacy",
+  "creator": "Lacy",
+  "platform": "twitch",
+  "video_id": "2958812339",
+  "video_title": "SILKY FALLS LMAO",
+  "url": "https://www.twitch.tv/videos/2958812339?t=1h51m52s",
+  "moment": "1:51:52",
+  "start": 6706,
+  "end": 6736,
+  "rank": 14.96,
+  "signal": "Twitch clip, 1,023 views (94/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "SILKY FALLS LMAO"
+  ],
+  "stream_age_h": 10.9,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.52,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Lacy clips pull 44,226 views/hour this week, up 421% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Lacy"
+   },
+   "analytics": {
+    "score": 0.52,
+    "why": "Lacy clips spread 1.0x our typical clip; no clear premise, may be visual-only; stream is 11h old (fresh)"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 94/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Lacy At Silky Falls 😭\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-15T08:42:47Z",
+  "council_why": "Lacy's clips have the highest view rate and are trending significantly, with strong engagement and a fresh stream.",
+  "post_utc": "2026-12-15 20:00",
+  "post_local": "Tue 03:00 PM ET",
+  "title": "Lacy Watches Silky Fall Mid Stream 😭💀",
+  "hook": "HE DID NOT SEE IT COMING",
+  "context": "Lacy and Silky talking live on stream",
+  "take": "Right in the middle of hyping up their future, Silky completely wipes out and ruins the entire speech.",
+  "summary": "Lacy watches Silky take a sudden fall live on stream while they talk. Silky loses his balance right as they hype each other up.",
+  "tiktok_caption": "Lacy could not hold it together when Silky took this fall live on stream",
+  "hashtags": [
+   "#lacy",
+   "#shorts",
+   "#clips"
+  ],
+  "tags": [
+   "Lacy",
+   "Silky",
+   "Lacy and Silky",
+   "Silky falls",
+   "FaZe Lacy",
+   "Lacy stream",
+   "funny streamer moments",
+   "streamer falls",
+   "Twitch clips"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Lacy watches Silky take a sudden fall live on stream while they talk. Silky loses his balance right as they hype each other up.\n\nFull stream by Lacy: https://www.twitch.tv/videos/2958812339?t=1h51m52s\nGo support Lacy, all credit to them.\n\n#lacy #shorts #clips",
+  "key": "2958812339@223",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Silky tried to act smooth right after, but there is no recovering from a wipeout like that.",
+  "aside": "He was mid-sentence trying to look cool right before gravity hit.",
+  "aside_after": "Yo, let's do it",
+  "script_source": "transcript",
+  "upload_tags": [
+   "Lacy",
+   "Silky",
+   "Lacy and Silky",
+   "Silky falls",
+   "FaZe Lacy",
+   "Lacy stream",
+   "funny streamer moments",
+   "streamer falls",
+   "Twitch clips",
+   "lacy",
+   "shorts"
+  ],
+  "held": "copyright: only 24% of the clip is speech (likely music or noise, and nothing to react to)"
+ },
+ {
+  "id": 2,
+  "source": "xqc",
+  "creator": "xQc",
+  "platform": "kick_clip",
+  "video_id": "clip_01M9RWV6NCVQZMS3PN6M5ZTZCE",
+  "video_title": "After 4 hours of prompting, x reviews his game",
+  "url": "https://kick.com/xqc/clips/clip_01M9RWV6NCVQZMS3PN6M5ZTZCE",
+  "moment": "0:00",
+  "start": 0,
+  "end": 31,
+  "rank": 16.09,
+  "signal": "Twitch clip, 6,027 views (183/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "After 4 hours of prompting, x reviews his game"
+  ],
+  "stream_age_h": 32.9,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "crop43",
+   "test": "layout"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.36,
+   "live": 0.11,
+   "script": 0.6,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "xQc clips pull 819 views/hour this week, up 1638% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with xQc"
+   },
+   "analytics": {
+    "score": 0.36,
+    "why": "xQc clips spread 0.7x our typical clip; no clear premise, may be visual-only; stream is 33h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 183/h"
+   },
+   "script": {
+    "score": 0.6,
+    "why": "draft title: \"xQc: \"After 4 Hours of Prompting, X Reviews His Game\" 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-15T08:42:47Z",
+  "council_why": "xQc's clips are showing a strong upward trend in view rates, and the stream is still fresh, indicating potential for high engagement.",
+  "post_utc": "2026-12-15 13:00",
+  "post_local": "Tue 08:00 AM ET",
+  "title": "xQc Reviews His AI Built Game After 4 Hours 😭",
+  "hook": "4 HOURS OF PROMPTING LATER...",
+  "context": "xQc finally reviews the game his AI generated after four straight hours.",
+  "take": "Four hours of nonstop AI prompting comes down to this single moment, proving he should probably stick to streaming.",
+  "summary": "xQc finally tests and reviews the custom game he spent four hours prompting an AI to build on stream.",
+  "tiktok_caption": "xQc spent 4 hours using AI to make a game and this was the final result",
+  "hashtags": [
+   "#xqc",
+   "#shorts",
+   "#funny"
+  ],
+  "tags": [
+   "xQc",
+   "xQc react",
+   "xQc AI game",
+   "xQc stream",
+   "xQc gaming",
+   "xQc clips",
+   "AI game dev",
+   "xQc funny moments"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "xQc finally tests and reviews the custom game he spent four hours prompting an AI to build on stream.\n\nFull stream by xQc: https://kick.com/xqc/clips/clip_01M9RWV6NCVQZMS3PN6M5ZTZCE\nGo support xQc, all credit to them.\n\n#xqc #shorts #funny",
+  "key": "clip_01M9RWV6NCVQZMS3PN6M5ZTZCE@0",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Spending half a stream prompting an AI just to end up with this might be his worst project yet.",
+  "aside": "He spent four straight hours prompting AI to build this entire game.",
+  "aside_after": "Save me a seat.",
+  "script_source": "transcript",
+  "upload_tags": [
+   "xQc",
+   "xQc react",
+   "xQc AI game",
+   "xQc stream",
+   "xQc gaming",
+   "xQc clips",
+   "AI game dev",
+   "xQc funny moments",
+   "xqc",
+   "shorts"
+  ],
+  "held": "originality: only 11 words are said in the clip, too little to comment on; copyright: only 8% of the clip is speech (likely music or noise, and nothing to react to)"
+ },
+ {
+  "id": 3,
+  "source": "n3on",
+  "creator": "N3on",
+  "platform": "kick_clip",
+  "video_id": "clip_01M9Q63VEMWYZXV470V2AKD77D",
+  "video_title": "N3on new hair cut",
+  "url": "https://kick.com/n3on/clips/clip_01M9Q63VEMWYZXV470V2AKD77D",
+  "moment": "0:00",
+  "start": 0,
+  "end": 35,
+  "rank": 10.71,
+  "signal": "Twitch clip, 1,169 views (24/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "N3on new hair cut"
+  ],
+  "stream_age_h": 48.9,
+  "spike": false,
+  "recipe": {
+   "length": 35,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "length"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.31,
+   "live": 0.1,
+   "script": 0.6,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "N3on clips pull 456 views/hour this week, up 911% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with N3on"
+   },
+   "analytics": {
+    "score": 0.31,
+    "why": "N3on clips spread 0.7x our typical clip; no clear premise, may be visual-only; stream is 49h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 24/h"
+   },
+   "script": {
+    "score": 0.6,
+    "why": "draft title: \"N3on: \"New Hair Cut\" 🔥\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-15T08:42:47Z",
+  "council_why": "N3on's clips, while not as high in view rate as Lacy's, are still trending positively and have a clear visual premise, making them appealing to the audience.",
+  "post_utc": "2026-12-15 17:00",
+  "post_local": "Tue 12:00 PM ET",
+  "title": "N3on And Golden Ring Go Crazy 🔥",
+  "hook": "WAIT FOR GOLDEN RING",
+  "context": "N3on live on Kick, with Golden Ring",
+  "take": "The exchange between N3on and Golden Ring is the story here; watch the reaction.",
+  "summary": "N3on during \"N3on new hair cut\" with Golden Ring, Welcome. N3on new hair cut.",
+  "tiktok_caption": "N3on And Golden Ring Go Crazy | new hair cut 🔥 Is this the cleanest one yet?",
+  "hashtags": [
+   "#n3on",
+   "#goldenring",
+   "#haircut"
+  ],
+  "tags": [
+   "n3on",
+   "neon",
+   "golden ring",
+   "welcome",
+   "n3on clips",
+   "streamer clips"
+  ],
+  "draft": false,
+  "writer": "free",
+  "description": "N3on during \"N3on new hair cut\" with Golden Ring, Welcome. N3on new hair cut.\n\nFull stream by N3on: https://kick.com/n3on/clips/clip_01M9Q63VEMWYZXV470V2AKD77D\nGo support N3on, all credit to them.\n\n#n3on #goldenring #haircut #shorts",
+  "key": "clip_01M9Q63VEMWYZXV470V2AKD77D@0",
+  "permission": "official paid clipping program via his Discord (creatordb.app, 2026)",
+  "payoff": "Rate how N3on handled Golden Ring there, one to ten.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "transcript",
+  "upload_tags": [
+   "n3on",
+   "neon",
+   "golden ring",
+   "welcome",
+   "n3on clips",
+   "streamer clips",
+   "shorts"
+  ],
+  "held": "originality: template narration (\"is the story here\"); YouTube counts template voice-overs as adding nothing; originality: the script came from the fill-in writer, not a model, so the narration is a template (set GEMINI_API_KEY or GROQ_API_KEY, both free)"
+ }
+]

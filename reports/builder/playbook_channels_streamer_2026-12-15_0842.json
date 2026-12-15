@@ -1,0 +1,346 @@
+{
+ "study_run": "channels_streamer_2026-12-15_0842",
+ "median_seconds": 25,
+ "length": [
+  {
+   "bucket": "0-15s",
+   "videos": 106,
+   "channels": 6,
+   "median_views": 689554,
+   "median_lift": 1.0
+  },
+  {
+   "bucket": "15-30s",
+   "videos": 237,
+   "channels": 10,
+   "median_views": 569107,
+   "median_lift": 1.0
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 114,
+   "channels": 8,
+   "median_views": 401573,
+   "median_lift": 0.89
+  },
+  {
+   "bucket": "45-60s",
+   "videos": 40,
+   "channels": 4,
+   "median_views": 5388705,
+   "median_lift": 1.31
+  }
+ ],
+ "cadence_median": 1.145,
+ "cadence_p75": 1.41,
+ "top_hours": [
+  [
+   4,
+   3.3227181979948788
+  ],
+  [
+   5,
+   2.7790331659642593
+  ],
+  [
+   20,
+   2.778598299821808
+  ],
+  [
+   22,
+   1.5018117053113897
+  ]
+ ],
+ "hashtags": [
+  [
+   "#ishowspeed",
+   255
+  ],
+  [
+   "#edit",
+   249
+  ],
+  [
+   "#shorts",
+   230
+  ],
+  [
+   "#kaicenat",
+   225
+  ],
+  [
+   "#rakai",
+   120
+  ],
+  [
+   "#ray",
+   84
+  ],
+  [
+   "#funny",
+   74
+  ],
+  [
+   "#viral",
+   50
+  ],
+  [
+   "#memes",
+   50
+  ],
+  [
+   "#trending",
+   49
+  ],
+  [
+   "#clips",
+   49
+  ],
+  [
+   "#fyp",
+   49
+  ]
+ ],
+ "hooks": [
+  [
+   "kai cenat was",
+   2
+  ],
+  [
+   "tota got his",
+   2
+  ],
+  [
+   "kai cenat came",
+   2
+  ],
+  [
+   "they laughed at",
+   2
+  ],
+  [
+   "bro actually risked",
+   2
+  ]
+ ],
+ "title_chars": 46,
+ "title_cmp": {
+  "emoji": [
+   0.95,
+   0.92
+  ],
+  "question": [
+   0.03,
+   0.07
+  ],
+  "exclaim": [
+   0.14,
+   0.11
+  ],
+  "number": [
+   0.09,
+   0.08
+  ],
+  "quote": [
+   0.03,
+   0.03
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.0
+  ]
+ },
+ "sources": [
+  [
+   "ishowspeed",
+   121
+  ],
+  [
+   "kaicenat",
+   84
+  ],
+  [
+   "rakai",
+   68
+  ],
+  [
+   "tota",
+   41
+  ],
+  [
+   "avengers",
+   16
+  ],
+  [
+   "gta 6",
+   14
+  ],
+  [
+   "meme",
+   11
+  ],
+  [
+   "ronaldo",
+   9
+  ],
+  [
+   "fanum",
+   8
+  ],
+  [
+   "reece",
+   8
+  ],
+  [
+   "rayquan",
+   6
+  ],
+  [
+   "druski",
+   6
+  ],
+  [
+   "agent00",
+   6
+  ],
+  [
+   "cameraman",
+   5
+  ],
+  [
+   "pudgie",
+   5
+  ]
+ ],
+ "winners": [
+  {
+   "title": "She Was Waiting For This Day\ud83e\udd76\ud83d\ude02",
+   "views": 38468979,
+   "lift": 417.4,
+   "seconds": 47,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Jeffy Knows Ball Fr\ud83d\ude02\ud83d\ude02",
+   "views": 26577939,
+   "lift": 288.4,
+   "seconds": 23,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Speed Made Sure His Fan Got His Phone Back \u2764\ufe0f#ishowspeed #edit",
+   "views": 26349030,
+   "lift": 264.0,
+   "seconds": 30,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "iShowSpeed's Most Expensive Gift Ever\u2764\ufe0f\u200d\ud83e\ude79\u2764\ufe0f\u200d\ud83e\ude79",
+   "views": 20827292,
+   "lift": 226.0,
+   "seconds": 51,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Gave The Gift To The Right Person\u2764\ufe0f\u200d\ud83e\ude79\u2764\ufe0f\u200d\ud83e\ude79",
+   "views": 18007036,
+   "lift": 195.4,
+   "seconds": 56,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Kai Cenat\u2019s Cameraman Has WAY Too Much Aura \ud83d\ude2d\ud83d\udc80",
+   "views": 22172898,
+   "lift": 173.3,
+   "seconds": 10,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "iShowSpeed Spread Love Even After All That\ud83d\udcaf\u2764\ufe0f\u200d\ud83e\ude79",
+   "views": 13878009,
+   "lift": 150.6,
+   "seconds": 46,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Bro Can't Hide from Chat\ud83d\ude02\ud83d\ude02",
+   "views": 11346739,
+   "lift": 123.1,
+   "seconds": 26,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Druski DESTROYED Kevin Hart\u2019s $600,000 Chair \ud83d\udc80",
+   "views": 12409893,
+   "lift": 97.0,
+   "seconds": 13,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "iShowSpeed Got \"5 Star Skill Moves\"\ud83d\udc80\ud83d\ude2d",
+   "views": 8586003,
+   "lift": 93.2,
+   "seconds": 24,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Henry a Real One For That\ud83d\udc96\ud83d\udcaf",
+   "views": 8466680,
+   "lift": 91.9,
+   "seconds": 42,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Speed Lost His Shoes But His Fan Did Something Amazing \u2764\ufe0f#ishowspeed #edit",
+   "views": 7246696,
+   "lift": 72.6,
+   "seconds": 32,
+   "channel": "speed zone 313"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "speed zone 313",
+   "age_months": 5.1,
+   "median_views": 99801,
+   "views_30d": 66725286,
+   "uploads_per_day": 1.43
+  },
+  {
+   "name": "Nexxo Recaps",
+   "age_months": 11.2,
+   "median_views": 2764696,
+   "views_30d": 32149647,
+   "uploads_per_day": 0.68
+  },
+  {
+   "name": "Storm Origin ",
+   "age_months": 2.9,
+   "median_views": 42121,
+   "views_30d": 28034711,
+   "uploads_per_day": 0.64
+  },
+  {
+   "name": "StreamCoreHub",
+   "age_months": 3.4,
+   "median_views": 59757,
+   "views_30d": 25325302,
+   "uploads_per_day": 1.29
+  },
+  {
+   "name": "JZBN",
+   "age_months": 3.9,
+   "median_views": 48025,
+   "views_30d": 23376813,
+   "uploads_per_day": 1.01
+  },
+  {
+   "name": "Clip Volume",
+   "age_months": 4.2,
+   "median_views": 3651,
+   "views_30d": 21094042,
+   "uploads_per_day": 0.57
+  }
+ ],
+ "benchmark_median_views": 53891
+}
