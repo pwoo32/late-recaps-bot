@@ -2,23 +2,23 @@
  "source_weight": {
   "jynxzi": 2.99,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.83,
-  "stableronaldo": 0.43,
+  "ishowspeed": 0.74,
+  "stableronaldo": 0.38,
   "caseoh": 2.99,
-  "xqc": 0.41,
-  "lacy": 2.89,
-  "theburntpeanut": 1.24
+  "xqc": 0.37,
+  "lacy": 2.93,
+  "theburntpeanut": 1.18
  },
  "slot_weight": {
   "2": 0.67,
   "21": 2.42,
-  "8": 0.32,
+  "8": 0.31,
   "4": 0.31,
-  "22": 1.58,
-  "17": 2.67,
-  "6": 2.5,
+  "22": 1.43,
+  "17": 2.8,
+  "6": 2.22,
   "1": 0.31,
-  "5": 0.85,
+  "5": 0.75,
   "13": 2.99
  },
  "used_moments": [
@@ -234,7 +234,10 @@
   "clip_01M9Q63VEMWYZXV470V2AKD77D@0",
   "2958185384@20",
   "clip_01M9VCFJTZ2NRF3CW8RBNX8051@0",
-  "2959157269@120"
+  "2959157269@120",
+  "2959784436@784",
+  "1VzGG4jsQhc@384",
+  "2957140978@208"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -4357,6 +4360,87 @@
     "script": 0.35,
     "audience": 0.5
    }
+  },
+  "2959784436@784": {
+   "title": "xQc Discovers Hasan And Asmongold AI Anime \ud83d\ude2d",
+   "source": "xqc",
+   "post_utc": "2026-12-16 13:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.53,
+    "live": 0.31,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "1VzGG4jsQhc@384": {
+   "title": "Jynxzi Announces Tomorrow's Schedule Mid Solo Queue \ud83d\ude2d",
+   "source": "jynxzi",
+   "post_utc": "2026-12-16 06:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 2,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "caption_words"
+   },
+   "council": {
+    "trend": 0.17,
+    "study": 0.25,
+    "analytics": 0.76,
+    "live": 0.55,
+    "script": 1.0,
+    "audience": 0.5
+   },
+   "video_id": "sbDArQU-yu0",
+   "words": [
+    "announces",
+    "announcing",
+    "diamond",
+    "grinding",
+    "queue",
+    "round",
+    "schedule",
+    "solo",
+    "tomorrow",
+    "tomorrow's",
+    "yooo",
+    "yoooo"
+   ]
+  },
+  "2957140978@208": {
+   "title": "Peanut Finds Out Why His Speedrun Did Not Count \ud83d\ude2d",
+   "source": "theburntpeanut",
+   "post_utc": "2026-12-16 17:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.35,
+    "layout": "face34",
+    "test": "gap"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.56,
+    "live": 0.1,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -4544,9 +4628,14 @@
  },
  "own_results": [
   {
+   "title": "Lacy Finds Out Another Streamer Denied Watching Him \ud83d\ude2d",
+   "views": 24,
+   "lift": 4.8
+  },
+  {
    "title": "Peanut Defends His Joke Setup Mid Stream \ud83d\ude2d",
    "views": 5,
-   "lift": 1.25
+   "lift": 1.0
   },
   {
    "title": "Jynxzi Freezes Stream Playing Post Malone \ud83d\ude2d\ud83d\udc80",
@@ -4556,7 +4645,7 @@
   {
    "title": "CaseOh Spots The Creature Moving Mid Game \ud83d\ude2d",
    "views": 21,
-   "lift": 5.25
+   "lift": 4.2
   },
   {
    "title": "xQc Calls Out GTA 6 30fps Haters \ud83d\udc80",
@@ -4566,7 +4655,7 @@
   {
    "title": "Speed Spots His Favorite Uncle In Shanghai \ud83d\ude2d",
    "views": 32,
-   "lift": 8.0
+   "lift": 6.4
   },
   {
    "title": "Jynxzi Catches Fan Trying To Enter His Hotel Room \ud83d\ude2d",
@@ -4576,42 +4665,42 @@
   {
    "title": "CaseOh Defends Josh Getting Snapped Up \ud83d\ude2d",
    "views": 9,
-   "lift": 2.25
+   "lift": 1.8
   },
   {
    "title": "Jynxzi Shows Hoodie Aura \ud83d\ude02",
    "views": 4,
-   "lift": 1.0
+   "lift": 0.8
   },
   {
    "title": "Lacy Defends Yugi In The FaZe Courthouse \ud83d\ude2d",
    "views": 23,
-   "lift": 5.75
+   "lift": 4.6
   },
   {
    "title": "Jynxzi Prepares For Vegas Flight \u2708\ufe0f\ud83d\ude02",
    "views": 36,
-   "lift": 9.0
+   "lift": 7.2
   },
   {
    "title": "Speed Announces Dream Comeback \ud83c\udf89",
    "views": 8,
-   "lift": 2.0
+   "lift": 1.6
   },
   {
    "title": "CaseOh Forgets Who He Invited Over Mid Game \ud83d\ude2d",
    "views": 18,
-   "lift": 4.5
+   "lift": 3.6
   },
   {
    "title": "Jynxzi Reacts To Unexpected GTA Footage \ud83d\ude2d",
    "views": 26,
-   "lift": 6.5
+   "lift": 5.2
   },
   {
    "title": "xQc Calls Out Nick Eh 30 Over News Drama \ud83d\ude2d",
    "views": 11,
-   "lift": 2.75
+   "lift": 2.2
   },
   {
    "title": "Lacy Regrets Buying A $38 Drone \ud83d\ude2d",
@@ -4621,42 +4710,42 @@
   {
    "title": "Peanut Finds Out If Lucia Got In \ud83d\udeaa\ud83d\udc40",
    "views": 6,
-   "lift": 1.5
+   "lift": 1.2
   },
   {
    "title": "Jynxzi Tries Double Flanking In Legends Division \ud83d\ude2d",
    "views": 38,
-   "lift": 9.5
+   "lift": 7.6
   },
   {
    "title": "Speed Listens To The 2011 Jupiter Incident \ud83d\ude2d",
    "views": 153,
-   "lift": 38.25
+   "lift": 30.6
   },
   {
    "title": "Speed Asks Usain Bolt If He Can Go Pro \ud83c\udfc3\u26a1",
    "views": 3,
-   "lift": 0.75
+   "lift": 0.6
   },
   {
    "title": "Speed Crashes GTA 6 Before Saving \ud83d\ude2d",
    "views": 2,
-   "lift": 0.5
+   "lift": 0.4
   },
   {
    "title": "Jynxzi Raids AngryGingers After Ending His GTA 6 Stream \ud83d\ude2d",
    "views": 102,
-   "lift": 25.5
+   "lift": 20.4
   },
   {
    "title": "Speed Overwrites His 98% GTA 6 Save File \ud83d\udc80\ud83d\ude2d",
    "views": 2,
-   "lift": 0.5
+   "lift": 0.4
   },
   {
    "title": "Speed Finishes GTA 6 After 52 Hours Awake \ud83d\ude2d",
    "views": 3,
-   "lift": 0.75
+   "lift": 0.6
   },
   {
    "title": "Speed Reacts To Bag In GTA 6 \ud83d\ude2d",
@@ -4671,12 +4760,12 @@
   {
    "title": "Dinah Starts The Stream Laughing Uncontrollably \ud83d\ude2d\ud83d\ude02",
    "views": 8,
-   "lift": 2.0
+   "lift": 1.6
   },
   {
    "title": "CaseOh Get Jump Scared Mid Game \ud83d\ude2d",
    "views": 16,
-   "lift": 4.0
+   "lift": 3.2
   },
   {
    "title": "Ronaldo Locks In During Exterminauts Interview \ud83d\udc80",
@@ -4686,12 +4775,7 @@
   {
    "title": "Ronaldo Watches His Smooth Emily Interview \ud83d\ude2d",
    "views": 3,
-   "lift": 0.75
-  },
-  {
-   "title": "Jynxzi Wins Gamer Of The Year At The Streamer Awards \ud83c\udfc6\ud83d\udd25",
-   "views": 58,
-   "lift": 14.5
+   "lift": 0.6
   }
  ],
  "tiktok": {
@@ -4709,7 +4793,6 @@
   }
  },
  "chat_spikes": {
-  "5tdj53ioJ-c": [],
   "UgAvjzb6o2g": [
    {
     "t": 23914,
@@ -5939,6 +6022,79 @@
     "msgs": 26,
     "sample": [
      "wtf"
+    ]
+   }
+  ],
+  "H4_YoSpIPE4": [
+   {
+    "t": 6659,
+    "ratio": 9.0,
+    "msgs": 102,
+    "sample": [
+     "yooooooooo",
+     "yooo",
+     "Yoooo",
+     "yo ",
+     "w"
+    ]
+   },
+   {
+    "t": 3239,
+    "ratio": 8.4,
+    "msgs": 219,
+    "sample": [
+     "YO",
+     "W STREAM JODDY",
+     "w",
+     "yo",
+     "love you bro"
+    ]
+   },
+   {
+    "t": 59,
+    "ratio": 6.3,
+    "msgs": 98,
+    "sample": [
+     "yooooooooooooo",
+     "Yoo",
+     "W",
+     "yo",
+     "Yoooooo"
+    ]
+   },
+   {
+    "t": 1429,
+    "ratio": 6.3,
+    "msgs": 93,
+    "sample": [
+     "Yooooooooo",
+     "????",
+     "???????",
+     "WTF :skull_and_crossbones::grinning_face_with_sweat::grinning_face_with_sweat::grinning_face_with_sweat::grinning_face_with_sweat:",
+     "BROOOO NOOOO"
+    ]
+   },
+   {
+    "t": 17934,
+    "ratio": 5.9,
+    "msgs": 41,
+    "sample": [
+     "BRO U ARE NOT READING YT",
+     "w yt chat ",
+     "yo junk what should i doordash for food rn?",
+     "w yt"
+    ]
+   },
+   {
+    "t": 3749,
+    "ratio": 5.6,
+    "msgs": 134,
+    "sample": [
+     "What are you doing what are you doing",
+     "yo",
+     "yo..",
+     "LMAOOOOO",
+     "lmao"
     ]
    }
   ]

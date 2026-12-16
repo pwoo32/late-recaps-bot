@@ -1,0 +1,350 @@
+{
+ "study_run": "channels_streamer_2026-12-16_0505",
+ "median_seconds": 30,
+ "length": [
+  {
+   "bucket": "0-15s",
+   "videos": 66,
+   "channels": 4,
+   "median_views": 886473,
+   "median_lift": 1.08
+  },
+  {
+   "bucket": "15-30s",
+   "videos": 196,
+   "channels": 10,
+   "median_views": 534496,
+   "median_lift": 0.94
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 136,
+   "channels": 9,
+   "median_views": 243618,
+   "median_lift": 1.02
+  },
+  {
+   "bucket": "45-60s",
+   "videos": 96,
+   "channels": 6,
+   "median_views": 109406,
+   "median_lift": 1.04
+  }
+ ],
+ "cadence_median": 0.855,
+ "cadence_p75": 1.4175,
+ "top_hours": [
+  [
+   4,
+   3.317505659157055
+  ],
+  [
+   5,
+   1.6608601918723724
+  ],
+  [
+   20,
+   1.5037930100243837
+  ],
+  [
+   2,
+   1.4513253406356827
+  ]
+ ],
+ "hashtags": [
+  [
+   "#ishowspeed",
+   304
+  ],
+  [
+   "#edit",
+   255
+  ],
+  [
+   "#shorts",
+   159
+  ],
+  [
+   "#kaicenat",
+   147
+  ],
+  [
+   "#rakai",
+   76
+  ],
+  [
+   "#memes",
+   51
+  ],
+  [
+   "#ray",
+   49
+  ],
+  [
+   "#funnymemes",
+   46
+  ],
+  [
+   "#aura",
+   37
+  ],
+  [
+   "#streamer",
+   37
+  ],
+  [
+   "#meme",
+   35
+  ],
+  [
+   "#gelnox",
+   35
+  ]
+ ],
+ "hooks": [
+  [
+   "ishowspeed gets shocked",
+   2
+  ],
+  [
+   "speed is the",
+   2
+  ],
+  [
+   "this is how",
+   2
+  ],
+  [
+   "kai cenat came",
+   2
+  ],
+  [
+   "they laughed at",
+   2
+  ],
+  [
+   "bro actually risked",
+   2
+  ]
+ ],
+ "title_chars": 48,
+ "title_cmp": {
+  "emoji": [
+   0.95,
+   0.88
+  ],
+  "question": [
+   0.06,
+   0.09
+  ],
+  "exclaim": [
+   0.15,
+   0.18
+  ],
+  "number": [
+   0.06,
+   0.11
+  ],
+  "quote": [
+   0.03,
+   0.03
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.0
+  ]
+ },
+ "sources": [
+  [
+   "ishowspeed",
+   171
+  ],
+  [
+   "kai cenat",
+   69
+  ],
+  [
+   "rakai",
+   39
+  ],
+  [
+   "avengers",
+   17
+  ],
+  [
+   "gta 6",
+   17
+  ],
+  [
+   "meme",
+   12
+  ],
+  [
+   "ronaldo",
+   10
+  ],
+  [
+   "spiderman",
+   9
+  ],
+  [
+   "crazy",
+   9
+  ],
+  [
+   "mrbeast",
+   8
+  ],
+  [
+   "wholesome",
+   8
+  ],
+  [
+   "kindness",
+   6
+  ],
+  [
+   "neon",
+   6
+  ],
+  [
+   "magician",
+   6
+  ],
+  [
+   "gift",
+   5
+  ]
+ ],
+ "winners": [
+  {
+   "title": "IShowSpeed Gets SHOCKED by INSANE HUMANOID ROBOTS in China! \ud83e\udd2f\ud83e\udd16",
+   "views": 32680895,
+   "lift": 881.9,
+   "seconds": 60,
+   "channel": "Speedyshorts"
+  },
+  {
+   "title": "IShowSpeed KICKS a Chinese Robot\u2026 BUT IT WON'T STAY DOWN! \ud83d\ude2d\ud83e\udd16",
+   "views": 17489949,
+   "lift": 472.0,
+   "seconds": 60,
+   "channel": "Speedyshorts"
+  },
+  {
+   "title": "She Was Waiting For This Day\ud83e\udd76\ud83d\ude02",
+   "views": 39173258,
+   "lift": 422.3,
+   "seconds": 47,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Jeffy Knows Ball Fr\ud83d\ude02\ud83d\ude02",
+   "views": 26953142,
+   "lift": 290.5,
+   "seconds": 23,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Speed Made Sure His Fan Got His Phone Back \u2764\ufe0f#ishowspeed #edit",
+   "views": 26868732,
+   "lift": 268.3,
+   "seconds": 30,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Mateo\u2019s Aura Is on Another Level \ud83e\udd76\ud83d\udd25",
+   "views": 17764823,
+   "lift": 267.4,
+   "seconds": 33,
+   "channel": "Insane"
+  },
+  {
+   "title": "Is This Really Magic?\ud83d\ude10 #kaicenat #magic #magician #iphone #tesla #tricks",
+   "views": 17726492,
+   "lift": 266.8,
+   "seconds": 26,
+   "channel": "Insane"
+  },
+  {
+   "title": "iShowSpeed's Most Expensive Gift Ever\u2764\ufe0f\u200d\ud83e\ude79\u2764\ufe0f\u200d\ud83e\ude79",
+   "views": 20991884,
+   "lift": 226.3,
+   "seconds": 51,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Gave The Gift To The Right Person\u2764\ufe0f\u200d\ud83e\ude79\u2764\ufe0f\u200d\ud83e\ude79",
+   "views": 18328809,
+   "lift": 197.6,
+   "seconds": 56,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Imagine If They Had Given Joe a Chance\u2026 \ud83d\ude2d\ud83d\udc94",
+   "views": 12629015,
+   "lift": 190.1,
+   "seconds": 37,
+   "channel": "Insane"
+  },
+  {
+   "title": "SPEED IS THE NEXT LEBRON?!\ud83e\udd2f\ud83c\udfc0 #ishowspeed #basketball #lebronjames #dunk",
+   "views": 11968064,
+   "lift": 180.1,
+   "seconds": 57,
+   "channel": "Insane"
+  },
+  {
+   "title": "iShowSpeed Spread Love Even After All That\ud83d\udcaf\u2764\ufe0f\u200d\ud83e\ude79",
+   "views": 14015844,
+   "lift": 151.1,
+   "seconds": 46,
+   "channel": "ViralSprint"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "speed zone 313",
+   "age_months": 5.1,
+   "median_views": 100133,
+   "views_30d": 67500458,
+   "uploads_per_day": 1.44
+  },
+  {
+   "name": "Nexxo Recaps",
+   "age_months": 11.2,
+   "median_views": 2529835,
+   "views_30d": 32307524,
+   "uploads_per_day": 0.68
+  },
+  {
+   "name": "Storm Origin ",
+   "age_months": 3.0,
+   "median_views": 42811,
+   "views_30d": 28104494,
+   "uploads_per_day": 0.64
+  },
+  {
+   "name": "JZBN",
+   "age_months": 3.9,
+   "median_views": 52152,
+   "views_30d": 27772418,
+   "uploads_per_day": 1.01
+  },
+  {
+   "name": "StreamCoreHub",
+   "age_months": 3.5,
+   "median_views": 59948,
+   "views_30d": 26098478,
+   "uploads_per_day": 1.26
+  },
+  {
+   "name": "Clip Volume",
+   "age_months": 4.2,
+   "median_views": 3666,
+   "views_30d": 21637891,
+   "uploads_per_day": 0.56
+  }
+ ],
+ "benchmark_median_views": 42811
+}

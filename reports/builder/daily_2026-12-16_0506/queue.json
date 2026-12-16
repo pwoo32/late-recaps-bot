@@ -1,0 +1,347 @@
+[
+ {
+  "id": 1,
+  "source": "xqc",
+  "creator": "xQc",
+  "platform": "twitch",
+  "video_id": "2959784436",
+  "video_title": "xqc's AI slop anime accidentally turns hasan and asmongold gay",
+  "url": "https://www.twitch.tv/videos/2959784436?t=6h32m28s",
+  "moment": "6:32:28",
+  "start": 23542,
+  "end": 23572,
+  "rank": 17.85,
+  "signal": "Twitch clip, 4,219 views (4,248/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "xqc's AI slop anime accidentally turns hasan and asmongold gay"
+  ],
+  "stream_age_h": 1.0,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.53,
+   "live": 0.31,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "xQc clips pull 18,066 views/hour this week, up 1984% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with xQc"
+   },
+   "analytics": {
+    "score": 0.53,
+    "why": "xQc clips spread 0.7x our typical clip; no clear premise, may be visual-only; stream is 1h old (fresh)"
+   },
+   "live": {
+    "score": 0.31,
+    "why": "Twitch clip at 4,248/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"xQc At Xqc's AI Slop Anime 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-16T05:06:33Z",
+  "council_why": "xQc's clips have a significantly higher view rate and engagement, and the stream is fresh, which could drive more views.",
+  "post_utc": "2026-12-16 13:00",
+  "post_local": "Wed 08:00 AM ET",
+  "title": "xQc Generates Hasan And Asmongold AI Anime 😭",
+  "hook": "THE PROMPT WENT TOO FAR",
+  "context": "xQc is testing custom AI anime prompts live on stream",
+  "take": "He spent twenty minutes refining this AI generator, but tweaking one single setting completely derailed the whole scene.",
+  "summary": "xQc tests an AI anime generator on stream and accidentally pairs Hasan and Asmongold together. He immediately realizes his custom prompts went way too far.",
+  "tiktok_caption": "xQc realizes he put way too many details into his AI anime generator",
+  "hashtags": [
+   "#shorts",
+   "#streamer",
+   "#meme"
+  ],
+  "tags": [
+   "xQc",
+   "xQc clips",
+   "Hasan",
+   "Asmongold",
+   "AI anime",
+   "xQc react",
+   "Twitch clips",
+   "xQc AI slop"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "xQc tests an AI anime generator on stream and accidentally pairs Hasan and Asmongold together. He immediately realizes his custom prompts went way too far.\n\nFull stream by xQc: https://www.twitch.tv/videos/2959784436?t=6h32m28s\nGo support xQc, all credit to them.\n\n#shorts #streamer #meme #xqc",
+  "key": "2959784436@784",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "That is what happens when you let an algorithm decide how streamer rivalries get settled.",
+  "aside": "He accidentally blended both streamer prompts into one single romance arc.",
+  "aside_after": "I prompted too hard",
+  "script_source": "transcript",
+  "upload_tags": [
+   "xQc",
+   "xQc clips",
+   "Hasan",
+   "Asmongold",
+   "AI anime",
+   "xQc react",
+   "Twitch clips",
+   "xQc AI slop",
+   "xqc",
+   "shorts"
+  ],
+  "held": "copyright: only 19% of the clip is speech (likely music or noise, and nothing to react to)"
+ },
+ {
+  "id": 2,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "1VzGG4jsQhc",
+  "video_title": "SOLO QUEUE TO DIAMOND",
+  "url": "https://www.youtube.com/watch?v=1VzGG4jsQhc&t=11544s",
+  "moment": "3:12:24",
+  "start": 11538,
+  "end": 11568,
+  "rank": 29.82,
+  "signal": "chat went 10.2x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "Yooo",
+   "no way",
+   "Yoooo"
+  ],
+  "stream_age_h": 26.0,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 0.17,
+   "study": 0.25,
+   "analytics": 0.76,
+   "live": 0.55,
+   "script": 1.0,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.17,
+    "why": "Jynxzi clips pull 2,076 views/hour this week, up 11% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.76,
+    "why": "Jynxzi clips spread 1.5x our typical clip; chat spike moments do 1.2x; has a spoken premise (bet/question/challenge); stream is 26h old"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 10.2x"
+   },
+   "script": {
+    "score": 1.0,
+    "why": "draft title: \"Jynxzi: \">> , What Do You Think, ?\" 😱\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-16T05:06:33Z",
+  "council_why": "Jynxzi's clip has a strong chat spike, a clear spoken premise, and the stream is relatively fresh, making it a strong contender.",
+  "post_utc": "2026-12-16 06:00",
+  "post_local": "Wed 01:00 AM ET",
+  "title": "Jynxzi Announces Tomorrow's Schedule Mid Solo Queue 😭",
+  "hook": "ANNOUNCING TOMORROW MID ROUND",
+  "context": "Jynxzi grinding solo queue to diamond on stream",
+  "take": "He has ten seconds left to close out this ranked round, but his schedule takes priority.",
+  "summary": "Jynxzi pauses mid round during his solo queue to Diamond stream to announce the Jynxzi Esports schedule and chess match. Watch his hilarious multitasking on Rainbow Six Siege.",
+  "tiktok_caption": "Jynxzi dropping tomorrow's full schedule mid round during solo queue to Diamond",
+  "hashtags": [
+   "#jynxzi",
+   "#shorts",
+   "#streamer"
+  ],
+  "tags": [
+   "Jynxzi",
+   "Jynxzi solo queue",
+   "Jynxzi diamond",
+   "Rainbow Six Siege",
+   "Jynxzi Esports",
+   "Jynxzi clips",
+   "Jynxzi chess",
+   "R6 Siege",
+   "Jynxzi funny moments"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Jynxzi pauses mid round during his solo queue to Diamond stream to announce the Jynxzi Esports schedule and chess match. Watch his hilarious multitasking on Rainbow Six Siege.\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=1VzGG4jsQhc&t=11544s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #shorts #streamer",
+  "key": "1VzGG4jsQhc@384",
+  "permission": "fan clipping tolerated; check for a Whop campaign",
+  "payoff": "He dropped an entire tournament schedule mid-round and still managed to demand callouts from the team.",
+  "aside": "He booked an esports match and chess before even checking the bomb site.",
+  "aside_after": "And we're doing chess tomorrow",
+  "script_source": "transcript",
+  "upload_tags": [
+   "Jynxzi",
+   "Jynxzi solo queue",
+   "Jynxzi diamond",
+   "Rainbow Six Siege",
+   "Jynxzi Esports",
+   "Jynxzi clips",
+   "Jynxzi chess",
+   "R6 Siege",
+   "Jynxzi funny moments",
+   "jynxzi",
+   "shorts"
+  ],
+  "youtube_id": "sbDArQU-yu0"
+ },
+ {
+  "id": 3,
+  "source": "theburntpeanut",
+  "creator": "TheBurntPeanut",
+  "platform": "twitch",
+  "video_id": "2957140978",
+  "video_title": "Run didn't count?",
+  "url": "https://www.twitch.tv/videos/2957140978?t=1h44m29s",
+  "moment": "1:44:29",
+  "start": 6263,
+  "end": 6293,
+  "rank": 10.79,
+  "signal": "Twitch clip, 1,011 views (13/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Run didn't count?"
+  ],
+  "stream_age_h": 75.3,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.35,
+   "layout": "face34",
+   "test": "gap"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.56,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Peanut clips pull 1,634 views/hour this week, up 3268% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Peanut"
+   },
+   "analytics": {
+    "score": 0.56,
+    "why": "Peanut clips spread 1.1x our typical clip; has a spoken premise (bet/question/challenge); stream is 75h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 13/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Peanut At Run Didn't Count? 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-16T05:06:33Z",
+  "council_why": "TheBurntPeanut's clip, while not as high in view rate as xQc's, has a clear spoken premise and the stream has had time to gain traction, making it a balanced choice.",
+  "post_utc": "2026-12-16 17:00",
+  "post_local": "Wed 12:00 PM ET",
+  "title": "Peanut Finds Out Why His Speedrun Did Not Count 😭",
+  "hook": "HIS ENTIRE RUN WAS INVALIDATED",
+  "context": "Peanut checking his finished speedrun rules",
+  "take": "Grinding hours for a personal best hurts enough, but discovering a tiny technicality ruined it hurts worse.",
+  "summary": "TheBurntPeanut discovers why his latest gaming speedrun attempt did not count.",
+  "tiktok_caption": "Peanut realizing his run did not count after grinding for hours",
+  "hashtags": [
+   "#streamer",
+   "#shorts",
+   "#memes"
+  ],
+  "tags": [
+   "TheBurntPeanut",
+   "Peanut",
+   "speedrun",
+   "Twitch",
+   "gaming clips",
+   "streamer fail",
+   "funny moments",
+   "run didnt count"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "TheBurntPeanut discovers why his latest gaming speedrun attempt did not count.\n\nFull stream by TheBurntPeanut: https://www.twitch.tv/videos/2957140978?t=1h44m29s\nGo support TheBurntPeanut, all credit to them.\n\n#streamer #shorts #memes #theburntpeanut #burntpeanut",
+  "key": "2957140978@208",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Spending hours chasing a leaderboard spot just to get disqualified on technicalities never gets easier.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "TheBurntPeanut",
+   "Peanut",
+   "speedrun",
+   "Twitch",
+   "gaming clips",
+   "streamer fail",
+   "funny moments",
+   "run didnt count",
+   "theburntpeanut",
+   "burnt peanut",
+   "the burnt peanut",
+   "peanut",
+   "shorts"
+  ]
+ }
+]

@@ -1,0 +1,253 @@
+[
+ {
+  "id": 1,
+  "source": "xqc",
+  "creator": "xQc",
+  "platform": "twitch",
+  "video_id": "2959784436",
+  "video_title": "xqc's AI slop anime accidentally turns hasan and asmongold gay",
+  "url": "https://www.twitch.tv/videos/2959784436?t=6h32m28s",
+  "moment": "6:32:28",
+  "start": 23542,
+  "end": 23572,
+  "rank": 17.85,
+  "signal": "Twitch clip, 4,219 views (4,248/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "xqc's AI slop anime accidentally turns hasan and asmongold gay"
+  ],
+  "stream_age_h": 1.0,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.53,
+   "live": 0.31,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "xQc clips pull 18,066 views/hour this week, up 1984% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with xQc"
+   },
+   "analytics": {
+    "score": 0.53,
+    "why": "xQc clips spread 0.7x our typical clip; no clear premise, may be visual-only; stream is 1h old (fresh)"
+   },
+   "live": {
+    "score": 0.31,
+    "why": "Twitch clip at 4,248/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"xQc At Xqc's AI Slop Anime 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-16T05:06:33Z",
+  "council_why": "xQc's clips have a significantly higher view rate and engagement, and the stream is fresh, which could drive more views.",
+  "post_utc": "2026-12-16 13:00",
+  "post_local": "Wed 08:00 AM ET",
+  "title": "xQc xqc's AI slop anime accidentally turns has 🤯",
+  "hook": "XQC'S AI SLOP ANIME ACCIDENTALLY TURNS H",
+  "context": "xQc live, xqc's AI slop anime accidentally turns hasan and asmongold g",
+  "take": "This is why chat can't stop clipping xQc.",
+  "summary": "xQc live: xqc's AI slop anime accidentally turns hasan and asmongold gay",
+  "tiktok_caption": "xQc in xqc's AI slop anime accidentally turns hasan and asmongold gay.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "xQc live, xqc's AI slop anime accidentally turns hasan and asmongold g\n\nFull stream by xQc: https://www.twitch.tv/videos/2959784436?t=6h32m28s\nGo support xQc, all credit to them.\n\n#xqc #ishowspeed #edit #shorts #kaicenat",
+  "key": "2959784436@784",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 2,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "1VzGG4jsQhc",
+  "video_title": "SOLO QUEUE TO DIAMOND",
+  "url": "https://www.youtube.com/watch?v=1VzGG4jsQhc&t=11544s",
+  "moment": "3:12:24",
+  "start": 11538,
+  "end": 11568,
+  "rank": 29.82,
+  "signal": "chat went 10.2x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "Yooo",
+   "no way",
+   "Yoooo"
+  ],
+  "stream_age_h": 26.0,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 0.17,
+   "study": 0.25,
+   "analytics": 0.76,
+   "live": 0.55,
+   "script": 1.0,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.17,
+    "why": "Jynxzi clips pull 2,076 views/hour this week, up 11% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.76,
+    "why": "Jynxzi clips spread 1.5x our typical clip; chat spike moments do 1.2x; has a spoken premise (bet/question/challenge); stream is 26h old"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 10.2x"
+   },
+   "script": {
+    "score": 1.0,
+    "why": "draft title: \"Jynxzi: \">> , What Do You Think, ?\" 😱\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-16T05:06:33Z",
+  "council_why": "Jynxzi's clip has a strong chat spike, a clear spoken premise, and the stream is relatively fresh, making it a strong contender.",
+  "post_utc": "2026-12-16 06:00",
+  "post_local": "Wed 01:00 AM ET",
+  "title": "Jynxzi Yooo 🤯",
+  "hook": "YOOO",
+  "context": "Jynxzi live, SOLO QUEUE TO DIAMOND",
+  "take": "Keep your eyes on Jynxzi right here.",
+  "summary": "Jynxzi live: SOLO QUEUE TO DIAMOND",
+  "tiktok_caption": "Jynxzi in SOLO QUEUE TO DIAMOND.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Jynxzi live, SOLO QUEUE TO DIAMOND\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=1VzGG4jsQhc&t=11544s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #ishowspeed #edit #shorts #kaicenat",
+  "key": "1VzGG4jsQhc@384",
+  "permission": "fan clipping tolerated; check for a Whop campaign"
+ },
+ {
+  "id": 3,
+  "source": "theburntpeanut",
+  "creator": "TheBurntPeanut",
+  "platform": "twitch",
+  "video_id": "2957140978",
+  "video_title": "Run didn't count?",
+  "url": "https://www.twitch.tv/videos/2957140978?t=1h44m29s",
+  "moment": "1:44:29",
+  "start": 6263,
+  "end": 6293,
+  "rank": 10.79,
+  "signal": "Twitch clip, 1,011 views (13/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Run didn't count?"
+  ],
+  "stream_age_h": 75.3,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.35,
+   "layout": "face34",
+   "test": "gap"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.56,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Peanut clips pull 1,634 views/hour this week, up 3268% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Peanut"
+   },
+   "analytics": {
+    "score": 0.56,
+    "why": "Peanut clips spread 1.1x our typical clip; has a spoken premise (bet/question/challenge); stream is 75h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 13/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Peanut At Run Didn't Count? 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-16T05:06:33Z",
+  "council_why": "TheBurntPeanut's clip, while not as high in view rate as xQc's, has a clear spoken premise and the stream has had time to gain traction, making it a balanced choice.",
+  "post_utc": "2026-12-16 17:00",
+  "post_local": "Wed 12:00 PM ET",
+  "title": "Peanut Run didn't count 🤯",
+  "hook": "RUN DIDN'T COUNT",
+  "context": "TheBurntPeanut live, Run didn't count?",
+  "take": "This is why chat can't stop clipping Peanut.",
+  "summary": "TheBurntPeanut live: Run didn't count?",
+  "tiktok_caption": "Peanut in Run didn't count?.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "TheBurntPeanut live, Run didn't count?\n\nFull stream by TheBurntPeanut: https://www.twitch.tv/videos/2957140978?t=1h44m29s\nGo support TheBurntPeanut, all credit to them.\n\n#theburntpeanut #burntpeanut #ishowspeed #edit #shorts #kaicenat",
+  "key": "2957140978@208",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ }
+]
