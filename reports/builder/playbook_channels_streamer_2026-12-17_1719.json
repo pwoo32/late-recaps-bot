@@ -1,0 +1,346 @@
+{
+ "study_run": "channels_streamer_2026-12-17_1719",
+ "median_seconds": 27,
+ "length": [
+  {
+   "bucket": "0-15s",
+   "videos": 105,
+   "channels": 5,
+   "median_views": 683911,
+   "median_lift": 0.98
+  },
+  {
+   "bucket": "15-30s",
+   "videos": 198,
+   "channels": 10,
+   "median_views": 623060,
+   "median_lift": 1.01
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 136,
+   "channels": 8,
+   "median_views": 425972,
+   "median_lift": 0.82
+  },
+  {
+   "bucket": "45-60s",
+   "videos": 57,
+   "channels": 4,
+   "median_views": 3236546,
+   "median_lift": 1.87
+  }
+ ],
+ "cadence_median": 1.27,
+ "cadence_p75": 1.5025,
+ "top_hours": [
+  [
+   4,
+   3.008480660422188
+  ],
+  [
+   5,
+   2.7754893799488314
+  ],
+  [
+   1,
+   1.6572941067058384
+  ],
+  [
+   17,
+   1.495678658966991
+  ]
+ ],
+ "hashtags": [
+  [
+   "#shorts",
+   272
+  ],
+  [
+   "#kaicenat",
+   227
+  ],
+  [
+   "#ishowspeed",
+   154
+  ],
+  [
+   "#edit",
+   148
+  ],
+  [
+   "#rakai",
+   119
+  ],
+  [
+   "#ray",
+   80
+  ],
+  [
+   "#funny",
+   76
+  ],
+  [
+   "#viral",
+   50
+  ],
+  [
+   "#memes",
+   50
+  ],
+  [
+   "#fyp",
+   50
+  ],
+  [
+   "#trending",
+   49
+  ],
+  [
+   "#clips",
+   49
+  ]
+ ],
+ "hooks": [
+  [
+   "kai cenat was",
+   2
+  ],
+  [
+   "tota got his",
+   2
+  ],
+  [
+   "kai cenat came",
+   2
+  ],
+  [
+   "kai cenat is",
+   2
+  ],
+  [
+   "they laughed at",
+   2
+  ]
+ ],
+ "title_chars": 43,
+ "title_cmp": {
+  "emoji": [
+   0.97,
+   0.9
+  ],
+  "question": [
+   0.04,
+   0.05
+  ],
+  "exclaim": [
+   0.15,
+   0.1
+  ],
+  "number": [
+   0.09,
+   0.08
+  ],
+  "quote": [
+   0.03,
+   0.02
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.01
+  ]
+ },
+ "sources": [
+  [
+   "kai cenat",
+   90
+  ],
+  [
+   "rakai",
+   75
+  ],
+  [
+   "ishowspeed",
+   73
+  ],
+  [
+   "tota",
+   50
+  ],
+  [
+   "avengers",
+   18
+  ],
+  [
+   "gta 6",
+   14
+  ],
+  [
+   "meme",
+   13
+  ],
+  [
+   "fanum",
+   10
+  ],
+  [
+   "reece",
+   8
+  ],
+  [
+   "ronaldo",
+   7
+  ],
+  [
+   "agent00",
+   7
+  ],
+  [
+   "druski",
+   6
+  ],
+  [
+   "rayquan",
+   6
+  ],
+  [
+   "cameraman",
+   5
+  ],
+  [
+   "kevin hart",
+   5
+  ]
+ ],
+ "winners": [
+  {
+   "title": "She Was Waiting For This Day\ud83e\udd76\ud83d\ude02",
+   "views": 40066839,
+   "lift": 428.3,
+   "seconds": 47,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Jeffy Knows Ball Fr\ud83d\ude02\ud83d\ude02",
+   "views": 27486565,
+   "lift": 293.8,
+   "seconds": 23,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Speed Made Sure His Fan Got His Phone Back \u2764\ufe0f#ishowspeed #edit",
+   "views": 27665754,
+   "lift": 278.3,
+   "seconds": 30,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "iShowSpeed's Most Expensive Gift Ever\u2764\ufe0f\u200d\ud83e\ude79\u2764\ufe0f\u200d\ud83e\ude79",
+   "views": 21387526,
+   "lift": 228.6,
+   "seconds": 51,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Gave The Gift To The Right Person\u2764\ufe0f\u200d\ud83e\ude79\u2764\ufe0f\u200d\ud83e\ude79",
+   "views": 18634613,
+   "lift": 199.2,
+   "seconds": 56,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "iShowSpeed Spread Love Even After All That\ud83d\udcaf\u2764\ufe0f\u200d\ud83e\ude79",
+   "views": 14169099,
+   "lift": 151.5,
+   "seconds": 46,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Kai Cenat\u2019s Cameraman Has WAY Too Much Aura \ud83d\ude2d\ud83d\udc80",
+   "views": 26554174,
+   "lift": 147.6,
+   "seconds": 10,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Bro Can't Hide from Chat\ud83d\ude02\ud83d\ude02",
+   "views": 11724010,
+   "lift": 125.3,
+   "seconds": 26,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Kai Cenat Didn't Expect This YOYO Trick \ud83d\ude33",
+   "views": 18141342,
+   "lift": 100.8,
+   "seconds": 9,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "iShowSpeed Got \"5 Star Skill Moves\"\ud83d\udc80\ud83d\ude2d",
+   "views": 8907041,
+   "lift": 95.2,
+   "seconds": 24,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "Henry a Real One For That\ud83d\udc96\ud83d\udcaf",
+   "views": 8743828,
+   "lift": 93.5,
+   "seconds": 42,
+   "channel": "ViralSprint"
+  },
+  {
+   "title": "iShowSpeed Couldn't Get a Break From Bro\ud83e\udd76\ud83d\udc80",
+   "views": 7280085,
+   "lift": 77.8,
+   "seconds": 52,
+   "channel": "ViralSprint"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "speed zone 313",
+   "age_months": 5.2,
+   "median_views": 99410,
+   "views_30d": 63731359,
+   "uploads_per_day": 1.55
+  },
+  {
+   "name": "JZBN",
+   "age_months": 4.0,
+   "median_views": 49627,
+   "views_30d": 29584991,
+   "uploads_per_day": 1.02
+  },
+  {
+   "name": "Storm Origin ",
+   "age_months": 3.0,
+   "median_views": 44150,
+   "views_30d": 28032115,
+   "uploads_per_day": 0.63
+  },
+  {
+   "name": "StreamCoreHub",
+   "age_months": 3.5,
+   "median_views": 64002,
+   "views_30d": 27789025,
+   "uploads_per_day": 1.25
+  },
+  {
+   "name": "Clip Volume",
+   "age_months": 4.3,
+   "median_views": 4893,
+   "views_30d": 23078181,
+   "uploads_per_day": 1.03
+  },
+  {
+   "name": "ClipzyCore",
+   "age_months": 1.9,
+   "median_views": 23233,
+   "views_30d": 13439830,
+   "uploads_per_day": 2.62
+  }
+ ],
+ "benchmark_median_views": 40848
+}

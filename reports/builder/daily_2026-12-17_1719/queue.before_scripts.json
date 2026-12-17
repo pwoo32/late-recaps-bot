@@ -1,0 +1,251 @@
+[
+ {
+  "id": 1,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2960051141",
+  "video_title": "Thank You Caseoh! Much love! I Voiced the Old People! <3 xD",
+  "url": "https://www.twitch.tv/videos/2960051141?t=2h54m50s",
+  "moment": "2:54:50",
+  "start": 10484,
+  "end": 10514,
+  "rank": 96.28,
+  "signal": "Twitch clip, 14,565 views (1,060/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Thank You Caseoh! Much love! I Voiced the Old People! <3 xD"
+  ],
+  "stream_age_h": 13.7,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.9,
+   "live": 0.15,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "CaseOh clips pull 43,420 views/hour this week, up 2481% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.9,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; news people search for (guest Old People), like our only 50+ view Short; stream is 14h old"
+   },
+   "live": {
+    "score": 0.15,
+    "why": "Twitch clip at 1,060/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At Thank You Caseoh! Much ❤️\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-17T17:19:56Z",
+  "council_why": "CaseOh's clips are performing exceptionally well, with a significant increase in views and a strong track record of breaking out. The stream is relatively recent, and the moment has a clear visual premise that could attract a wide audience.",
+  "post_utc": "2026-12-18 05:00",
+  "post_local": "Fri 12:00 AM ET",
+  "title": "CaseOh Thank You Caseoh! Much love! I Voi 🤯",
+  "hook": "THANK YOU CASEOH! MUCH LOVE! I VOICED TH",
+  "context": "CaseOh live, Thank You Caseoh! Much love! I Voiced the Old People! <3 xD",
+  "take": "CaseOh really thought this was a good idea.",
+  "summary": "CaseOh live: Thank You Caseoh! Much love! I Voiced the Old People! <3 xD",
+  "tiktok_caption": "CaseOh in Thank You Caseoh! Much love! I Voiced the Old People! <3 xD.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "CaseOh live, Thank You Caseoh! Much love! I Voiced the Old People! <3 xD\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2960051141?t=2h54m50s\nGo support CaseOh, all credit to them.\n\n#caseoh #shorts #kaicenat #ishowspeed #edit",
+  "key": "2960051141@349",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 2,
+  "source": "plaqueboymax",
+  "creator": "PlaqueBoyMax",
+  "platform": "twitch",
+  "video_id": "2960799306",
+  "video_title": "PLAQUEBOYMAX X BROOKLYN FROST",
+  "url": "https://www.twitch.tv/videos/2960799306?t=0h38m54s",
+  "moment": "38:54",
+  "start": 2328,
+  "end": 2358,
+  "rank": 21.56,
+  "signal": "Twitch clip, 148 views (9/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "PLAQUEBOYMAX X BROOKLYN FROST"
+  ],
+  "stream_age_h": 16.6,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.74,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Max clips pull 495,756 views/hour this week, up 991511% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Max"
+   },
+   "analytics": {
+    "score": 0.74,
+    "why": "no track record for Max on our channel yet; no clear premise, may be visual-only; news people search for (guest BROOKLYN FROST), like our only 50+ view Short; stream is 17h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 9/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Max At X Brooklyn Frost 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-17T17:19:56Z",
+  "council_why": "PlaqueBoyMax's clips are also performing exceptionally well, with a massive increase in views. The moment has a clear visual premise, and the stream is recent, which could drive more views.",
+  "post_utc": "2026-12-17 22:00",
+  "post_local": "Thu 05:00 PM ET",
+  "title": "Max PLAQUEBOYMAX X BROOKLYN FROST 🤯",
+  "hook": "PLAQUEBOYMAX X BROOKLYN FROST",
+  "context": "PlaqueBoyMax live, PLAQUEBOYMAX X BROOKLYN FROST",
+  "take": "Keep your eyes on Max right here.",
+  "summary": "PlaqueBoyMax live: PLAQUEBOYMAX X BROOKLYN FROST",
+  "tiktok_caption": "Max in PLAQUEBOYMAX X BROOKLYN FROST.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "PlaqueBoyMax live, PLAQUEBOYMAX X BROOKLYN FROST\n\nFull stream by PlaqueBoyMax: https://www.twitch.tv/videos/2960799306?t=0h38m54s\nGo support PlaqueBoyMax, all credit to them.\n\n#plaqueboymax #shorts #kaicenat #ishowspeed #edit",
+  "key": "2960799306@77",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 3,
+  "source": "plaqueboymax",
+  "creator": "PlaqueBoyMax",
+  "platform": "twitch",
+  "video_id": "2960799306",
+  "video_title": "why?",
+  "url": "https://www.twitch.tv/videos/2960799306?t=0h27m19s",
+  "moment": "27:19",
+  "start": 1633,
+  "end": 1663,
+  "rank": 18.6,
+  "signal": "Twitch clip, 308 views (18/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "why?"
+  ],
+  "stream_age_h": 16.8,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.35,
+   "layout": "face34",
+   "test": "gap"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.68,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Max clips pull 495,756 views/hour this week, up 991511% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Max"
+   },
+   "analytics": {
+    "score": 0.68,
+    "why": "no track record for Max on our channel yet; has a spoken premise (bet/question/challenge); stream is 17h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 18/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Max At Why? 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-17T17:19:56Z",
+  "council_why": "PlaqueBoyMax's 'why?' moment has a clear spoken premise, which could engage viewers, and the stream is recent. Although the clip is from a different stream, PlaqueBoyMax's overall performance is strong, making this a solid pick.",
+  "post_utc": "2026-12-17 19:00",
+  "post_local": "Thu 02:00 PM ET",
+  "title": "Max why 🤯",
+  "hook": "WHY",
+  "context": "PlaqueBoyMax live, why?",
+  "take": "Keep your eyes on Max right here.",
+  "summary": "PlaqueBoyMax live: why?",
+  "tiktok_caption": "Max in why?.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "PlaqueBoyMax live, why?\n\nFull stream by PlaqueBoyMax: https://www.twitch.tv/videos/2960799306?t=0h27m19s\nGo support PlaqueBoyMax, all credit to them.\n\n#plaqueboymax #shorts #kaicenat #ishowspeed #edit",
+  "key": "2960799306@54",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ }
+]

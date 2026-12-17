@@ -2,23 +2,23 @@
  "source_weight": {
   "jynxzi": 2.99,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.74,
-  "stableronaldo": 0.38,
+  "ishowspeed": 0.66,
+  "stableronaldo": 0.35,
   "caseoh": 2.99,
-  "xqc": 0.37,
-  "lacy": 2.93,
-  "theburntpeanut": 1.18
+  "xqc": 0.34,
+  "lacy": 2.59,
+  "theburntpeanut": 1.11
  },
  "slot_weight": {
   "2": 0.67,
   "21": 2.42,
   "8": 0.31,
-  "4": 0.31,
-  "22": 1.43,
-  "17": 2.8,
-  "6": 2.22,
+  "4": 0.59,
+  "22": 1.29,
+  "17": 2.88,
+  "6": 1.99,
   "1": 0.31,
-  "5": 0.75,
+  "5": 0.67,
   "13": 2.99
  },
  "used_moments": [
@@ -237,7 +237,10 @@
   "2959157269@120",
   "2959784436@784",
   "1VzGG4jsQhc@384",
-  "2957140978@208"
+  "2957140978@208",
+  "2960051141@349",
+  "2960799306@77",
+  "2960799306@54"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -4441,6 +4444,72 @@
     "script": 0.35,
     "audience": 0.5
    }
+  },
+  "2960051141@349": {
+   "title": "CaseOh Plays Game Voiced By Fan E-79 \ud83d\ude2d",
+   "source": "caseoh",
+   "post_utc": "2026-12-18 05:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.9,
+    "live": 0.15,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "2960799306@77": {
+   "title": "Max Defends His Past In Front Of Brooklyn Frost \ud83d\ude2d",
+   "source": "plaqueboymax",
+   "post_utc": "2026-12-17 22:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 2,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "caption_words"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.74,
+    "live": 0.1,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "2960799306@54": {
+   "title": "Max Stops Chat To Mention Brooklyn Arriving \ud83d\ude2d",
+   "source": "plaqueboymax",
+   "post_utc": "2026-12-17 19:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.35,
+    "layout": "face34",
+    "test": "gap"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.68,
+    "live": 0.1,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -4630,14 +4699,24 @@
  },
  "own_results": [
   {
+   "title": "Jynxzi Announces Tomorrow's Schedule Mid Solo Queue \ud83d\ude2d",
+   "views": 16,
+   "lift": 2.91
+  },
+  {
+   "title": "Lacy Exposes How Silky Uses The Urinal \ud83d\ude2d",
+   "views": 0,
+   "lift": 0.0
+  },
+  {
    "title": "Lacy Finds Out Another Streamer Denied Watching Him \ud83d\ude2d",
-   "views": 24,
-   "lift": 4.8
+   "views": 26,
+   "lift": 4.73
   },
   {
    "title": "Peanut Defends His Joke Setup Mid Stream \ud83d\ude2d",
    "views": 5,
-   "lift": 1.0
+   "lift": 0.91
   },
   {
    "title": "Jynxzi Freezes Stream Playing Post Malone \ud83d\ude2d\ud83d\udc80",
@@ -4647,7 +4726,7 @@
   {
    "title": "CaseOh Spots The Creature Moving Mid Game \ud83d\ude2d",
    "views": 21,
-   "lift": 4.2
+   "lift": 3.82
   },
   {
    "title": "xQc Calls Out GTA 6 30fps Haters \ud83d\udc80",
@@ -4657,7 +4736,7 @@
   {
    "title": "Speed Spots His Favorite Uncle In Shanghai \ud83d\ude2d",
    "views": 32,
-   "lift": 6.4
+   "lift": 5.82
   },
   {
    "title": "Jynxzi Catches Fan Trying To Enter His Hotel Room \ud83d\ude2d",
@@ -4667,42 +4746,42 @@
   {
    "title": "CaseOh Defends Josh Getting Snapped Up \ud83d\ude2d",
    "views": 9,
-   "lift": 1.8
+   "lift": 1.64
   },
   {
    "title": "Jynxzi Shows Hoodie Aura \ud83d\ude02",
    "views": 4,
-   "lift": 0.8
+   "lift": 0.73
   },
   {
    "title": "Lacy Defends Yugi In The FaZe Courthouse \ud83d\ude2d",
    "views": 23,
-   "lift": 4.6
+   "lift": 4.18
   },
   {
    "title": "Jynxzi Prepares For Vegas Flight \u2708\ufe0f\ud83d\ude02",
    "views": 36,
-   "lift": 7.2
+   "lift": 6.55
   },
   {
    "title": "Speed Announces Dream Comeback \ud83c\udf89",
    "views": 8,
-   "lift": 1.6
+   "lift": 1.45
   },
   {
    "title": "CaseOh Forgets Who He Invited Over Mid Game \ud83d\ude2d",
    "views": 18,
-   "lift": 3.6
+   "lift": 3.27
   },
   {
    "title": "Jynxzi Reacts To Unexpected GTA Footage \ud83d\ude2d",
    "views": 26,
-   "lift": 5.2
+   "lift": 4.73
   },
   {
    "title": "xQc Calls Out Nick Eh 30 Over News Drama \ud83d\ude2d",
    "views": 11,
-   "lift": 2.2
+   "lift": 2.0
   },
   {
    "title": "Lacy Regrets Buying A $38 Drone \ud83d\ude2d",
@@ -4712,42 +4791,42 @@
   {
    "title": "Peanut Finds Out If Lucia Got In \ud83d\udeaa\ud83d\udc40",
    "views": 6,
-   "lift": 1.2
+   "lift": 1.09
   },
   {
    "title": "Jynxzi Tries Double Flanking In Legends Division \ud83d\ude2d",
    "views": 38,
-   "lift": 7.6
+   "lift": 6.91
   },
   {
    "title": "Speed Listens To The 2011 Jupiter Incident \ud83d\ude2d",
    "views": 153,
-   "lift": 30.6
+   "lift": 27.82
   },
   {
    "title": "Speed Asks Usain Bolt If He Can Go Pro \ud83c\udfc3\u26a1",
    "views": 3,
-   "lift": 0.6
+   "lift": 0.55
   },
   {
    "title": "Speed Crashes GTA 6 Before Saving \ud83d\ude2d",
    "views": 2,
-   "lift": 0.4
+   "lift": 0.36
   },
   {
    "title": "Jynxzi Raids AngryGingers After Ending His GTA 6 Stream \ud83d\ude2d",
    "views": 102,
-   "lift": 20.4
+   "lift": 18.55
   },
   {
    "title": "Speed Overwrites His 98% GTA 6 Save File \ud83d\udc80\ud83d\ude2d",
    "views": 2,
-   "lift": 0.4
+   "lift": 0.36
   },
   {
    "title": "Speed Finishes GTA 6 After 52 Hours Awake \ud83d\ude2d",
    "views": 3,
-   "lift": 0.6
+   "lift": 0.55
   },
   {
    "title": "Speed Reacts To Bag In GTA 6 \ud83d\ude2d",
@@ -4762,22 +4841,12 @@
   {
    "title": "Dinah Starts The Stream Laughing Uncontrollably \ud83d\ude2d\ud83d\ude02",
    "views": 8,
-   "lift": 1.6
+   "lift": 1.45
   },
   {
    "title": "CaseOh Get Jump Scared Mid Game \ud83d\ude2d",
    "views": 16,
-   "lift": 3.2
-  },
-  {
-   "title": "Ronaldo Locks In During Exterminauts Interview \ud83d\udc80",
-   "views": 0,
-   "lift": 0.0
-  },
-  {
-   "title": "Ronaldo Watches His Smooth Emily Interview \ud83d\ude2d",
-   "views": 3,
-   "lift": 0.6
+   "lift": 2.91
   }
  ],
  "tiktok": {
@@ -4795,150 +4864,6 @@
   }
  },
  "chat_spikes": {
-  "UgAvjzb6o2g": [
-   {
-    "t": 23914,
-    "ratio": 24.6,
-    "msgs": 69,
-    "sample": [
-     "w",
-     "w",
-     "w",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 10744,
-    "ratio": 18.5,
-    "msgs": 53,
-    "sample": [
-     "w",
-     "w",
-     "w",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 19634,
-    "ratio": 17.8,
-    "msgs": 86,
-    "sample": [
-     "W",
-     "W",
-     "W",
-     "W",
-     "W"
-    ]
-   },
-   {
-    "t": 17369,
-    "ratio": 14.1,
-    "msgs": 77,
-    "sample": [
-     "w",
-     "LMAO",
-     "w",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 3564,
-    "ratio": 13.2,
-    "msgs": 92,
-    "sample": [
-     "w",
-     "w",
-     "w",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 10269,
-    "ratio": 12.8,
-    "msgs": 111,
-    "sample": [
-     "yo jinx hows the game so far?"
-    ]
-   }
-  ],
-  "dSDUAAr-w_g": [
-   {
-    "t": 22494,
-    "ratio": 14.1,
-    "msgs": 285,
-    "sample": [
-     "bruh what",
-     "Yo",
-     "Yo",
-     "yo",
-     "Yooo"
-    ]
-   },
-   {
-    "t": 12304,
-    "ratio": 6.8,
-    "msgs": 145,
-    "sample": [
-     "BROOOOOO",
-     "Wtf",
-     "What are you doing ",
-     "wtf",
-     "WTF"
-    ]
-   },
-   {
-    "t": 14144,
-    "ratio": 4.2,
-    "msgs": 50,
-    "sample": [
-     "w",
-     "w Ben",
-     "W ben",
-     "W unk",
-     "NAAH that so fake"
-    ]
-   },
-   {
-    "t": 16649,
-    "ratio": 4.1,
-    "msgs": 68,
-    "sample": [
-     "Yo",
-     "W!!",
-     "W",
-     "W",
-     "w"
-    ]
-   },
-   {
-    "t": 34,
-    "ratio": 4.0,
-    "msgs": 350,
-    "sample": [
-     "Yo Wsp",
-     "YOOOOOOOOO",
-     "yooo",
-     "W",
-     "Yo"
-    ]
-   },
-   {
-    "t": 19599,
-    "ratio": 3.8,
-    "msgs": 186,
-    "sample": [
-     "Nah",
-     "No ending bout be a crazy sad rn ",
-     "Nah",
-     "nah",
-     "Kai what should I do people are moving real weird I\u2019m 16 and I actually feel like everyone is against me"
-    ]
-   }
-  ],
   "LHoHInbPkk0": [
    {
     "t": 14019,
@@ -6099,7 +6024,9 @@
      "lmao"
     ]
    }
-  ]
+  ],
+  "xTBW50s9SxM": [],
+  "gwWj7-sgq_I": []
  },
  "edit": {
   "stats": {
