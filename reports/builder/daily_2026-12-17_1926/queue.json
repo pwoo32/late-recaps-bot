@@ -1,0 +1,343 @@
+[
+ {
+  "id": 1,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2960941087",
+  "video_title": "W PLUG🔥 Kreekcraft Cameo W Devs‼️",
+  "url": "https://www.twitch.tv/videos/2960941087?t=1h53m33s",
+  "moment": "1:53:33",
+  "start": 6807,
+  "end": 6837,
+  "rank": 62.89,
+  "signal": "Twitch clip, 1,795 views (124/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "W PLUG🔥 Kreekcraft Cameo W Devs‼️"
+  ],
+  "stream_age_h": 14.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.89,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "CaseOh clips pull 43,420 views/hour this week, up 2481% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.89,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; news people search for (guest Kreekcraft Cameo), like our only 50+ view Short; stream is 14h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 124/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At W Plug Kreekcraft Cameo 🔥\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-17T19:26:03Z",
+  "council_why": "CaseOh's clips are currently the most viral, with a significant 2481% increase in views, and the stream is still relatively fresh at 14 hours old.",
+  "post_utc": "2026-12-18 05:00",
+  "post_local": "Fri 12:00 AM ET",
+  "title": "CaseOh Spots Real Photo Mid Game 😭",
+  "hook": "CASEOH FINDS A REAL PHOTO",
+  "context": "CaseOh inspects a suspicious house",
+  "take": "Walking into random bedrooms gets sketchy fast, especially when the decor looks way too familiar to be game assets.",
+  "summary": "CaseOh explores an in-game house and spots a picture frame that looks way too real. He checks the layout before noticing whose room he just entered.",
+  "tiktok_caption": "CaseOh realizes the developer put a real picture in the house",
+  "hashtags": [
+   "#caseoh",
+   "#shorts",
+   "#funny"
+  ],
+  "tags": [
+   "CaseOh",
+   "CaseOh clips",
+   "CaseOh funny moments",
+   "CaseOh stream",
+   "CaseOh game",
+   "CaseOh live",
+   "gaming clips",
+   "funny moments",
+   "Twitch clips"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "CaseOh explores an in-game house and spots a picture frame that looks way too real. He checks the layout before noticing whose room he just entered.\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2960941087?t=1h53m33s\nGo support CaseOh, all credit to them.\n\n#caseoh #shorts #funny",
+  "key": "2960941087@227",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "He realized that floor plan was uncomfortably authentic right before he saw the sibling room.",
+  "aside": "He knew immediately the developers didn't use stock photos.",
+  "aside_after": "that's a real picture",
+  "script_source": "transcript",
+  "upload_tags": [
+   "CaseOh",
+   "CaseOh clips",
+   "CaseOh funny moments",
+   "CaseOh stream",
+   "CaseOh game",
+   "CaseOh live",
+   "gaming clips",
+   "funny moments",
+   "Twitch clips",
+   "caseoh",
+   "case oh",
+   "shorts"
+  ],
+  "youtube_id": "krl0js4uXvk"
+ },
+ {
+  "id": 2,
+  "source": "xqc",
+  "creator": "xQc",
+  "platform": "twitch",
+  "video_id": "2959784436",
+  "video_title": "2027 goty",
+  "url": "https://www.twitch.tv/videos/2959784436?t=11h16m1s",
+  "moment": "11:16:01",
+  "start": 40555,
+  "end": 40585,
+  "rank": 26.36,
+  "signal": "Twitch clip, 3,938 views (114/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "2027 goty"
+  ],
+  "stream_age_h": 34.7,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.6,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "xQc clips pull 495,756 views/hour this week, up 2637% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with xQc"
+   },
+   "analytics": {
+    "score": 0.6,
+    "why": "xQc clips spread 0.7x our typical clip; no clear premise, may be visual-only; news people search for (goty), like our only 50+ view Short; stream is 35h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 114/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"xQc At 2027 Goty 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-17T19:26:03Z",
+  "council_why": "xQc's clips are extremely popular, with a 2637% increase in views, and the stream is also fresh at 35 hours old, making it likely to gain more views.",
+  "post_utc": "2026-12-17 22:00",
+  "post_local": "Thu 05:00 PM ET",
+  "title": "xQc Discovers His 2027 Game Of The Year 😭",
+  "hook": "XQC NAMES HIS EARLY GOTY",
+  "context": "xQc checks out an unreleased game during stream",
+  "take": "Calling a title game of the year three years early sounds crazy, but xQc was entirely convinced within seconds.",
+  "summary": "xQc reacts to new gameplay on stream and names his early 2027 game of the year pick.",
+  "tiktok_caption": "xQc names his 2027 game of the year on stream",
+  "hashtags": [
+   "#shorts",
+   "#clips",
+   "#funny"
+  ],
+  "tags": [
+   "xQc",
+   "xQc clips",
+   "xQc reacts",
+   "xQc funny moments",
+   "2027 goty",
+   "xQc stream",
+   "twitch clips"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "xQc reacts to new gameplay on stream and names his early 2027 game of the year pick.\n\nFull stream by xQc: https://www.twitch.tv/videos/2959784436?t=11h16m1s\nGo support xQc, all credit to them.\n\n#shorts #clips #funny #xqc",
+  "key": "2959784436@1352",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Deciding a game of the year years before it even launches might be his wildest stream prediction yet.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "xQc",
+   "xQc clips",
+   "xQc reacts",
+   "xQc funny moments",
+   "2027 goty",
+   "xQc stream",
+   "twitch clips",
+   "xqc",
+   "shorts"
+  ]
+ },
+ {
+  "id": 3,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "H4_YoSpIPE4",
+  "video_title": "SOLO Q TO DIAMOND",
+  "url": "https://www.youtube.com/watch?v=H4_YoSpIPE4&t=1414s",
+  "moment": "23:34",
+  "start": 1408,
+  "end": 1438,
+  "rank": 26.65,
+  "signal": "3 timestamp comments, 8 likes; chat went 6.3x its normal pace",
+  "signals": [
+   "comments",
+   "chat spike"
+  ],
+  "quotes": [
+   "bro missed the greatest fork",
+   "bro missed a king/queen fork twice someone tell jynxzi he needs to respect the game review. doesn't need to spend ages on it, but should def",
+   "holy throw. From being able to fork the queen to blundering his own"
+  ],
+  "stream_age_h": 42.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.35,
+   "layout": "face34",
+   "test": "gap"
+  },
+  "council": {
+   "trend": 0.17,
+   "study": 0.25,
+   "analytics": 0.7,
+   "live": 0.71,
+   "script": 0.75,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.17,
+    "why": "Jynxzi clips pull 2,308 views/hour this week, up 11% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.7,
+    "why": "Jynxzi clips spread 1.5x our typical clip; chat spike moments do 1.2x; has a spoken premise (bet/question/challenge); stream is 42h old"
+   },
+   "live": {
+    "score": 0.71,
+    "why": "chat went 6.3x, 3 timestamp comments, 8 likes; it went off"
+   },
+   "script": {
+    "score": 0.75,
+    "why": "draft title: \"Bobby Fisher Hypes Up Jynxzi 🔥\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-17T19:26:03Z",
+  "council_why": "Jynxzi's clip has a clear and engaging premise, with chat spikes and a strong reaction from the audience, making it a strong contender for high views.",
+  "post_utc": "2026-12-18 01:00",
+  "post_local": "Thu 08:00 PM ET",
+  "title": "Jynxzi Misses King Queen Fork In Chess 😭",
+  "hook": "JYNXZI BLUNDERS A WINNING FORK",
+  "context": "Jynxzi calculates moves during a chess match",
+  "take": "Ignoring the obvious winning fork cost him the game, and chat was screaming at him the entire time.",
+  "summary": "Jynxzi misses a game-winning king and queen fork during a chess match on stream and blunders his pieces instead.",
+  "tiktok_caption": "Jynxzi misses the king and queen fork in chess",
+  "hashtags": [
+   "#shorts",
+   "#clips",
+   "#funny"
+  ],
+  "tags": [
+   "Jynxzi",
+   "Jynxzi chess",
+   "Jynxzi clips",
+   "Jynxzi funny moments",
+   "chess blunder",
+   "Jynxzi twitch",
+   "chess fork",
+   "Jynxzi stream"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Jynxzi misses a game-winning king and queen fork during a chess match on stream and blunders his pieces instead.\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=H4_YoSpIPE4&t=1414s\nGo support Jynxzi, all credit to them.\n\n#shorts #clips #funny #jynxzi",
+  "key": "H4_YoSpIPE4@47",
+  "permission": "fan clipping tolerated; check for a Whop campaign",
+  "payoff": "Throwing away an easy king and queen fork proves he needs to check game review more often.",
+  "aside": "He completely missed the royal fork square right in front of him.",
+  "aside_after": "isn't this just better?",
+  "script_source": "captions",
+  "upload_tags": [
+   "Jynxzi",
+   "Jynxzi chess",
+   "Jynxzi clips",
+   "Jynxzi funny moments",
+   "chess blunder",
+   "Jynxzi twitch",
+   "chess fork",
+   "Jynxzi stream",
+   "jynxzi",
+   "shorts"
+  ]
+ }
+]
