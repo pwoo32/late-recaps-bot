@@ -1,0 +1,254 @@
+[
+ {
+  "id": 1,
+  "source": "ishowspeed",
+  "creator": "IShowSpeed",
+  "platform": "youtube",
+  "video_id": "LZEDt3dFEs8",
+  "video_title": "irl stream in Hong Kong 🇭🇰 (English Subtitles)",
+  "url": "https://www.youtube.com/watch?v=LZEDt3dFEs8&t=70s",
+  "moment": "1:10",
+  "start": 64,
+  "end": 94,
+  "rank": 15.17,
+  "signal": "1 timestamp comments, 1 likes; chat went 3.4x its normal pace",
+  "signals": [
+   "comments",
+   "chat spike"
+  ],
+  "quotes": [
+   "Bro you crazy???????"
+  ],
+  "stream_age_h": 8.4,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 0.65,
+   "study": 1.0,
+   "analytics": 1.0,
+   "live": 0.58,
+   "script": 0.9,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.65,
+    "why": "Speed clips pull 1,754,972 views/hour this week, down 24% since the last scan"
+   },
+   "study": {
+    "score": 1.0,
+    "why": "7 of the top channels' breakout Shorts are Speed clips; Speed is in 99 of their recent titles"
+   },
+   "analytics": {
+    "score": 1.0,
+    "why": "Speed clips spread 1.1x our typical clip; chat spike moments do 1.3x; has a spoken premise (bet/question/challenge); news people search for (guest Hong Kong), like our only 50+ view Short; stream is 8h old (fresh)"
+   },
+   "live": {
+    "score": 0.58,
+    "why": "chat went 3.4x, 1 timestamp comments, 1 likes"
+   },
+   "script": {
+    "score": 0.9,
+    "why": "draft title: \"Speed: \">> Chad, Are We Live?\" 😱\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-18T16:52:12Z",
+  "council_why": "IShowSpeed at 1:10 of 'irl stream in Hong Kong 🇭🇰 (English Subtitles)' has a clear spoken premise, strong chat engagement, and is from a creator with a high breakout potential, making it highly likely to gain views.",
+  "post_utc": "2026-12-18 20:00",
+  "post_local": "Fri 03:00 PM ET",
+  "title": "Speed you crazy 🤯",
+  "hook": "YOU CRAZY",
+  "context": "IShowSpeed live, irl stream in Hong Kong 🇭🇰 (English Subtitles)",
+  "take": "Speed had no idea what was about to happen.",
+  "summary": "IShowSpeed live: irl stream in Hong Kong 🇭🇰 (English Subtitles)",
+  "tiktok_caption": "Speed in irl stream in Hong Kong 🇭🇰 (English Subtitles).",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "IShowSpeed live, irl stream in Hong Kong 🇭🇰 (English Subtitles)\n\nFull stream by IShowSpeed: https://www.youtube.com/watch?v=LZEDt3dFEs8&t=70s\nGo support IShowSpeed, all credit to them.\n\n#ishowspeed #speed #edit #shorts #kaicenat",
+  "key": "LZEDt3dFEs8@2",
+  "permission": "fan clipping is widespread and tolerated; no official paid program found (Oct 2026)"
+ },
+ {
+  "id": 2,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "JFAeY3w5TxI",
+  "video_title": "THURSDAY NIGHT STREAM",
+  "url": "https://www.youtube.com/watch?v=JFAeY3w5TxI&t=7344s",
+  "moment": "2:02:24",
+  "start": 7339,
+  "end": 7364,
+  "rank": 18.21,
+  "signal": "chat went 5.7x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "HOLY",
+   "LMFAO",
+   "WWWWW"
+  ],
+  "stream_age_h": 15.6,
+  "spike": false,
+  "recipe": {
+   "length": 25,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "length"
+  },
+  "council": {
+   "trend": 0.09,
+   "study": 0.25,
+   "analytics": 0.64,
+   "live": 0.55,
+   "script": 0.65,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.09,
+    "why": "Jynxzi clips pull 1,627 views/hour this week, down 29% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.64,
+    "why": "Jynxzi clips spread 1.6x our typical clip; chat spike moments do 1.3x; no clear premise, may be visual-only; stream is 16h old"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 5.7x"
+   },
+   "script": {
+    "score": 0.65,
+    "why": "draft title: \"Jynxzi At Thursday 🔥\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-18T16:52:12Z",
+  "council_why": "Jynxzi at 2:02:24 of 'THURSDAY NIGHT STREAM' has strong chat engagement and a clear spoken premise, which could drive views, despite the creator's lower breakout potential.",
+  "post_utc": "2026-12-18 17:00",
+  "post_local": "Fri 12:00 PM ET",
+  "title": "Jynxzi HOLY 🤯",
+  "hook": "HOLY",
+  "context": "Jynxzi live, THURSDAY NIGHT STREAM",
+  "take": "Jynxzi really thought this was a good idea.",
+  "summary": "Jynxzi live: THURSDAY NIGHT STREAM",
+  "tiktok_caption": "Jynxzi in THURSDAY NIGHT STREAM.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Jynxzi live, THURSDAY NIGHT STREAM\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=JFAeY3w5TxI&t=7344s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #ishowspeed #edit #shorts #kaicenat",
+  "key": "JFAeY3w5TxI@244",
+  "permission": "fan clipping tolerated; check for a Whop campaign"
+ },
+ {
+  "id": 3,
+  "source": "n3on",
+  "creator": "N3on",
+  "platform": "kick_clip",
+  "video_id": "clip_01MA20SXGRZTZZWBCYCBNJGWRC",
+  "video_title": "davido moves like the president",
+  "url": "https://kick.com/n3on/clips/clip_01MA20SXGRZTZZWBCYCBNJGWRC",
+  "moment": "0:00",
+  "start": 0,
+  "end": 35,
+  "rank": 9.14,
+  "signal": "Twitch clip, 152 views (5/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "davido moves like the president"
+  ],
+  "stream_age_h": 28.0,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.08,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "punch"
+  },
+  "council": {
+   "trend": 0.65,
+   "study": 0.25,
+   "analytics": 0.37,
+   "live": 0.1,
+   "script": 0.6,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.65,
+    "why": "N3on clips pull 3,662 views/hour this week, up 250% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with N3on"
+   },
+   "analytics": {
+    "score": 0.37,
+    "why": "N3on clips spread 0.7x our typical clip; no clear premise, may be visual-only; stream is 28h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 5/h"
+   },
+   "script": {
+    "score": 0.6,
+    "why": "draft title: \"N3on: \"Davido Moves Like the President\" 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-18T16:52:12Z",
+  "council_why": "N3on at 0:00 of 'davido moves like the president' has seen a significant increase in clip performance, indicating a potential for high views, though the clip lacks a clear premise.",
+  "post_utc": "2026-12-19 00:00",
+  "post_local": "Fri 07:00 PM ET",
+  "title": "N3on davido moves like the president 🤯",
+  "hook": "DAVIDO MOVES LIKE THE PRESIDENT",
+  "context": "N3on live, davido moves like the president",
+  "take": "N3on had no idea what was about to happen.",
+  "summary": "N3on live: davido moves like the president",
+  "tiktok_caption": "N3on in davido moves like the president.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "N3on live, davido moves like the president\n\nFull stream by N3on: https://kick.com/n3on/clips/clip_01MA20SXGRZTZZWBCYCBNJGWRC\nGo support N3on, all credit to them.\n\n#n3on #ishowspeed #edit #shorts #kaicenat",
+  "key": "clip_01MA20SXGRZTZZWBCYCBNJGWRC@0",
+  "permission": "official paid clipping program via his Discord (creatordb.app, 2026)"
+ }
+]

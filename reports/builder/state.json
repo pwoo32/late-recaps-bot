@@ -2,23 +2,23 @@
  "source_weight": {
   "jynxzi": 2.99,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.61,
-  "stableronaldo": 0.33,
+  "ishowspeed": 0.57,
+  "stableronaldo": 0.32,
   "caseoh": 2.99,
-  "xqc": 0.32,
-  "lacy": 2.39,
-  "theburntpeanut": 1.07
+  "xqc": 0.31,
+  "lacy": 2.2,
+  "theburntpeanut": 1.01
  },
  "slot_weight": {
   "2": 0.67,
   "21": 2.42,
   "8": 0.31,
-  "4": 0.75,
-  "22": 1.21,
-  "17": 2.93,
-  "6": 1.85,
+  "4": 0.82,
+  "22": 1.13,
+  "17": 2.96,
+  "6": 1.71,
   "1": 0.31,
-  "5": 0.62,
+  "5": 0.57,
   "13": 2.99
  },
  "used_moments": [
@@ -243,7 +243,10 @@
   "2960799306@54",
   "2960941087@227",
   "2959784436@1352",
-  "H4_YoSpIPE4@47"
+  "H4_YoSpIPE4@47",
+  "LZEDt3dFEs8@2",
+  "JFAeY3w5TxI@244",
+  "clip_01MA20SXGRZTZZWBCYCBNJGWRC@0"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -4593,6 +4596,83 @@
     "script": 0.75,
     "audience": 0.5
    }
+  },
+  "LZEDt3dFEs8@2": {
+   "title": "Speed Kicks Off His Hong Kong Christmas Stream \ud83d\ude2d",
+   "source": "ishowspeed",
+   "post_utc": "2026-12-18 20:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 0.65,
+    "study": 1.0,
+    "analytics": 1.0,
+    "live": 0.58,
+    "script": 0.9,
+    "audience": 0.5
+   },
+   "video_id": "eEd8SWvx5D8",
+   "words": [
+    "christmas",
+    "english",
+    "hong",
+    "kicks",
+    "kong",
+    "landed",
+    "lands",
+    "subtitles"
+   ]
+  },
+  "JFAeY3w5TxI@244": {
+   "title": "Jynxzi Clutches 1v1 In Overtime Match Point \ud83d\ude2d\ud83d\udd25",
+   "source": "jynxzi",
+   "post_utc": "2026-12-18 17:00",
+   "recipe": {
+    "length": 25,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "length"
+   },
+   "council": {
+    "trend": 0.09,
+    "study": 0.25,
+    "analytics": 0.64,
+    "live": 0.55,
+    "script": 0.65,
+    "audience": 0.5
+   }
+  },
+  "clip_01MA20SXGRZTZZWBCYCBNJGWRC@0": {
+   "title": "N3on Meets Davido With Heavy Presidential Security \ud83d\udc80",
+   "source": "n3on",
+   "post_utc": "2026-12-19 00:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.08,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "punch"
+   },
+   "council": {
+    "trend": 0.65,
+    "study": 0.25,
+    "analytics": 0.37,
+    "live": 0.1,
+    "script": 0.6,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -4783,8 +4863,8 @@
  "own_results": [
   {
    "title": "Jynxzi Announces Tomorrow's Schedule Mid Solo Queue \ud83d\ude2d",
-   "views": 16,
-   "lift": 2.91
+   "views": 23,
+   "lift": 3.83
   },
   {
    "title": "Lacy Exposes How Silky Uses The Urinal \ud83d\ude2d",
@@ -4794,12 +4874,12 @@
   {
    "title": "Lacy Finds Out Another Streamer Denied Watching Him \ud83d\ude2d",
    "views": 26,
-   "lift": 4.73
+   "lift": 4.33
   },
   {
    "title": "Peanut Defends His Joke Setup Mid Stream \ud83d\ude2d",
    "views": 5,
-   "lift": 0.91
+   "lift": 0.83
   },
   {
    "title": "Jynxzi Freezes Stream Playing Post Malone \ud83d\ude2d\ud83d\udc80",
@@ -4809,7 +4889,7 @@
   {
    "title": "CaseOh Spots The Creature Moving Mid Game \ud83d\ude2d",
    "views": 21,
-   "lift": 3.82
+   "lift": 3.5
   },
   {
    "title": "xQc Calls Out GTA 6 30fps Haters \ud83d\udc80",
@@ -4819,7 +4899,7 @@
   {
    "title": "Speed Spots His Favorite Uncle In Shanghai \ud83d\ude2d",
    "views": 32,
-   "lift": 5.82
+   "lift": 5.33
   },
   {
    "title": "Jynxzi Catches Fan Trying To Enter His Hotel Room \ud83d\ude2d",
@@ -4829,42 +4909,42 @@
   {
    "title": "CaseOh Defends Josh Getting Snapped Up \ud83d\ude2d",
    "views": 9,
-   "lift": 1.64
+   "lift": 1.5
   },
   {
    "title": "Jynxzi Shows Hoodie Aura \ud83d\ude02",
    "views": 4,
-   "lift": 0.73
+   "lift": 0.67
   },
   {
    "title": "Lacy Defends Yugi In The FaZe Courthouse \ud83d\ude2d",
    "views": 23,
-   "lift": 4.18
+   "lift": 3.83
   },
   {
    "title": "Jynxzi Prepares For Vegas Flight \u2708\ufe0f\ud83d\ude02",
    "views": 36,
-   "lift": 6.55
+   "lift": 6.0
   },
   {
    "title": "Speed Announces Dream Comeback \ud83c\udf89",
    "views": 8,
-   "lift": 1.45
+   "lift": 1.33
   },
   {
    "title": "CaseOh Forgets Who He Invited Over Mid Game \ud83d\ude2d",
    "views": 18,
-   "lift": 3.27
+   "lift": 3.0
   },
   {
    "title": "Jynxzi Reacts To Unexpected GTA Footage \ud83d\ude2d",
    "views": 26,
-   "lift": 4.73
+   "lift": 4.33
   },
   {
    "title": "xQc Calls Out Nick Eh 30 Over News Drama \ud83d\ude2d",
    "views": 11,
-   "lift": 2.0
+   "lift": 1.83
   },
   {
    "title": "Lacy Regrets Buying A $38 Drone \ud83d\ude2d",
@@ -4874,42 +4954,42 @@
   {
    "title": "Peanut Finds Out If Lucia Got In \ud83d\udeaa\ud83d\udc40",
    "views": 6,
-   "lift": 1.09
+   "lift": 1.0
   },
   {
    "title": "Jynxzi Tries Double Flanking In Legends Division \ud83d\ude2d",
    "views": 38,
-   "lift": 6.91
+   "lift": 6.33
   },
   {
    "title": "Speed Listens To The 2011 Jupiter Incident \ud83d\ude2d",
    "views": 153,
-   "lift": 27.82
+   "lift": 25.5
   },
   {
    "title": "Speed Asks Usain Bolt If He Can Go Pro \ud83c\udfc3\u26a1",
    "views": 3,
-   "lift": 0.55
+   "lift": 0.5
   },
   {
    "title": "Speed Crashes GTA 6 Before Saving \ud83d\ude2d",
    "views": 2,
-   "lift": 0.36
+   "lift": 0.33
   },
   {
    "title": "Jynxzi Raids AngryGingers After Ending His GTA 6 Stream \ud83d\ude2d",
    "views": 102,
-   "lift": 18.55
+   "lift": 17.0
   },
   {
    "title": "Speed Overwrites His 98% GTA 6 Save File \ud83d\udc80\ud83d\ude2d",
    "views": 2,
-   "lift": 0.36
+   "lift": 0.33
   },
   {
    "title": "Speed Finishes GTA 6 After 52 Hours Awake \ud83d\ude2d",
    "views": 3,
-   "lift": 0.55
+   "lift": 0.5
   },
   {
    "title": "Speed Reacts To Bag In GTA 6 \ud83d\ude2d",
@@ -4924,12 +5004,12 @@
   {
    "title": "Dinah Starts The Stream Laughing Uncontrollably \ud83d\ude2d\ud83d\ude02",
    "views": 8,
-   "lift": 1.45
+   "lift": 1.33
   },
   {
    "title": "CaseOh Get Jump Scared Mid Game \ud83d\ude2d",
    "views": 16,
-   "lift": 2.91
+   "lift": 2.67
   }
  ],
  "tiktok": {
@@ -4947,138 +5027,6 @@
   }
  },
  "chat_spikes": {
-  "LHoHInbPkk0": [
-   {
-    "t": 14019,
-    "ratio": 11.7,
-    "msgs": 106,
-    "sample": [
-     "yo",
-     "yooooo",
-     "yooo",
-     "Bro nobody\u2019s watching ts ",
-     "Yooo"
-    ]
-   },
-   {
-    "t": 37434,
-    "ratio": 9.0,
-    "msgs": 144,
-    "sample": [
-     "W",
-     "W",
-     "W",
-     "W",
-     "w"
-    ]
-   },
-   {
-    "t": 21844,
-    "ratio": 5.1,
-    "msgs": 34,
-    "sample": [
-     "Back is crazy",
-     "what percentage he at?",
-     "W",
-     "yooo"
-    ]
-   },
-   {
-    "t": 12704,
-    "ratio": 5.1,
-    "msgs": 79,
-    "sample": [
-     "Ww",
-     "W",
-     "W",
-     "W",
-     "ww"
-    ]
-   },
-   {
-    "t": 16714,
-    "ratio": 4.9,
-    "msgs": 61,
-    "sample": [
-     "Nah",
-     "@DeandreReynecker WHY???????????'",
-     "nah",
-     "YESS BROO",
-     "nah"
-    ]
-   }
-  ],
-  "TQ24v1RFw5s": [
-   {
-    "t": 22249,
-    "ratio": 33.0,
-    "msgs": 48,
-    "sample": [
-     "W",
-     "Bro how long do u have on this game gng",
-     "W",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 16959,
-    "ratio": 21.9,
-    "msgs": 63,
-    "sample": [
-     "L",
-     "L",
-     "L",
-     "L",
-     "L"
-    ]
-   },
-   {
-    "t": 20389,
-    "ratio": 12.3,
-    "msgs": 27,
-    "sample": [
-     "W",
-     "W",
-     "W",
-     "W",
-     "W"
-    ]
-   },
-   {
-    "t": 21544,
-    "ratio": 11.8,
-    "msgs": 36,
-    "sample": [
-     "w",
-     "w",
-     "w",
-     "w",
-     "W"
-    ]
-   },
-   {
-    "t": 8064,
-    "ratio": 9.9,
-    "msgs": 32,
-    "sample": [
-     "w",
-     "w",
-     "w",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 4414,
-    "ratio": 9.3,
-    "msgs": 56,
-    "sample": [
-     "I cant watch bro how is he this bad",
-     "Yo"
-    ]
-   }
-  ],
   "PHSsdHu2Er0": [
    {
     "t": 559,
@@ -6109,7 +6057,120 @@
    }
   ],
   "xTBW50s9SxM": [],
-  "gwWj7-sgq_I": []
+  "gwWj7-sgq_I": [],
+  "LZEDt3dFEs8": [
+   {
+    "t": 79,
+    "ratio": 3.4,
+    "msgs": 381,
+    "sample": [
+     "W SPEED",
+     "W",
+     "WWW IS IN THE CHATTT",
+     "What happened to Jupiter mate?",
+     "YOOOOOO"
+    ]
+   },
+   {
+    "t": 7734,
+    "ratio": 3.3,
+    "msgs": 409,
+    "sample": [
+     "WWWWW",
+     "Wwwwwwwwww",
+     "wwww",
+     "WWWWWW",
+     "Wwww"
+    ]
+   },
+   {
+    "t": 1309,
+    "ratio": 2.7,
+    "msgs": 264,
+    "sample": [
+     "W KID",
+     "W",
+     "W speed",
+     "LOLLLLLLLLLLLLL WTF",
+     "W"
+    ]
+   },
+   {
+    "t": 829,
+    "ratio": 2.7,
+    "msgs": 256,
+    "sample": [
+     "w",
+     "w",
+     "www",
+     "W",
+     "w"
+    ]
+   }
+  ],
+  "JFAeY3w5TxI": [
+   {
+    "t": 9104,
+    "ratio": 5.9,
+    "msgs": 65,
+    "sample": [
+     "YOOOO",
+     "Yo jynxzi do u still like turtles? ",
+     "No way he got Oregon again",
+     "yo",
+     "yooo"
+    ]
+   },
+   {
+    "t": 7344,
+    "ratio": 5.7,
+    "msgs": 71,
+    "sample": [
+     "HOLY",
+     "LMFAO",
+     "WWWWW",
+     "WHATTTT SCRIPTEDDDD",
+     "HOLY CLUTCH"
+    ]
+   },
+   {
+    "t": 8784,
+    "ratio": 5.0,
+    "msgs": 64,
+    "sample": [
+     "why is it live again bro",
+     "yoo",
+     "yoooooooo"
+    ]
+   },
+   {
+    "t": 23079,
+    "ratio": 5.0,
+    "msgs": 42,
+    "sample": []
+   },
+   {
+    "t": 5114,
+    "ratio": 4.8,
+    "msgs": 138,
+    "sample": [
+     "Yo Jynx, a little tip in regards of chess. You should think about what the opponent wants to do when he moves a piece. Think more about what his idea is..",
+     "yoooooooooo its ozzy \\"
+    ]
+   },
+   {
+    "t": 20594,
+    "ratio": 4.6,
+    "msgs": 53,
+    "sample": [
+     "what happened to mingo game",
+     "YO calm",
+     "?????????? cant her U",
+     "What??",
+     "my speakers bro"
+    ]
+   }
+  ]
  },
  "edit": {
   "stats": {
