@@ -2,23 +2,23 @@
  "source_weight": {
   "jynxzi": 2.99,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.57,
-  "stableronaldo": 0.32,
-  "caseoh": 2.99,
+  "ishowspeed": 0.64,
+  "stableronaldo": 0.31,
+  "caseoh": 2.93,
   "xqc": 0.31,
-  "lacy": 2.2,
-  "theburntpeanut": 1.01
+  "lacy": 2.09,
+  "theburntpeanut": 0.97
  },
  "slot_weight": {
   "2": 0.67,
   "21": 2.42,
-  "8": 0.31,
-  "4": 0.82,
-  "22": 1.13,
-  "17": 2.96,
-  "6": 1.71,
+  "8": 0.32,
+  "4": 0.86,
+  "22": 1.08,
+  "17": 2.98,
+  "6": 1.63,
   "1": 0.31,
-  "5": 0.57,
+  "5": 0.58,
   "13": 2.99
  },
  "used_moments": [
@@ -246,7 +246,10 @@
   "H4_YoSpIPE4@47",
   "LZEDt3dFEs8@2",
   "JFAeY3w5TxI@244",
-  "clip_01MA20SXGRZTZZWBCYCBNJGWRC@0"
+  "clip_01MA20SXGRZTZZWBCYCBNJGWRC@0",
+  "2962715366@188",
+  "2961676834@28",
+  "2961812377@333"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -4673,6 +4676,86 @@
     "script": 0.6,
     "audience": 0.5
    }
+  },
+  "2962715366@188": {
+   "title": "CaseOh Starts Horror Demo Dashie Recommended \ud83d\ude2d\ud83c\udfae",
+   "source": "caseoh",
+   "post_utc": "2026-12-19 17:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.66,
+    "live": 0.13,
+    "script": 0.35,
+    "audience": 0.5
+   },
+   "video_id": "Jn6Q2TQARgA",
+   "words": [
+    "anywhere",
+    "bangs",
+    "dashie",
+    "demo",
+    "game",
+    "horror",
+    "loads",
+    "recommended",
+    "starts",
+    "steam",
+    "trending"
+   ]
+  },
+  "2961676834@28": {
+   "title": "Peanut Reacts To Hutch Getting Hit By A Shoe \ud83d\ude2d\ud83d\udc5f",
+   "source": "theburntpeanut",
+   "post_utc": "2026-12-19 22:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "slow",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "beat"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.63,
+    "live": 0.1,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "2961812377@333": {
+   "title": "CaseOh Encounters An Unexpected Jumpscare Mid Game \ud83d\ude2d\ud83d\udc80",
+   "source": "caseoh",
+   "post_utc": "2026-12-20 03:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 2,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "caption_words"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.59,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -4862,9 +4945,14 @@
  },
  "own_results": [
   {
+   "title": "CaseOh Spots Real Photo Mid Game \ud83d\ude2d",
+   "views": 4,
+   "lift": 0.67
+  },
+  {
    "title": "Jynxzi Announces Tomorrow's Schedule Mid Solo Queue \ud83d\ude2d",
-   "views": 23,
-   "lift": 3.83
+   "views": 26,
+   "lift": 4.33
   },
   {
    "title": "Lacy Exposes How Silky Uses The Urinal \ud83d\ude2d",
@@ -4883,8 +4971,8 @@
   },
   {
    "title": "Jynxzi Freezes Stream Playing Post Malone \ud83d\ude2d\ud83d\udc80",
-   "views": 0,
-   "lift": 0.0
+   "views": 1,
+   "lift": 0.17
   },
   {
    "title": "CaseOh Spots The Creature Moving Mid Game \ud83d\ude2d",
@@ -5005,11 +5093,6 @@
    "title": "Dinah Starts The Stream Laughing Uncontrollably \ud83d\ude2d\ud83d\ude02",
    "views": 8,
    "lift": 1.33
-  },
-  {
-   "title": "CaseOh Get Jump Scared Mid Game \ud83d\ude2d",
-   "views": 16,
-   "lift": 2.67
   }
  ],
  "tiktok": {
@@ -5027,20 +5110,6 @@
   }
  },
  "chat_spikes": {
-  "PHSsdHu2Er0": [
-   {
-    "t": 559,
-    "ratio": 2.9,
-    "msgs": 225,
-    "sample": [
-     "W",
-     "w",
-     "W",
-     "W",
-     "W"
-    ]
-   }
-  ],
   "S3NEzaumEnQ": [
    {
     "t": 5764,
@@ -6170,7 +6239,8 @@
      "my speakers bro"
     ]
    }
-  ]
+  ],
+  "a3lXvIakqsQ": []
  },
  "edit": {
   "stats": {

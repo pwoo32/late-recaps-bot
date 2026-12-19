@@ -1,0 +1,347 @@
+[
+ {
+  "id": 1,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2962715366",
+  "video_title": "You not going anywhere😂😂😂",
+  "url": "https://www.twitch.tv/videos/2962715366?t=1h34m23s",
+  "moment": "1:34:23",
+  "start": 5657,
+  "end": 5687,
+  "rank": 41.07,
+  "signal": "Twitch clip, 6,310 views (558/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "You not going anywhere😂😂😂"
+  ],
+  "stream_age_h": 11.3,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.66,
+   "live": 0.13,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "CaseOh clips pull 3,733 views/hour this week, up 7466% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.66,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; stream is 11h old (fresh)"
+   },
+   "live": {
+    "score": 0.13,
+    "why": "Twitch clip at 558/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At You Not Going Anywhere 😭\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-19T15:58:43Z",
+  "council_why": "CaseOh's clips have seen a massive increase in views, and the stream is very fresh, which could drive more views.",
+  "post_utc": "2026-12-19 17:00",
+  "post_local": "Sat 12:00 PM ET",
+  "title": "CaseOh Starts Horror Demo Dashie Recommended 😭🎮",
+  "hook": "DASHIE SAID THIS GAME BANGS",
+  "context": "CaseOh loads up a trending horror demo on Steam",
+  "take": "Trusting Dashie on horror demos is always a trap, but he genuinely believes this one will be different.",
+  "summary": "CaseOh checks out a newly released horror demo on Steam after noticing Dashie uploaded gameplay of it. He refuses to watch Dashie's video beforehand to avoid spoilers.",
+  "tiktok_caption": "CaseOh trusts Dashie's taste in horror demos a little too much.",
+  "hashtags": [
+   "#shorts",
+   "#clips",
+   "#funny"
+  ],
+  "tags": [
+   "caseoh",
+   "caseoh horror",
+   "dashie",
+   "dashiegames",
+   "caseoh funny moments",
+   "steam demo",
+   "caseoh clips",
+   "twitch clips",
+   "horror game",
+   "spooky ouija"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "CaseOh checks out a newly released horror demo on Steam after noticing Dashie uploaded gameplay of it. He refuses to watch Dashie's video beforehand to avoid spoilers.\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2962715366?t=1h34m23s\nGo support CaseOh, all credit to them.\n\n#shorts #clips #funny #caseoh",
+  "key": "2962715366@188",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "He avoids spoilers just to walk straight into whatever nightmare Dashie already survived.",
+  "aside": "If Dashie played it first, chaos is guaranteed.",
+  "aside_after": "had uploaded a video",
+  "script_source": "transcript",
+  "upload_tags": [
+   "caseoh",
+   "caseoh horror",
+   "dashie",
+   "dashiegames",
+   "caseoh funny moments",
+   "steam demo",
+   "caseoh clips",
+   "twitch clips",
+   "horror game",
+   "spooky ouija",
+   "case oh",
+   "shorts"
+  ],
+  "youtube_id": "Jn6Q2TQARgA"
+ },
+ {
+  "id": 2,
+  "source": "theburntpeanut",
+  "creator": "TheBurntPeanut",
+  "platform": "twitch",
+  "video_id": "2961676834",
+  "video_title": "Peanut reacts to Hutch getting hit by a shoe",
+  "url": "https://www.twitch.tv/videos/2961676834?t=0h14m17s",
+  "moment": "14:17",
+  "start": 851,
+  "end": 881,
+  "rank": 16.66,
+  "signal": "Twitch clip, 712 views (21/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Peanut reacts to Hutch getting hit by a shoe"
+  ],
+  "stream_age_h": 34.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "beat"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.63,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Peanut clips pull 2,356 views/hour this week, up 4712% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Peanut"
+   },
+   "analytics": {
+    "score": 0.63,
+    "why": "Peanut clips spread 1.1x our typical clip; has a spoken premise (bet/question/challenge); stream is 34h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 21/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Peanut At Reacts to Hutch Getting 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-19T15:58:43Z",
+  "council_why": "TheBurntPeanut's clip has a clear premise and is from a stream that has been performing well, indicating potential for higher views.",
+  "post_utc": "2026-12-19 22:00",
+  "post_local": "Sat 05:00 PM ET",
+  "title": "Peanut Reacts To Hutch Getting Hit By A Shoe 😭👟",
+  "hook": "HUTCH GETS HIT BY SHOE",
+  "context": "Peanut watches Hutch take a direct hit",
+  "take": "Nobody expects flying footwear during a stream review, and Hutch definitely did not see that incoming projectile.",
+  "summary": "Peanut reacts to Hutch getting struck by a thrown shoe on stream. Watch Peanut react to Hutch live.",
+  "tiktok_caption": "Peanut watches Hutch get hit with a shoe on stream",
+  "hashtags": [
+   "#shorts",
+   "#funny",
+   "#clips"
+  ],
+  "tags": [
+   "Peanut",
+   "TheBurntPeanut",
+   "Hutch",
+   "Peanut reacts",
+   "Hutch shoe",
+   "streamer reaction",
+   "Twitch clips",
+   "funny stream moments"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Peanut reacts to Hutch getting struck by a thrown shoe on stream. Watch Peanut react to Hutch live.\n\nFull stream by TheBurntPeanut: https://www.twitch.tv/videos/2961676834?t=0h14m17s\nGo support TheBurntPeanut, all credit to them.\n\n#shorts #funny #clips #theburntpeanut #burntpeanut",
+  "key": "2961676834@28",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "There was zero hesitation on that throw, leaving Peanut completely stunned by the accuracy.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "Peanut",
+   "TheBurntPeanut",
+   "Hutch",
+   "Peanut reacts",
+   "Hutch shoe",
+   "streamer reaction",
+   "Twitch clips",
+   "funny stream moments",
+   "theburntpeanut",
+   "burnt peanut",
+   "the burnt peanut",
+   "peanut",
+   "shorts"
+  ]
+ },
+ {
+  "id": 3,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2961812377",
+  "video_title": "unexpected",
+  "url": "https://www.twitch.tv/videos/2961812377?t=2h46m55s",
+  "moment": "2:46:55",
+  "start": 10009,
+  "end": 10039,
+  "rank": 46.0,
+  "signal": "Twitch clip, 4,116 views (161/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "unexpected"
+  ],
+  "stream_age_h": 25.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.59,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "CaseOh clips pull 3,733 views/hour this week, up 7466% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.59,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; stream is 26h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 161/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At Unexpected 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-19T15:58:43Z",
+  "council_why": "CaseOh's clip, while slightly older, still has a high view rate and a clear premise, making it a strong contender for higher views.",
+  "post_utc": "2026-12-20 03:00",
+  "post_local": "Sat 10:00 PM ET",
+  "title": "CaseOh Encounters An Unexpected Jumpscare Mid Game 😭💀",
+  "hook": "NOTHING COULD PREPARE HIM",
+  "context": "CaseOh checks the dark corridor",
+  "take": "His quiet confidence lasted exactly until he turned the corner and met what was lurking in the dark.",
+  "summary": "CaseOh gets caught off guard by an unexpected moment mid game. Check out CaseOh facing another terrifying surprise.",
+  "tiktok_caption": "CaseOh was completely unprepared for what happened next",
+  "hashtags": [
+   "#shorts",
+   "#caseoh",
+   "#trending"
+  ],
+  "tags": [
+   "CaseOh",
+   "CaseOh clips",
+   "CaseOh jumpscare",
+   "CaseOh funny moments",
+   "CaseOh horror game",
+   "Twitch highlights",
+   "CaseOh reaction",
+   "unexpected"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "CaseOh gets caught off guard by an unexpected moment mid game. Check out CaseOh facing another terrifying surprise.\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2961812377?t=2h46m55s\nGo support CaseOh, all credit to them.\n\n#shorts #caseoh #trending",
+  "key": "2961812377@333",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "That unmuted mic scream proved once again that horror games always get the last laugh.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "CaseOh",
+   "CaseOh clips",
+   "CaseOh jumpscare",
+   "CaseOh funny moments",
+   "CaseOh horror game",
+   "Twitch highlights",
+   "CaseOh reaction",
+   "unexpected",
+   "caseoh",
+   "case oh",
+   "shorts"
+  ]
+ }
+]

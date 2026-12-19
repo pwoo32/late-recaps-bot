@@ -1,0 +1,251 @@
+[
+ {
+  "id": 1,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2962715366",
+  "video_title": "You not going anywhere😂😂😂",
+  "url": "https://www.twitch.tv/videos/2962715366?t=1h34m23s",
+  "moment": "1:34:23",
+  "start": 5657,
+  "end": 5687,
+  "rank": 41.07,
+  "signal": "Twitch clip, 6,310 views (558/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "You not going anywhere😂😂😂"
+  ],
+  "stream_age_h": 11.3,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.66,
+   "live": 0.13,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "CaseOh clips pull 3,733 views/hour this week, up 7466% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.66,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; stream is 11h old (fresh)"
+   },
+   "live": {
+    "score": 0.13,
+    "why": "Twitch clip at 558/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At You Not Going Anywhere 😭\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-19T15:58:43Z",
+  "council_why": "CaseOh's clips have seen a massive increase in views, and the stream is very fresh, which could drive more views.",
+  "post_utc": "2026-12-19 17:00",
+  "post_local": "Sat 12:00 PM ET",
+  "title": "CaseOh You not going anywhere😂😂😂 😭",
+  "hook": "YOU NOT GOING ANYWHERE😂😂😂",
+  "context": "CaseOh live, You not going anywhere😂😂😂",
+  "take": "This is why chat can't stop clipping CaseOh.",
+  "summary": "CaseOh live: You not going anywhere😂😂😂",
+  "tiktok_caption": "CaseOh in You not going anywhere😂😂😂.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "CaseOh live, You not going anywhere😂😂😂\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2962715366?t=1h34m23s\nGo support CaseOh, all credit to them.\n\n#caseoh #shorts #kaicenat #ishowspeed #edit",
+  "key": "2962715366@188",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 2,
+  "source": "theburntpeanut",
+  "creator": "TheBurntPeanut",
+  "platform": "twitch",
+  "video_id": "2961676834",
+  "video_title": "Peanut reacts to Hutch getting hit by a shoe",
+  "url": "https://www.twitch.tv/videos/2961676834?t=0h14m17s",
+  "moment": "14:17",
+  "start": 851,
+  "end": 881,
+  "rank": 16.66,
+  "signal": "Twitch clip, 712 views (21/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Peanut reacts to Hutch getting hit by a shoe"
+  ],
+  "stream_age_h": 34.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "beat"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.63,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Peanut clips pull 2,356 views/hour this week, up 4712% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Peanut"
+   },
+   "analytics": {
+    "score": 0.63,
+    "why": "Peanut clips spread 1.1x our typical clip; has a spoken premise (bet/question/challenge); stream is 34h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 21/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Peanut At Reacts to Hutch Getting 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-19T15:58:43Z",
+  "council_why": "TheBurntPeanut's clip has a clear premise and is from a stream that has been performing well, indicating potential for higher views.",
+  "post_utc": "2026-12-19 22:00",
+  "post_local": "Sat 05:00 PM ET",
+  "title": "Peanut Peanut reacts to Hutch getting hit b 🤯",
+  "hook": "PEANUT REACTS TO HUTCH GETTING HIT BY A ",
+  "context": "TheBurntPeanut live, Peanut reacts to Hutch getting hit by a shoe",
+  "take": "This is why chat can't stop clipping Peanut.",
+  "summary": "TheBurntPeanut live: Peanut reacts to Hutch getting hit by a shoe",
+  "tiktok_caption": "Peanut in Peanut reacts to Hutch getting hit by a shoe.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "TheBurntPeanut live, Peanut reacts to Hutch getting hit by a shoe\n\nFull stream by TheBurntPeanut: https://www.twitch.tv/videos/2961676834?t=0h14m17s\nGo support TheBurntPeanut, all credit to them.\n\n#theburntpeanut #burntpeanut #shorts #kaicenat #ishowspeed #edit",
+  "key": "2961676834@28",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 3,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2961812377",
+  "video_title": "unexpected",
+  "url": "https://www.twitch.tv/videos/2961812377?t=2h46m55s",
+  "moment": "2:46:55",
+  "start": 10009,
+  "end": 10039,
+  "rank": 46.0,
+  "signal": "Twitch clip, 4,116 views (161/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "unexpected"
+  ],
+  "stream_age_h": 25.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.59,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "CaseOh clips pull 3,733 views/hour this week, up 7466% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.59,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; stream is 26h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 161/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At Unexpected 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-19T15:58:43Z",
+  "council_why": "CaseOh's clip, while slightly older, still has a high view rate and a clear premise, making it a strong contender for higher views.",
+  "post_utc": "2026-12-20 03:00",
+  "post_local": "Sat 10:00 PM ET",
+  "title": "CaseOh unexpected 🤯",
+  "hook": "UNEXPECTED",
+  "context": "CaseOh live, unexpected",
+  "take": "Keep your eyes on CaseOh right here.",
+  "summary": "CaseOh live: unexpected",
+  "tiktok_caption": "CaseOh in unexpected.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "CaseOh live, unexpected\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2961812377?t=2h46m55s\nGo support CaseOh, all credit to them.\n\n#caseoh #shorts #kaicenat #ishowspeed #edit",
+  "key": "2961812377@333",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ }
+]
