@@ -1,0 +1,344 @@
+[
+ {
+  "id": 1,
+  "source": "ishowspeed",
+  "creator": "IShowSpeed",
+  "platform": "youtube",
+  "video_id": "xTBW50s9SxM",
+  "video_title": "irl stream in China 🇨🇳 CHONGQING CYBER CITY (English Subtitles)",
+  "url": "https://www.youtube.com/watch?v=xTBW50s9SxM&t=19732s",
+  "moment": "5:28:52",
+  "start": 19726,
+  "end": 19756,
+  "rank": 10.33,
+  "signal": "5 timestamp comments, 42 likes",
+  "signals": [
+   "comments"
+  ],
+  "quotes": [
+   "me when eye contact with my crush",
+   "I freaking laughed so much",
+   "This dude.... mannn"
+  ],
+  "stream_age_h": 98.7,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 0.89,
+   "study": 1.0,
+   "analytics": 0.52,
+   "live": 0.37,
+   "script": 0.65,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.89,
+    "why": "Speed clips pull 1,644,703 views/hour this week, up 47% since the last scan; matches what's viral now: china"
+   },
+   "study": {
+    "score": 1.0,
+    "why": "3 of the top channels' breakout Shorts are Speed clips; Speed is in 99 of their recent titles"
+   },
+   "analytics": {
+    "score": 0.52,
+    "why": "Speed clips spread 1.1x our typical clip; viewer timestamp comments moments do 0.7x; no clear premise, may be visual-only; news people search for (guest China CHONGQING), like our only 50+ view Short; stream is 99h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.37,
+    "why": "5 timestamp comments, 42 likes"
+   },
+   "script": {
+    "score": 0.65,
+    "why": "draft title: \"Speed At China Chongqing Cyber City 😭\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-20T16:14:20Z",
+  "council_why": "Trend researcher gives a high score due to Speed's clips being viral now and matching current trends, and the channel study indicates that top channels often break out with Speed's clips.",
+  "post_utc": "2026-12-20 23:00",
+  "post_local": "Sun 06:00 PM ET",
+  "title": "Speed Tries Flirting In Chongqing Cyber City 😭🇨🇳",
+  "hook": "HE FORGOT HOW TO SPEAK",
+  "context": "Chongqing Cyber City IRL Stream",
+  "take": "Speed spent the entire stream acting bold until he actually tried speaking to a local girl in Chongqing.",
+  "summary": "Speed tries to speak to a local girl during his Chongqing Cyber City IRL stream in China with hilarious results.",
+  "tiktok_caption": "Speed completely freezes while trying to talk to a girl in Chongqing Cyber City.",
+  "hashtags": [
+   "#ishowspeed",
+   "#china",
+   "#funny"
+  ],
+  "tags": [
+   "ishowspeed",
+   "speed",
+   "speed in china",
+   "chongqing",
+   "cyber city",
+   "speed irl stream",
+   "china stream",
+   "ishowspeed funny moments",
+   "speed chongqing"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Speed tries to speak to a local girl during his Chongqing Cyber City IRL stream in China with hilarious results.\n\nFull stream by IShowSpeed: https://www.youtube.com/watch?v=xTBW50s9SxM&t=19732s\nGo support IShowSpeed, all credit to them.\n\n#ishowspeed #china #funny #speed #shorts",
+  "key": "xTBW50s9SxM@657",
+  "permission": "fan clipping is widespread and tolerated; no official paid program found (Oct 2026)",
+  "payoff": "He practiced Chinese phrases for hours just to deliver the most awkward eye contact imaginable.",
+  "aside": "He completely panicked and started repeating made-up sounds.",
+  "aside_after": "What's your kai wa sanda?",
+  "script_source": "transcript",
+  "upload_tags": [
+   "ishowspeed",
+   "speed",
+   "speed in china",
+   "chongqing",
+   "cyber city",
+   "speed irl stream",
+   "china stream",
+   "ishowspeed funny moments",
+   "speed chongqing",
+   "shorts"
+  ],
+  "held": "copyright: only 22% of the clip is speech (likely music or noise, and nothing to react to)"
+ },
+ {
+  "id": 2,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "JPAVUpDrLXA",
+  "video_title": "JYNXZI MASTERED CHESS",
+  "url": "https://www.youtube.com/watch?v=JPAVUpDrLXA&t=3639s",
+  "moment": "1:00:39",
+  "start": 3633,
+  "end": 3663,
+  "rank": 15.77,
+  "signal": "chat went 2.6x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "W chess stream",
+   "yo its my birthday ",
+   "Yo Declan if you’re in this chat type 1"
+  ],
+  "stream_age_h": 21.1,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 0.08,
+   "study": 0.25,
+   "analytics": 1.0,
+   "live": 0.43,
+   "script": 1.0,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.08,
+    "why": "Jynxzi clips pull 2,205 views/hour this week, down 33% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 1.0,
+    "why": "Jynxzi clips spread 1.6x our typical clip; chat spike moments do 1.3x; has a spoken premise (bet/question/challenge); news people search for (birthday), like our only 50+ view Short; stream is 21h old"
+   },
+   "live": {
+    "score": 0.43,
+    "why": "chat went 2.6x"
+   },
+   "script": {
+    "score": 1.0,
+    "why": "draft title: \"Jynxzi: \"So, What Do You Think?\" 🔥\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-20T16:14:20Z",
+  "council_why": "Analytics reviewer gives a high score due to the clip's spread being significantly higher than average, and the stream being relatively new, giving it more time to grow.",
+  "post_utc": "2026-12-20 17:00",
+  "post_local": "Sun 12:00 PM ET",
+  "title": "Jynxzi Realizes His Mic Was Muted During Chess 😭",
+  "hook": "HE TALKED TO NOBODY",
+  "context": "Jynxzi reviewing his moves mid chess match",
+  "take": "Nothing hurts more than delivering a full analytical speech only to find out you were talking to absolute silence.",
+  "summary": "Jynxzi breaks down his opening moves in chess before realizing his microphone was muted the entire time.",
+  "tiktok_caption": "Jynxzi playing chess on stream only to realize his mic was muted the whole time",
+  "hashtags": [
+   "#jynxzi",
+   "#shorts",
+   "#clips"
+  ],
+  "tags": [
+   "jynxzi",
+   "jynxzi chess",
+   "jynxzi clips",
+   "jynxzi funny moments",
+   "chess",
+   "jynxzi muted",
+   "twitch clips",
+   "streamer moments"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Jynxzi breaks down his opening moves in chess before realizing his microphone was muted the entire time.\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=JPAVUpDrLXA&t=3639s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #shorts #clips",
+  "key": "JPAVUpDrLXA@121",
+  "permission": "fan clipping tolerated; check for a Whop campaign",
+  "payoff": "Bro really broke down grandmaster opening theory entirely for himself and nobody else.",
+  "aside": "He genuinely thought his opponent was ignoring him.",
+  "aside_after": "Feel like I played by the",
+  "script_source": "transcript",
+  "upload_tags": [
+   "jynxzi",
+   "jynxzi chess",
+   "jynxzi clips",
+   "jynxzi funny moments",
+   "chess",
+   "jynxzi muted",
+   "twitch clips",
+   "streamer moments",
+   "shorts"
+  ],
+  "youtube_id": "qdTC-mKsIEc"
+ },
+ {
+  "id": 3,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2962715366",
+  "video_title": "OH YEAH",
+  "url": "https://www.twitch.tv/videos/2962715366?t=1h15m32s",
+  "moment": "1:15:32",
+  "start": 4526,
+  "end": 4556,
+  "rank": 47.87,
+  "signal": "Twitch clip, 4,829 views (189/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "OH YEAH"
+  ],
+  "stream_age_h": 25.6,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.35,
+   "layout": "face34",
+   "test": "gap"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.59,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "CaseOh clips pull 29,804 views/hour this week, up 689% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.59,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; stream is 26h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 189/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh Didn't See This Coming 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-20T16:14:20Z",
+  "council_why": "Trend researcher gives a high score due to CaseOh's clips being highly viral now, and the analytics reviewer also gives a high score due to the clip's spread being significantly higher than average.",
+  "post_utc": "2026-12-20 20:00",
+  "post_local": "Sun 03:00 PM ET",
+  "title": "CaseOh Spots The Creature Peeking Again 😭",
+  "hook": "LOOK AT THE CORNER SCREEN",
+  "context": "CaseOh playing late night horror solo",
+  "take": "He tried convincing chat the room was clear, but horror games always time their scares exactly when he relaxes.",
+  "summary": "CaseOh gets caught off guard while investigating a corner mid horror stream. The timing could not have been worse.",
+  "tiktok_caption": "CaseOh reacts to another sudden jump scare while streaming late night horror",
+  "hashtags": [
+   "#caseoh",
+   "#funny",
+   "#clips"
+  ],
+  "tags": [
+   "caseoh",
+   "caseoh clips",
+   "caseoh horror",
+   "caseoh funny",
+   "twitch",
+   "jump scare",
+   "horror game",
+   "streamer"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "CaseOh gets caught off guard while investigating a corner mid horror stream. The timing could not have been worse.\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2962715366?t=1h15m32s\nGo support CaseOh, all credit to them.\n\n#caseoh #funny #clips #shorts",
+  "key": "2962715366@151",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "He claims nothing gets past him, yet every single jump scare catches him completely off guard.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "caseoh",
+   "caseoh clips",
+   "caseoh horror",
+   "caseoh funny",
+   "twitch",
+   "jump scare",
+   "horror game",
+   "streamer",
+   "case oh",
+   "shorts"
+  ]
+ }
+]

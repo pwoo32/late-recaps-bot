@@ -2,24 +2,25 @@
  "source_weight": {
   "jynxzi": 2.99,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.64,
+  "ishowspeed": 0.78,
   "stableronaldo": 0.31,
-  "caseoh": 2.93,
+  "caseoh": 2.89,
   "xqc": 0.31,
-  "lacy": 2.09,
-  "theburntpeanut": 0.97
+  "lacy": 2.02,
+  "theburntpeanut": 0.95
  },
  "slot_weight": {
   "2": 0.67,
   "21": 2.42,
-  "8": 0.32,
-  "4": 0.86,
-  "22": 1.08,
-  "17": 2.98,
-  "6": 1.63,
+  "8": 0.53,
+  "4": 0.88,
+  "22": 1.05,
+  "17": 2.99,
+  "6": 1.58,
   "1": 0.31,
   "5": 0.58,
-  "13": 2.99
+  "13": 2.99,
+  "20": 1.0
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -249,7 +250,10 @@
   "clip_01MA20SXGRZTZZWBCYCBNJGWRC@0",
   "2962715366@188",
   "2961676834@28",
-  "2961812377@333"
+  "2961812377@333",
+  "xTBW50s9SxM@657",
+  "JPAVUpDrLXA@121",
+  "2962715366@151"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -4756,6 +4760,88 @@
     "script": 0.35,
     "audience": 0.5
    }
+  },
+  "xTBW50s9SxM@657": {
+   "title": "Speed Asks Kai \"What's Your Kaiwan?\" \ud83d\ude2d",
+   "source": "ishowspeed",
+   "post_utc": "2026-12-20 23:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 0.89,
+    "study": 1.0,
+    "analytics": 0.52,
+    "live": 0.37,
+    "script": 0.65,
+    "audience": 0.5
+   }
+  },
+  "JPAVUpDrLXA@121": {
+   "title": "Jynxzi Realizes His Mic Was Muted During Chess \ud83d\ude2d",
+   "source": "jynxzi",
+   "post_utc": "2026-12-20 17:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 2,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "caption_words"
+   },
+   "council": {
+    "trend": 0.08,
+    "study": 0.25,
+    "analytics": 1.0,
+    "live": 0.43,
+    "script": 1.0,
+    "audience": 0.5
+   },
+   "video_id": "qdTC-mKsIEc",
+   "words": [
+    "birthday",
+    "chess",
+    "declan",
+    "during",
+    "mastered",
+    "match",
+    "moves",
+    "muted",
+    "nobody",
+    "realizes",
+    "reviewing",
+    "talked",
+    "type"
+   ]
+  },
+  "2962715366@151": {
+   "title": "CaseOh Spots The Creature Peeking Again \ud83d\ude2d",
+   "source": "caseoh",
+   "post_utc": "2026-12-20 20:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.35,
+    "layout": "face34",
+    "test": "gap"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.59,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -4945,6 +5031,11 @@
  },
  "own_results": [
   {
+   "title": "Speed Kicks Off His Hong Kong Christmas Stream \ud83d\ude2d",
+   "views": 12,
+   "lift": 2.0
+  },
+  {
    "title": "CaseOh Spots Real Photo Mid Game \ud83d\ude2d",
    "views": 4,
    "lift": 0.67
@@ -5088,11 +5179,6 @@
    "title": "Ronaldo Has An Instant Reaction On Stream \ud83d\ude2d",
    "views": 0,
    "lift": 0.0
-  },
-  {
-   "title": "Dinah Starts The Stream Laughing Uncontrollably \ud83d\ude2d\ud83d\ude02",
-   "views": 8,
-   "lift": 1.33
   }
  ],
  "tiktok": {
@@ -5110,70 +5196,6 @@
   }
  },
  "chat_spikes": {
-  "S3NEzaumEnQ": [
-   {
-    "t": 5764,
-    "ratio": 9.1,
-    "msgs": 121,
-    "sample": [
-     "Bro Look like Tony Soprano",
-     "nah",
-     "yoooooooooo"
-    ]
-   },
-   {
-    "t": 9734,
-    "ratio": 8.5,
-    "msgs": 66,
-    "sample": [
-     "w",
-     "W eats ",
-     "W",
-     "W",
-     "W KAIYA"
-    ]
-   },
-   {
-    "t": 21714,
-    "ratio": 5.9,
-    "msgs": 33,
-    "sample": [
-     "w",
-     "W",
-     "W",
-     "W",
-     "W"
-    ]
-   },
-   {
-    "t": 4934,
-    "ratio": 5.7,
-    "msgs": 69,
-    "sample": [
-     "w"
-    ]
-   },
-   {
-    "t": 8009,
-    "ratio": 5.1,
-    "msgs": 88,
-    "sample": [
-     "BRO I THOUGHT YOU WANNA DO EASTER"
-    ]
-   },
-   {
-    "t": 3274,
-    "ratio": 4.9,
-    "msgs": 37,
-    "sample": [
-     "bro a red light was flashing it was the alarm :police_car_light:",
-     "yo",
-     "Bro your dumb af Kai"
-    ]
-   }
-  ],
-  "Q31GfI-kGB8": [],
-  "izXcd-bU72k": [],
   "0C6u0rRJEIg": [],
   "AHtPn8fmJ2Y": [
    {
@@ -6240,7 +6262,116 @@
     ]
    }
   ],
-  "a3lXvIakqsQ": []
+  "a3lXvIakqsQ": [],
+  "ol9DSmr-ipU": [],
+  "kccp8AoGheU": [
+   {
+    "t": 5069,
+    "ratio": 4.6,
+    "msgs": 84,
+    "sample": []
+   },
+   {
+    "t": 8669,
+    "ratio": 4.3,
+    "msgs": 42,
+    "sample": [
+     "Jynxi what\u2019s Ur hair routine so I don\u2019t get a receding hairline"
+    ]
+   },
+   {
+    "t": 8124,
+    "ratio": 3.9,
+    "msgs": 28,
+    "sample": [
+     "???",
+     "holy clipfarm",
+     "L EGO",
+     "Yooooooo",
+     "wtf"
+    ]
+   },
+   {
+    "t": 4799,
+    "ratio": 3.4,
+    "msgs": 20,
+    "sample": [
+     "l scripted",
+     "this is crazy",
+     "L CHEATERRR"
+    ]
+   },
+   {
+    "t": 14574,
+    "ratio": 3.3,
+    "msgs": 21,
+    "sample": [
+     "l",
+     "WTF",
+     "lul"
+    ]
+   },
+   {
+    "t": 9684,
+    "ratio": 3.2,
+    "msgs": 18,
+    "sample": [
+     "Ll",
+     "L",
+     "L throw"
+    ]
+   }
+  ],
+  "JPAVUpDrLXA": [
+   {
+    "t": 39,
+    "ratio": 21.6,
+    "msgs": 237,
+    "sample": [
+     "Yo",
+     "YOO",
+     "Yooo",
+     "Yooo",
+     "Yo"
+    ]
+   },
+   {
+    "t": 3399,
+    "ratio": 3.1,
+    "msgs": 81,
+    "sample": [
+     "bro just quit chess atp",
+     "WTF AM I WATCHING BRO",
+     "BRO",
+     "no way he misses",
+     "MATE BRO "
+    ]
+   },
+   {
+    "t": 1684,
+    "ratio": 3.1,
+    "msgs": 51,
+    "sample": [
+     "wtf is the guy doing broo",
+     "bro",
+     "lmao",
+     "jynxzi l have something to say",
+     "What did Jake say after the 2011 Jupiter 2011 Jupiter"
+    ]
+   },
+   {
+    "t": 3639,
+    "ratio": 2.6,
+    "msgs": 89,
+    "sample": [
+     "W chess stream",
+     "yo its my birthday ",
+     "Yo Declan if you\u2019re in this chat type 1",
+     "Nah",
+     "BRO UR MUTED"
+    ]
+   }
+  ]
  },
  "edit": {
   "stats": {

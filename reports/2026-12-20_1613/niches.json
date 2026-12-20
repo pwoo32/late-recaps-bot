@@ -1,0 +1,113 @@
+[
+ {
+  "niche": "streamer",
+  "label": "Streamer clips (Twitch/Kick/YouTube live)",
+  "videos": 135,
+  "channels": 106,
+  "median_vph_top25": 44809.8,
+  "median_views": 215832,
+  "p75_outlier": 54.77,
+  "small_channel_hit_rate": 0.716,
+  "top3_channel_share": 0.521,
+  "median_engagement": 0.0159,
+  "shorts_rpm": 0.02,
+  "campaign_cpm": 2.0,
+  "reuse_risk": 0.35,
+  "est_earn_per_clip_shorts": 4.32,
+  "est_earn_per_clip_campaign": 431.66,
+  "payout_per_1k": 2.02,
+  "top_videos": [
+   {
+    "id": "9C3BXHhxUz8",
+    "url": "https://www.youtube.com/shorts/9C3BXHhxUz8",
+    "title": "Jamal Officially Did The CHINA DANCE In China! \ud83e\udd23\ud83c\udde8\ud83c\uddf3",
+    "channel_id": "UCoAuQ3RdlwaJFMMl5w-gz6g",
+    "channel": "Insane",
+    "published": "2026-12-17T23:11:10Z",
+    "tags": [],
+    "seconds": 47,
+    "views": 69220039,
+    "hours": 65.0,
+    "views_per_hour": 1064218.7,
+    "engagement": 0.0229,
+    "channel_subs": 365000,
+    "outlier": 189.64
+   },
+   {
+    "id": "YRGnfBES_yE",
+    "url": "https://www.youtube.com/shorts/YRGnfBES_yE",
+    "title": "Jamal would be so proud \ud83d\ude02\ud83d\udd25",
+    "channel_id": "UCjcZfaPzpgifneY4aZgLGrQ",
+    "channel": "deagzzzshorts",
+    "published": "2026-12-18T17:37:46Z",
+    "tags": [
+     "ishowspeed",
+     "ishowspeed edits",
+     "edits"
+    ],
+    "seconds": 54,
+    "views": 15841597,
+    "hours": 46.6,
+    "views_per_hour": 339950.4,
+    "engagement": 0.0189,
+    "channel_subs": 7120000,
+    "outlier": 2.22
+   },
+   {
+    "id": "T5QKOMRpM-0",
+    "url": "https://www.youtube.com/shorts/T5QKOMRpM-0",
+    "title": "Can Anyone Solve This? Fit All IShowSpeed Stars \ud83c\udfaf\u26bd\ufe0f | Football Challenge HQ #viral",
+    "channel_id": "UC0miHa_rL1Pd9ZKYCiW7Bcw",
+    "channel": "GoalOrvion",
+    "published": "2026-12-19T15:43:58Z",
+    "tags": [],
+    "seconds": 6,
+    "views": 6335535,
+    "hours": 24.5,
+    "views_per_hour": 258631.4,
+    "engagement": 0.0175,
+    "channel_subs": 15500,
+    "outlier": 408.74
+   },
+   {
+    "id": "-KGBO08PlGM",
+    "url": "https://www.youtube.com/shorts/-KGBO08PlGM",
+    "title": "GTA V Build a Queen: Chibi Zoey vs IShowSpeed vs Kies Keys! \ud83d\ude80\ud83d\ude02 #kieskeys #ishowspeed #zoey #gta5",
+    "channel_id": "UC6EqDZhnhtpGkkkk5AhI5SA",
+    "channel": "BOY3D",
+    "published": "2026-12-19T16:35:27Z",
+    "tags": [],
+    "seconds": 38,
+    "views": 3190978,
+    "hours": 23.6,
+    "views_per_hour": 134991.7,
+    "engagement": 0.0108,
+    "channel_subs": 29300,
+    "outlier": 108.91
+   },
+   {
+    "id": "3tX2BdgUGp4",
+    "url": "https://www.youtube.com/shorts/3tX2BdgUGp4",
+    "title": "Ronaldo Makes IShowSpeed\u2019s Dream Come True \ud83e\udd2f\u2620\ufe0f",
+    "channel_id": "UCfLBhQeAjYyekSPrT23s7ew",
+    "channel": "Monaliza",
+    "published": "2026-12-18T08:24:43Z",
+    "tags": [],
+    "seconds": 54,
+    "views": 4611019,
+    "hours": 55.8,
+    "views_per_hour": 82609.2,
+    "engagement": 0.0136,
+    "channel_subs": 13000,
+    "outlier": 354.69
+   }
+  ],
+  "score_parts": {
+   "demand": 1.0,
+   "money": 1.0,
+   "breakout": 1.0,
+   "safety": 0.65
+  },
+  "score": 94.8
+ }
+]

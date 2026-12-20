@@ -1,0 +1,346 @@
+{
+ "study_run": "channels_streamer_2026-12-20_1613",
+ "median_seconds": 28,
+ "length": [
+  {
+   "bucket": "0-15s",
+   "videos": 91,
+   "channels": 5,
+   "median_views": 690082,
+   "median_lift": 1.01
+  },
+  {
+   "bucket": "15-30s",
+   "videos": 202,
+   "channels": 10,
+   "median_views": 599957,
+   "median_lift": 0.99
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 137,
+   "channels": 8,
+   "median_views": 375127,
+   "median_lift": 0.64
+  },
+  {
+   "bucket": "45-60s",
+   "videos": 64,
+   "channels": 5,
+   "median_views": 2567289,
+   "median_lift": 2.48
+  }
+ ],
+ "cadence_median": 1.08,
+ "cadence_p75": 1.6099999999999999,
+ "top_hours": [
+  [
+   23,
+   9.218137149747436
+  ],
+  [
+   1,
+   3.014133223142576
+  ],
+  [
+   8,
+   2.615688063243606
+  ],
+  [
+   10,
+   2.2547560284424613
+  ]
+ ],
+ "hashtags": [
+  [
+   "#ishowspeed",
+   278
+  ],
+  [
+   "#edit",
+   258
+  ],
+  [
+   "#shorts",
+   228
+  ],
+  [
+   "#kaicenat",
+   195
+  ],
+  [
+   "#funny",
+   90
+  ],
+  [
+   "#rakai",
+   77
+  ],
+  [
+   "#ray",
+   56
+  ],
+  [
+   "#fyp",
+   52
+  ],
+  [
+   "#memes",
+   51
+  ],
+  [
+   "#viral",
+   51
+  ],
+  [
+   "#trending",
+   50
+  ],
+  [
+   "#clips",
+   50
+  ]
+ ],
+ "hooks": [
+  [
+   "this is how",
+   2
+  ],
+  [
+   "kai cenat found",
+   2
+  ],
+  [
+   "tota got his",
+   2
+  ],
+  [
+   "kai cenat is",
+   2
+  ],
+  [
+   "they laughed at",
+   2
+  ]
+ ],
+ "title_chars": 44,
+ "title_cmp": {
+  "emoji": [
+   0.97,
+   0.86
+  ],
+  "question": [
+   0.07,
+   0.06
+  ],
+  "exclaim": [
+   0.1,
+   0.03
+  ],
+  "number": [
+   0.04,
+   0.05
+  ],
+  "quote": [
+   0.02,
+   0.02
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.0
+  ]
+ },
+ "sources": [
+  [
+   "ishowspeed edit",
+   99
+  ],
+  [
+   "kaicenat",
+   77
+  ],
+  [
+   "rakai",
+   55
+  ],
+  [
+   "tota",
+   53
+  ],
+  [
+   "crazy",
+   11
+  ],
+  [
+   "ronaldo",
+   10
+  ],
+  [
+   "gta 6",
+   9
+  ],
+  [
+   "fanum",
+   9
+  ],
+  [
+   "lacy",
+   9
+  ],
+  [
+   "wholesome",
+   7
+  ],
+  [
+   "rayquan",
+   6
+  ],
+  [
+   "marlon",
+   6
+  ],
+  [
+   "fans",
+   6
+  ],
+  [
+   "revenge",
+   6
+  ],
+  [
+   "druski",
+   6
+  ]
+ ],
+ "winners": [
+  {
+   "title": "Jamal Officially Did The CHINA DANCE In China! \ud83e\udd23\ud83c\udde8\ud83c\uddf3",
+   "views": 69220060,
+   "lift": 690.5,
+   "seconds": 47,
+   "channel": "Insane"
+  },
+  {
+   "title": "Speed Made Sure His Fan Got His Phone Back \u2764\ufe0f#ishowspeed #edit",
+   "views": 29468745,
+   "lift": 323.9,
+   "seconds": 30,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Mateo\u2019s Aura Is on Another Level \ud83e\udd76\ud83d\udd25",
+   "views": 19795938,
+   "lift": 197.5,
+   "seconds": 33,
+   "channel": "Insane"
+  },
+  {
+   "title": "Is This Really Magic?\ud83d\ude10 #kaicenat #magic #magician #iphone #tesla #tricks",
+   "views": 18647363,
+   "lift": 186.0,
+   "seconds": 26,
+   "channel": "Insane"
+  },
+  {
+   "title": "Imagine If They Had Given Joe a Chance\u2026 \ud83d\ude2d\ud83d\udc94",
+   "views": 15172477,
+   "lift": 151.3,
+   "seconds": 37,
+   "channel": "Insane"
+  },
+  {
+   "title": "Kai Cenat\u2019s Cameraman Has WAY Too Much Aura \ud83d\ude2d\ud83d\udc80",
+   "views": 32104123,
+   "lift": 148.9,
+   "seconds": 10,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Kai Cenat Didn't Expect This YOYO Trick \ud83d\ude33",
+   "views": 24061069,
+   "lift": 111.6,
+   "seconds": 9,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "All They Had to Do Was Accept Joe\u2026 \ud83e\udd40\ud83d\udc94",
+   "views": 10638001,
+   "lift": 106.1,
+   "seconds": 57,
+   "channel": "Insane"
+  },
+  {
+   "title": "Speed Lost His Shoes But His Fan Did Something Amazing \u2764\ufe0f#ishowspeed #edit",
+   "views": 7286704,
+   "lift": 80.1,
+   "seconds": 32,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Druski DESTROYED Kevin Hart\u2019s $600,000 Chair \ud83d\udc80",
+   "views": 15889648,
+   "lift": 73.7,
+   "seconds": 13,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Speed Tried to Meet the German President \ud83d\ude02#ishowspeed #edit",
+   "views": 6359062,
+   "lift": 69.9,
+   "seconds": 31,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "THEY ALL CAME HOME! \ud83e\udd79\u2764\ufe0f",
+   "views": 6472276,
+   "lift": 64.6,
+   "seconds": 57,
+   "channel": "Insane"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "speed zone 313",
+   "age_months": 5.3,
+   "median_views": 90989,
+   "views_30d": 67066364,
+   "uploads_per_day": 1.71
+  },
+  {
+   "name": "JZBN",
+   "age_months": 4.1,
+   "median_views": 57712,
+   "views_30d": 34459733,
+   "uploads_per_day": 1.0
+  },
+  {
+   "name": "StreamCoreHub",
+   "age_months": 3.6,
+   "median_views": 66902,
+   "views_30d": 28425045,
+   "uploads_per_day": 1.19
+  },
+  {
+   "name": "Storm Origin ",
+   "age_months": 3.1,
+   "median_views": 44174,
+   "views_30d": 28015942,
+   "uploads_per_day": 0.63
+  },
+  {
+   "name": "Clip Volume",
+   "age_months": 4.4,
+   "median_views": 7193,
+   "views_30d": 24444270,
+   "uploads_per_day": 1.33
+  },
+  {
+   "name": "ClipzyCore",
+   "age_months": 2.0,
+   "median_views": 23345,
+   "views_30d": 18558827,
+   "uploads_per_day": 2.37
+  }
+ ],
+ "benchmark_median_views": 50943
+}
