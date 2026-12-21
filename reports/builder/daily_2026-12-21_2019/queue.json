@@ -1,0 +1,342 @@
+[
+ {
+  "id": 1,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "GDZl0wsyKtg",
+  "video_title": "THE ROAD TO GRANDMASTER",
+  "url": "https://www.youtube.com/watch?v=GDZl0wsyKtg&t=14424s",
+  "moment": "4:00:24",
+  "start": 14418,
+  "end": 14448,
+  "rank": 38.78,
+  "signal": "chat went 3.9x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "brooooo",
+   "????",
+   "yo Nick Stewart can we 1v1 in chess??"
+  ],
+  "stream_age_h": 18.8,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 0.88,
+   "study": 0.25,
+   "analytics": 0.83,
+   "live": 0.55,
+   "script": 1.0,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.88,
+    "why": "Jynxzi clips pull 10,385 views/hour this week, up 363% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.83,
+    "why": "Jynxzi clips spread 1.6x our typical clip; chat spike moments do 1.3x; has a spoken premise (bet/question/challenge); stream is 19h old"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 3.9x"
+   },
+   "script": {
+    "score": 1.0,
+    "why": "draft title: \"Jynxzi vs Best 😭\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-21T20:19:23Z",
+  "council_why": "Jynxzi's clip at 4:00:24 of 'THE ROAD TO GRANDMASTER' has a strong chat spike, a clear spoken premise, and a high trend score, making it highly likely to perform well.",
+  "post_utc": "2026-12-21 23:00",
+  "post_local": "Mon 06:00 PM ET",
+  "title": "Jynxzi Cuts Off Stream Schedule After Getting Jumpscared 😭",
+  "hook": "HE FORGOT WHO WAS BEHIND HIM",
+  "context": "Jynxzi wraps up his four-hour Sunday ranked stream",
+  "take": "Calling a four-hour ranked grind a part-timer shift is bold when you let your guard down mid-announcement.",
+  "summary": "Jynxzi brags about carrying his team before getting interrupted mid-announcement on his Sunday stream.",
+  "tiktok_caption": "Jynxzi could not finish his stream schedule announcement after that #jynxzi #chess #livestream #jynxziclips #streamerclips",
+  "hashtags": [
+   "#jynxzi",
+   "#clips",
+   "#funny"
+  ],
+  "tags": [
+   "jynxzi",
+   "jynxzi funny moments",
+   "jynxzi clips",
+   "jynxzi twitch",
+   "the road to grandmaster",
+   "jynxzi samuel",
+   "jynxzi jumpscare",
+   "rainbow six siege",
+   "r6"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Jynxzi brags about carrying his team before getting interrupted mid-announcement on his Sunday stream.\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=GDZl0wsyKtg&t=14424s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #clips #funny #shorts",
+  "key": "GDZl0wsyKtg@480",
+  "permission": "fan clipping tolerated; check for a Whop campaign",
+  "payoff": "He was about to plan out the whole week until Samuel completely reset his nervous system.",
+  "aside": "He never actually finished telling chat what tomorrow's stream was.",
+  "aside_after": "Tomorrow, we have-",
+  "script_source": "transcript",
+  "upload_tags": [
+   "jynxzi",
+   "jynxzi funny moments",
+   "jynxzi clips",
+   "jynxzi twitch",
+   "the road to grandmaster",
+   "jynxzi samuel",
+   "jynxzi jumpscare",
+   "rainbow six siege",
+   "r6",
+   "shorts"
+  ],
+  "youtube_id": "7yxfEGBK7Hk",
+  "tiktok_id": "v_inbox_file~v2.7721857725986261005",
+  "tiktok_post_at": "2026-12-21T19:00-05:00"
+ },
+ {
+  "id": 2,
+  "source": "stableronaldo",
+  "creator": "Stable Ronaldo",
+  "platform": "twitch",
+  "video_id": "2964124850",
+  "video_title": "Want MisterArther?",
+  "url": "https://www.twitch.tv/videos/2964124850?t=0h50m24s",
+  "moment": "50:24",
+  "start": 3018,
+  "end": 3048,
+  "rank": 20.81,
+  "signal": "Twitch clip, 1,762 views (66/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Want MisterArther?"
+  ],
+  "stream_age_h": 26.8,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "crop43",
+   "test": "layout"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.85,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Ronaldo clips pull 10,779 views/hour this week, up 21557% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Ronaldo"
+   },
+   "analytics": {
+    "score": 0.85,
+    "why": "Ronaldo clips spread 0.8x our typical clip; has a spoken premise (bet/question/challenge); news people search for (guest Want MisterArther), like our only 50+ view Short; stream is 27h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 66/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Ronaldo At Want MisterArther? 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-21T20:19:23Z",
+  "council_why": "Stable Ronaldo's clip at 50:24 of 'Want MisterArther?' has an extremely high trend score, indicating a strong potential for views, despite the lack of a clear premise.",
+  "post_utc": "2026-12-22 08:00",
+  "post_local": "Tue 03:00 AM ET",
+  "title": "Ronaldo Confronts Chat Over MisterArther Trade 😭",
+  "hook": "HE REFUSES TO TRADE IT",
+  "context": "Ronaldo checking trade offers mid stream",
+  "take": "Chat thought they could bait an easy trade out of him fifty minutes into the broadcast.",
+  "summary": "Stable Ronaldo reacts to viewers asking for MisterArther during his live broadcast.",
+  "tiktok_caption": "Ronaldo reacts to chat asking for MisterArther",
+  "hashtags": [
+   "#stableronaldo",
+   "#shorts",
+   "#clips"
+  ],
+  "tags": [
+   "Stable Ronaldo",
+   "Ronaldo clips",
+   "FaZe Ronaldo",
+   "MisterArther",
+   "Twitch clips",
+   "FaZe Clan",
+   "Streamer moments"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Stable Ronaldo reacts to viewers asking for MisterArther during his live broadcast.\n\nFull stream by Stable Ronaldo: https://www.twitch.tv/videos/2964124850?t=0h50m24s\nGo support Stable Ronaldo, all credit to them.\n\n#stableronaldo #shorts #clips",
+  "key": "2964124850@100",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Trying to haggle with Ronaldo while he is locked in never ends well.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "Stable Ronaldo",
+   "Ronaldo clips",
+   "FaZe Ronaldo",
+   "MisterArther",
+   "Twitch clips",
+   "FaZe Clan",
+   "Streamer moments",
+   "stableronaldo",
+   "stable ronaldo",
+   "shorts"
+  ]
+ },
+ {
+  "id": 3,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2964622055",
+  "video_title": "😭LMAOO?/ GOO GOO GAGA 😂😂😂😂",
+  "url": "https://www.twitch.tv/videos/2964622055?t=3h33m32s",
+  "moment": "3:33:32",
+  "start": 12805,
+  "end": 12840,
+  "rank": 20.9,
+  "signal": "Twitch clip, 5,658 views (415/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "😭LMAOO?/ GOO GOO GAGA 😂😂😂😂"
+  ],
+  "stream_age_h": 13.6,
+  "spike": false,
+  "recipe": {
+   "length": 35,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "length"
+  },
+  "council": {
+   "trend": 0.0,
+   "study": 0.25,
+   "analytics": 0.85,
+   "live": 0.12,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.0,
+    "why": "CaseOh clips pull 3,903 views/hour this week, down 87% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.85,
+    "why": "CaseOh clips spread 2.0x our typical clip; has a spoken premise (bet/question/challenge); stream is 14h old"
+   },
+   "live": {
+    "score": 0.12,
+    "why": "Twitch clip at 415/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At ?/ GOO GOO Gaga 😭\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-21T20:19:23Z",
+  "council_why": "CaseOh's clip at 3:33:32 of '😭LMAOO?/ GOO GOO GAGA 😂😂😂😂' has a clear spoken premise and a relatively high trend score, making it a strong contender for views.",
+  "post_utc": "2026-12-22 03:00",
+  "post_local": "Mon 10:00 PM ET",
+  "title": "CaseOh Cracks Up Over Goo Goo Gaga Sound 😭",
+  "hook": "CASEOH CANNOT KEEP A STRAIGHT FACE",
+  "context": "CaseOh reacting three hours into stream",
+  "take": "Three hours of serious gaming collapsed the second chat dropped the most childish sound bite imaginable.",
+  "summary": "CaseOh completely loses his composure after hearing the goo goo gaga sound over three hours into stream.",
+  "tiktok_caption": "CaseOh completely breaks down laughing mid stream",
+  "hashtags": [
+   "#caseoh",
+   "#shorts",
+   "#funny"
+  ],
+  "tags": [
+   "CaseOh",
+   "CaseOh clips",
+   "CaseOh funny moments",
+   "CaseOh stream",
+   "Twitch clips",
+   "CaseOh laughing",
+   "Gaming"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "CaseOh completely loses his composure after hearing the goo goo gaga sound over three hours into stream.\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2964622055?t=3h33m32s\nGo support CaseOh, all credit to them.\n\n#caseoh #shorts #funny",
+  "key": "2964622055@427",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "No matter how serious the game gets, low effort sound effects will break him every time.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "CaseOh",
+   "CaseOh clips",
+   "CaseOh funny moments",
+   "CaseOh stream",
+   "Twitch clips",
+   "CaseOh laughing",
+   "Gaming",
+   "caseoh",
+   "case oh",
+   "shorts"
+  ]
+ }
+]

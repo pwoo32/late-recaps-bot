@@ -2,24 +2,24 @@
  "source_weight": {
   "jynxzi": 2.99,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.78,
+  "ishowspeed": 0.87,
   "stableronaldo": 0.31,
-  "caseoh": 2.89,
+  "caseoh": 2.87,
   "xqc": 0.31,
-  "lacy": 2.02,
-  "theburntpeanut": 0.95
+  "lacy": 1.98,
+  "theburntpeanut": 0.94
  },
  "slot_weight": {
   "2": 0.67,
   "21": 2.42,
-  "8": 0.53,
-  "4": 0.88,
-  "22": 1.05,
-  "17": 2.99,
-  "6": 1.58,
+  "8": 0.65,
+  "4": 0.89,
+  "22": 1.03,
+  "17": 2.93,
+  "6": 1.55,
   "1": 0.31,
   "5": 0.58,
-  "13": 2.99,
+  "13": 2.66,
   "20": 1.0
  },
  "used_moments": [
@@ -253,7 +253,10 @@
   "2961812377@333",
   "xTBW50s9SxM@657",
   "JPAVUpDrLXA@121",
-  "2962715366@151"
+  "2962715366@151",
+  "GDZl0wsyKtg@480",
+  "2964124850@100",
+  "2964622055@427"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -4842,6 +4845,92 @@
     "script": 0.35,
     "audience": 0.5
    }
+  },
+  "GDZl0wsyKtg@480": {
+   "title": "Jynxzi Cuts Off Stream Schedule After Getting Jumpscared \ud83d\ude2d",
+   "source": "jynxzi",
+   "post_utc": "2026-12-21 23:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 0.88,
+    "study": 0.25,
+    "analytics": 0.83,
+    "live": 0.55,
+    "script": 1.0,
+    "audience": 0.5
+   },
+   "video_id": "7yxfEGBK7Hk",
+   "words": [
+    "behind",
+    "brooooo",
+    "chess",
+    "cuts",
+    "forgot",
+    "four",
+    "getting",
+    "grandmaster",
+    "hour",
+    "jumpscared",
+    "nick",
+    "ranked",
+    "road",
+    "schedule",
+    "stewart",
+    "sunday",
+    "wraps"
+   ]
+  },
+  "2964124850@100": {
+   "title": "Ronaldo Confronts Chat Over MisterArther Trade \ud83d\ude2d",
+   "source": "stableronaldo",
+   "post_utc": "2026-12-22 08:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "crop43",
+    "test": "layout"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.85,
+    "live": 0.1,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "2964622055@427": {
+   "title": "CaseOh Cracks Up Over Goo Goo Gaga Sound \ud83d\ude2d",
+   "source": "caseoh",
+   "post_utc": "2026-12-22 03:00",
+   "recipe": {
+    "length": 35,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "length"
+   },
+   "council": {
+    "trend": 0.0,
+    "study": 0.25,
+    "analytics": 0.85,
+    "live": 0.12,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -5032,6 +5121,16 @@
  },
  "own_results": [
   {
+   "title": "Jynxzi Realizes His Mic Was Muted During Chess \ud83d\ude2d",
+   "views": 5,
+   "lift": 0.83
+  },
+  {
+   "title": "CaseOh Starts Horror Demo Dashie Recommended \ud83d\ude2d\ud83c\udfae",
+   "views": 17,
+   "lift": 2.83
+  },
+  {
    "title": "Speed Kicks Off His Hong Kong Christmas Stream \ud83d\ude2d",
    "views": 12,
    "lift": 2.0
@@ -5053,8 +5152,8 @@
   },
   {
    "title": "Lacy Finds Out Another Streamer Denied Watching Him \ud83d\ude2d",
-   "views": 26,
-   "lift": 4.33
+   "views": 28,
+   "lift": 4.67
   },
   {
    "title": "Peanut Defends His Joke Setup Mid Stream \ud83d\ude2d",
@@ -5083,8 +5182,8 @@
   },
   {
    "title": "Jynxzi Catches Fan Trying To Enter His Hotel Room \ud83d\ude2d",
-   "views": 0,
-   "lift": 0.0
+   "views": 1,
+   "lift": 0.17
   },
   {
    "title": "CaseOh Defends Josh Getting Snapped Up \ud83d\ude2d",
@@ -5170,16 +5269,6 @@
    "title": "Speed Finishes GTA 6 After 52 Hours Awake \ud83d\ude2d",
    "views": 3,
    "lift": 0.5
-  },
-  {
-   "title": "Speed Reacts To Bag In GTA 6 \ud83d\ude2d",
-   "views": 0,
-   "lift": 0.0
-  },
-  {
-   "title": "Ronaldo Has An Instant Reaction On Stream \ud83d\ude2d",
-   "views": 0,
-   "lift": 0.0
   }
  ],
  "tiktok": {
@@ -5197,7 +5286,6 @@
   }
  },
  "chat_spikes": {
-  "0C6u0rRJEIg": [],
   "AHtPn8fmJ2Y": [
    {
     "t": 20904,
@@ -6370,6 +6458,64 @@
      "Yo Declan if you\u2019re in this chat type 1",
      "Nah",
      "BRO UR MUTED"
+    ]
+   }
+  ],
+  "GDZl0wsyKtg": [
+   {
+    "t": 4729,
+    "ratio": 4.1,
+    "msgs": 71,
+    "sample": [
+     "Yoooo his so stupid"
+    ]
+   },
+   {
+    "t": 12694,
+    "ratio": 4.0,
+    "msgs": 66,
+    "sample": [
+     "I think ur a nerd lmfao",
+     "wtf is opp DOING",
+     "@Jynxzi What is your purpose??",
+     "check?????",
+     "BRO"
+    ]
+   },
+   {
+    "t": 14424,
+    "ratio": 3.9,
+    "msgs": 48,
+    "sample": [
+     "brooooo",
+     "????",
+     "yo Nick Stewart can we 1v1 in chess??",
+     "l",
+     "lmao"
+    ]
+   },
+   {
+    "t": 1219,
+    "ratio": 3.6,
+    "msgs": 72,
+    "sample": [
+     "bro what",
+     "wtf",
+     "AYOO",
+     "????",
+     "WHAT"
+    ]
+   },
+   {
+    "t": 13414,
+    "ratio": 3.5,
+    "msgs": 28,
+    "sample": [
+     "What?",
+     "what??",
+     "L son",
+     "WHAAAAAAAAATTTTTTTTTT",
+     "?????????"
     ]
    }
   ]

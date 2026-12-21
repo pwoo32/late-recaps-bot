@@ -1,0 +1,343 @@
+{
+ "study_run": "channels_streamer_2026-12-21_2018",
+ "median_seconds": 23,
+ "length": [
+  {
+   "bucket": "0-15s",
+   "videos": 130,
+   "channels": 7,
+   "median_views": 1125632,
+   "median_lift": 1.28
+  },
+  {
+   "bucket": "15-30s",
+   "videos": 230,
+   "channels": 10,
+   "median_views": 811490,
+   "median_lift": 1.04
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 93,
+   "channels": 7,
+   "median_views": 523656,
+   "median_lift": 0.78
+  }
+ ],
+ "cadence_median": 1.15,
+ "cadence_p75": 1.6225,
+ "top_hours": [
+  [
+   23,
+   3.412566259022019
+  ],
+  [
+   8,
+   2.4960731991096723
+  ],
+  [
+   1,
+   2.3400001463277227
+  ],
+  [
+   3,
+   2.0957196413913604
+  ]
+ ],
+ "hashtags": [
+  [
+   "#shorts",
+   264
+  ],
+  [
+   "#ishowspeed",
+   253
+  ],
+  [
+   "#edit",
+   246
+  ],
+  [
+   "#kaicenat",
+   228
+  ],
+  [
+   "#rakai",
+   113
+  ],
+  [
+   "#funny",
+   109
+  ],
+  [
+   "#ray",
+   75
+  ],
+  [
+   "#viral",
+   52
+  ],
+  [
+   "#fyp",
+   52
+  ],
+  [
+   "#trending",
+   50
+  ],
+  [
+   "#clips",
+   50
+  ],
+  [
+   "#memes",
+   50
+  ]
+ ],
+ "hooks": [
+  [
+   "kai cenat found",
+   2
+  ],
+  [
+   "tota got his",
+   2
+  ],
+  [
+   "kai cenat was",
+   2
+  ],
+  [
+   "kai cenat came",
+   2
+  ],
+  [
+   "they laughed at",
+   2
+  ],
+  [
+   "bro actually risked",
+   2
+  ]
+ ],
+ "title_chars": 48,
+ "title_cmp": {
+  "emoji": [
+   0.9,
+   0.84
+  ],
+  "question": [
+   0.02,
+   0.06
+  ],
+  "exclaim": [
+   0.18,
+   0.13
+  ],
+  "number": [
+   0.06,
+   0.12
+  ],
+  "quote": [
+   0.02,
+   0.02
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.0
+  ]
+ },
+ "sources": [
+  [
+   "ishowspeed edit",
+   99
+  ],
+  [
+   "kaicenat",
+   92
+  ],
+  [
+   "rakai",
+   64
+  ],
+  [
+   "tota",
+   40
+  ],
+  [
+   "avengers",
+   25
+  ],
+  [
+   "gta 6",
+   12
+  ],
+  [
+   "meme",
+   12
+  ],
+  [
+   "ronaldo",
+   10
+  ],
+  [
+   "reece",
+   8
+  ],
+  [
+   "agent00",
+   6
+  ],
+  [
+   "druski",
+   6
+  ],
+  [
+   "rayquan",
+   6
+  ],
+  [
+   "fanum",
+   6
+  ],
+  [
+   "jamal",
+   5
+  ],
+  [
+   "cameraman",
+   4
+  ]
+ ],
+ "winners": [
+  {
+   "title": "Speed Made Sure His Fan Got His Phone Back \u2764\ufe0f#ishowspeed #edit",
+   "views": 30750408,
+   "lift": 286.8,
+   "seconds": 30,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Kai Cenat\u2019s Cameraman Has WAY Too Much Aura \ud83d\ude2d\ud83d\udc80",
+   "views": 33689540,
+   "lift": 131.1,
+   "seconds": 10,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Kai Cenat Didn't Expect This YOYO Trick \ud83d\ude33",
+   "views": 25202739,
+   "lift": 98.1,
+   "seconds": 9,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Speed Lost His Shoes But His Fan Did Something Amazing \u2764\ufe0f#ishowspeed #edit",
+   "views": 7289210,
+   "lift": 68.0,
+   "seconds": 32,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Druski DESTROYED Kevin Hart\u2019s $600,000 Chair \ud83d\udc80",
+   "views": 16591596,
+   "lift": 64.6,
+   "seconds": 13,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Speed Tried to Meet the German President \ud83d\ude02#ishowspeed #edit",
+   "views": 6365197,
+   "lift": 59.4,
+   "seconds": 31,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Speed Proved He's Actually A Good Guy \u2764\ufe0f#ishowspeed #edit",
+   "views": 5763558,
+   "lift": 53.7,
+   "seconds": 30,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Speed's Reaction Made This Girl's Day \ud83e\udd79#ishowspeed #edit",
+   "views": 5108561,
+   "lift": 47.6,
+   "seconds": 25,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Speed's Fan Made Something Special Just for Him \u2764\ufe0f#ishowspeed #edit",
+   "views": 3913204,
+   "lift": 36.5,
+   "seconds": 30,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Kai Cenat Found Out Reece CHEATED On Rakai! \ud83d\ude2d\ud83e\udd40",
+   "views": 7589783,
+   "lift": 29.5,
+   "seconds": 26,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Agent00 Is ALREADY Using Cheat Codes In GTA 6! \ud83d\ude2d\ud83d\udc80",
+   "views": 7588459,
+   "lift": 29.5,
+   "seconds": 9,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Kai Cenat & Tota Went CRAZY With Their Freestyle \ud83d\ude02",
+   "views": 7572936,
+   "lift": 29.5,
+   "seconds": 23,
+   "channel": "ClipMadeHim"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "speed zone 313",
+   "age_months": 5.3,
+   "median_views": 107230,
+   "views_30d": 69895816,
+   "uploads_per_day": 1.76
+  },
+  {
+   "name": "JZBN",
+   "age_months": 4.1,
+   "median_views": 54035,
+   "views_30d": 35911477,
+   "uploads_per_day": 1.02
+  },
+  {
+   "name": "Storm Origin ",
+   "age_months": 3.2,
+   "median_views": 44187,
+   "views_30d": 27982999,
+   "uploads_per_day": 0.62
+  },
+  {
+   "name": "StreamCoreHub",
+   "age_months": 3.7,
+   "median_views": 67236,
+   "views_30d": 27030454,
+   "uploads_per_day": 1.18
+  },
+  {
+   "name": "Clip Volume",
+   "age_months": 4.4,
+   "median_views": 7244,
+   "views_30d": 24542185,
+   "uploads_per_day": 1.44
+  },
+  {
+   "name": "MikiRants",
+   "age_months": 0.8,
+   "median_views": 170713,
+   "views_30d": 21265077,
+   "uploads_per_day": 0.75
+  }
+ ],
+ "benchmark_median_views": 44187
+}

@@ -1,0 +1,253 @@
+[
+ {
+  "id": 1,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "GDZl0wsyKtg",
+  "video_title": "THE ROAD TO GRANDMASTER",
+  "url": "https://www.youtube.com/watch?v=GDZl0wsyKtg&t=14424s",
+  "moment": "4:00:24",
+  "start": 14418,
+  "end": 14448,
+  "rank": 38.78,
+  "signal": "chat went 3.9x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "brooooo",
+   "????",
+   "yo Nick Stewart can we 1v1 in chess??"
+  ],
+  "stream_age_h": 18.8,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 0.88,
+   "study": 0.25,
+   "analytics": 0.83,
+   "live": 0.55,
+   "script": 1.0,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.88,
+    "why": "Jynxzi clips pull 10,385 views/hour this week, up 363% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.83,
+    "why": "Jynxzi clips spread 1.6x our typical clip; chat spike moments do 1.3x; has a spoken premise (bet/question/challenge); stream is 19h old"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 3.9x"
+   },
+   "script": {
+    "score": 1.0,
+    "why": "draft title: \"Jynxzi vs Best 😭\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-21T20:19:23Z",
+  "council_why": "Jynxzi's clip at 4:00:24 of 'THE ROAD TO GRANDMASTER' has a strong chat spike, a clear spoken premise, and a high trend score, making it highly likely to perform well.",
+  "post_utc": "2026-12-21 23:00",
+  "post_local": "Mon 06:00 PM ET",
+  "title": "Jynxzi brooooo 🤯",
+  "hook": "BROOOOO",
+  "context": "Jynxzi live, THE ROAD TO GRANDMASTER",
+  "take": "Jynxzi really thought this was a good idea.",
+  "summary": "Jynxzi live: THE ROAD TO GRANDMASTER",
+  "tiktok_caption": "Jynxzi in THE ROAD TO GRANDMASTER.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Jynxzi live, THE ROAD TO GRANDMASTER\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=GDZl0wsyKtg&t=14424s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #shorts #ishowspeed #edit #kaicenat",
+  "key": "GDZl0wsyKtg@480",
+  "permission": "fan clipping tolerated; check for a Whop campaign"
+ },
+ {
+  "id": 2,
+  "source": "stableronaldo",
+  "creator": "Stable Ronaldo",
+  "platform": "twitch",
+  "video_id": "2964124850",
+  "video_title": "Want MisterArther?",
+  "url": "https://www.twitch.tv/videos/2964124850?t=0h50m24s",
+  "moment": "50:24",
+  "start": 3018,
+  "end": 3048,
+  "rank": 20.81,
+  "signal": "Twitch clip, 1,762 views (66/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Want MisterArther?"
+  ],
+  "stream_age_h": 26.8,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "crop43",
+   "test": "layout"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.85,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Ronaldo clips pull 10,779 views/hour this week, up 21557% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Ronaldo"
+   },
+   "analytics": {
+    "score": 0.85,
+    "why": "Ronaldo clips spread 0.8x our typical clip; has a spoken premise (bet/question/challenge); news people search for (guest Want MisterArther), like our only 50+ view Short; stream is 27h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 66/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Ronaldo At Want MisterArther? 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-21T20:19:23Z",
+  "council_why": "Stable Ronaldo's clip at 50:24 of 'Want MisterArther?' has an extremely high trend score, indicating a strong potential for views, despite the lack of a clear premise.",
+  "post_utc": "2026-12-22 08:00",
+  "post_local": "Tue 03:00 AM ET",
+  "title": "Ronaldo Want MisterArther 🤯",
+  "hook": "WANT MISTERARTHER",
+  "context": "Stable Ronaldo live, Want MisterArther?",
+  "take": "Keep your eyes on Ronaldo right here.",
+  "summary": "Stable Ronaldo live: Want MisterArther?",
+  "tiktok_caption": "Ronaldo in Want MisterArther?.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Stable Ronaldo live, Want MisterArther?\n\nFull stream by Stable Ronaldo: https://www.twitch.tv/videos/2964124850?t=0h50m24s\nGo support Stable Ronaldo, all credit to them.\n\n#stableronaldo #shorts #ishowspeed #edit #kaicenat",
+  "key": "2964124850@100",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 3,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2964622055",
+  "video_title": "😭LMAOO?/ GOO GOO GAGA 😂😂😂😂",
+  "url": "https://www.twitch.tv/videos/2964622055?t=3h33m32s",
+  "moment": "3:33:32",
+  "start": 12805,
+  "end": 12840,
+  "rank": 20.9,
+  "signal": "Twitch clip, 5,658 views (415/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "😭LMAOO?/ GOO GOO GAGA 😂😂😂😂"
+  ],
+  "stream_age_h": 13.6,
+  "spike": false,
+  "recipe": {
+   "length": 35,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "length"
+  },
+  "council": {
+   "trend": 0.0,
+   "study": 0.25,
+   "analytics": 0.85,
+   "live": 0.12,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.0,
+    "why": "CaseOh clips pull 3,903 views/hour this week, down 87% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.85,
+    "why": "CaseOh clips spread 2.0x our typical clip; has a spoken premise (bet/question/challenge); stream is 14h old"
+   },
+   "live": {
+    "score": 0.12,
+    "why": "Twitch clip at 415/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At ?/ GOO GOO Gaga 😭\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-21T20:19:23Z",
+  "council_why": "CaseOh's clip at 3:33:32 of '😭LMAOO?/ GOO GOO GAGA 😂😂😂😂' has a clear spoken premise and a relatively high trend score, making it a strong contender for views.",
+  "post_utc": "2026-12-22 03:00",
+  "post_local": "Mon 10:00 PM ET",
+  "title": "CaseOh 😭LMAOO?/ GOO GOO GAGA 😂😂😂😂 😭",
+  "hook": "😭LMAOO?/ GOO GOO GAGA 😂😂😂😂",
+  "context": "CaseOh live, 😭LMAOO?/ GOO GOO GAGA 😂😂😂😂",
+  "take": "Keep your eyes on CaseOh right here.",
+  "summary": "CaseOh live: 😭LMAOO?/ GOO GOO GAGA 😂😂😂😂",
+  "tiktok_caption": "CaseOh in 😭LMAOO?/ GOO GOO GAGA 😂😂😂😂.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "CaseOh live, 😭LMAOO?/ GOO GOO GAGA 😂😂😂😂\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2964622055?t=3h33m32s\nGo support CaseOh, all credit to them.\n\n#caseoh #shorts #ishowspeed #edit #kaicenat",
+  "key": "2964622055@427",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ }
+]
