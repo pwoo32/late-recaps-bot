@@ -1,0 +1,253 @@
+[
+ {
+  "id": 1,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2965527003",
+  "video_title": "weird car accident",
+  "url": "https://www.twitch.tv/videos/2965527003?t=0h30m35s",
+  "moment": "30:35",
+  "start": 1829,
+  "end": 1859,
+  "rank": 47.33,
+  "signal": "Twitch clip, 2,525 views (174/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "weird car accident"
+  ],
+  "stream_age_h": 14.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.64,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "CaseOh clips pull 50,116 views/hour this week, up 1169% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.64,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; stream is 14h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 174/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At Weird Car Accident 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-22T18:06:40Z",
+  "council_why": "CaseOh's clips are currently pulling an extremely high number of views, and the stream is relatively recent, making it a strong candidate.",
+  "post_utc": "2026-12-23 03:00",
+  "post_local": "Tue 10:00 PM ET",
+  "title": "CaseOh weird car accident 🤯",
+  "hook": "WEIRD CAR ACCIDENT",
+  "context": "CaseOh live, weird car accident",
+  "take": "CaseOh really thought this was a good idea.",
+  "summary": "CaseOh live: weird car accident",
+  "tiktok_caption": "CaseOh in weird car accident.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "CaseOh live, weird car accident\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2965527003?t=0h30m35s\nGo support CaseOh, all credit to them.\n\n#caseoh #shorts #kaicenat #ishowspeed #edit",
+  "key": "2965527003@61",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 2,
+  "source": "xqc",
+  "creator": "xQc",
+  "platform": "twitch",
+  "video_id": "2965387318",
+  "video_title": "frogan legal fund",
+  "url": "https://www.twitch.tv/videos/2965387318?t=0h25m14s",
+  "moment": "25:14",
+  "start": 1508,
+  "end": 1538,
+  "rank": 17.65,
+  "signal": "Twitch clip, 5,806 views (331/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "frogan legal fund"
+  ],
+  "stream_age_h": 17.6,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.42,
+   "live": 0.12,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "xQc clips pull 5,956 views/hour this week, up 11913% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with xQc"
+   },
+   "analytics": {
+    "score": 0.42,
+    "why": "xQc clips spread 0.7x our typical clip; no clear premise, may be visual-only; stream is 18h old"
+   },
+   "live": {
+    "score": 0.12,
+    "why": "Twitch clip at 331/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"xQc At Frogan Legal Fund 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-22T18:06:40Z",
+  "council_why": "xQc's clips are also performing exceptionally well, and the stream is still fresh, indicating potential for high views.",
+  "post_utc": "2026-12-23 06:00",
+  "post_local": "Wed 01:00 AM ET",
+  "title": "xQc frogan legal fund 🤯",
+  "hook": "FROGAN LEGAL FUND",
+  "context": "xQc live, frogan legal fund",
+  "take": "This is why chat can't stop clipping xQc.",
+  "summary": "xQc live: frogan legal fund",
+  "tiktok_caption": "xQc in frogan legal fund.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "xQc live, frogan legal fund\n\nFull stream by xQc: https://www.twitch.tv/videos/2965387318?t=0h25m14s\nGo support xQc, all credit to them.\n\n#xqc #shorts #kaicenat #ishowspeed #edit",
+  "key": "2965387318@50",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 3,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "GDZl0wsyKtg",
+  "video_title": "THE ROAD TO GRANDMASTER",
+  "url": "https://www.youtube.com/watch?v=GDZl0wsyKtg&t=12694s",
+  "moment": "3:31:34",
+  "start": 12688,
+  "end": 12718,
+  "rank": 13.25,
+  "signal": "chat went 4.0x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "I think ur a nerd lmfao",
+   "wtf is opp DOING",
+   "@Jynxzi What is your purpose??"
+  ],
+  "stream_age_h": 40.6,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.35,
+   "layout": "face34",
+   "test": "gap"
+  },
+  "council": {
+   "trend": 0.0,
+   "study": 0.25,
+   "analytics": 0.76,
+   "live": 0.55,
+   "script": 0.9,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.0,
+    "why": "Jynxzi clips pull 2,251 views/hour this week, down 78% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.76,
+    "why": "Jynxzi clips spread 1.6x our typical clip; chat spike moments do 1.4x; has a spoken premise (bet/question/challenge); stream is 41h old"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 4.0x"
+   },
+   "script": {
+    "score": 0.9,
+    "why": "draft title: \"Jynxzi Asks Check \"Do Y'all Think He Could Checkmate Me?\" 🔥\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-22T18:06:40Z",
+  "council_why": "Jynxzi's clip has a clear premise, and while the trend researcher shows a significant drop in views, the clip's spread and chat activity suggest it could still perform well.",
+  "post_utc": "2026-12-22 22:00",
+  "post_local": "Tue 05:00 PM ET",
+  "title": "Jynxzi I think ur a nerd 🤯",
+  "hook": "I THINK UR A NERD",
+  "context": "Jynxzi live, THE ROAD TO GRANDMASTER",
+  "take": "Jynxzi really thought this was a good idea.",
+  "summary": "Jynxzi live: THE ROAD TO GRANDMASTER",
+  "tiktok_caption": "Jynxzi in THE ROAD TO GRANDMASTER.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Jynxzi live, THE ROAD TO GRANDMASTER\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=GDZl0wsyKtg&t=12694s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #shorts #kaicenat #ishowspeed #edit",
+  "key": "GDZl0wsyKtg@423",
+  "permission": "fan clipping tolerated; check for a Whop campaign"
+ }
+]

@@ -1,0 +1,346 @@
+{
+ "study_run": "channels_streamer_2026-12-22_1806",
+ "median_seconds": 24,
+ "length": [
+  {
+   "bucket": "0-15s",
+   "videos": 126,
+   "channels": 6,
+   "median_views": 1189727,
+   "median_lift": 1.24
+  },
+  {
+   "bucket": "15-30s",
+   "videos": 204,
+   "channels": 10,
+   "median_views": 1009368,
+   "median_lift": 1.03
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 113,
+   "channels": 7,
+   "median_views": 500753,
+   "median_lift": 0.93
+  },
+  {
+   "bucket": "45-60s",
+   "videos": 32,
+   "channels": 4,
+   "median_views": 5524759,
+   "median_lift": 1.85
+  }
+ ],
+ "cadence_median": 1.1549999999999998,
+ "cadence_p75": 1.685,
+ "top_hours": [
+  [
+   8,
+   2.8399606917959512
+  ],
+  [
+   3,
+   2.6932054198397783
+  ],
+  [
+   2,
+   2.3388794430860638
+  ],
+  [
+   1,
+   2.3381225090530213
+  ]
+ ],
+ "hashtags": [
+  [
+   "#shorts",
+   307
+  ],
+  [
+   "#kaicenat",
+   231
+  ],
+  [
+   "#ishowspeed",
+   152
+  ],
+  [
+   "#edit",
+   144
+  ],
+  [
+   "#rakai",
+   112
+  ],
+  [
+   "#funny",
+   109
+  ],
+  [
+   "#streamer",
+   74
+  ],
+  [
+   "#ray",
+   72
+  ],
+  [
+   "#viral",
+   52
+  ],
+  [
+   "#fyp",
+   52
+  ],
+  [
+   "#memes",
+   51
+  ],
+  [
+   "#trending",
+   50
+  ]
+ ],
+ "hooks": [
+  [
+   "tota got his",
+   2
+  ],
+  [
+   "kai cenat found",
+   2
+  ],
+  [
+   "kai cenat came",
+   2
+  ],
+  [
+   "kai cenat was",
+   2
+  ],
+  [
+   "they laughed at",
+   2
+  ]
+ ],
+ "title_chars": 45,
+ "title_cmp": {
+  "emoji": [
+   0.89,
+   0.85
+  ],
+  "question": [
+   0.01,
+   0.05
+  ],
+  "exclaim": [
+   0.19,
+   0.13
+  ],
+  "number": [
+   0.08,
+   0.11
+  ],
+  "quote": [
+   0.01,
+   0.02
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.0
+  ]
+ },
+ "sources": [
+  [
+   "kaicenat",
+   98
+  ],
+  [
+   "speed",
+   79
+  ],
+  [
+   "rakai",
+   74
+  ],
+  [
+   "ishowspeed",
+   62
+  ],
+  [
+   "tota",
+   57
+  ],
+  [
+   "avengers",
+   26
+  ],
+  [
+   "fanum",
+   12
+  ],
+  [
+   "gta 6",
+   11
+  ],
+  [
+   "meme",
+   11
+  ],
+  [
+   "rayquan",
+   9
+  ],
+  [
+   "reece",
+   8
+  ],
+  [
+   "ronaldo",
+   8
+  ],
+  [
+   "duke",
+   8
+  ],
+  [
+   "agent00",
+   6
+  ],
+  [
+   "druski",
+   6
+  ]
+ ],
+ "winners": [
+  {
+   "title": "Speed Made Sure His Fan Got His Phone Back \u2764\ufe0f#ishowspeed #edit",
+   "views": 31352580,
+   "lift": 279.6,
+   "seconds": 30,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Kai Cenat\u2019s Cameraman Has WAY Too Much Aura \ud83d\ude2d\ud83d\udc80",
+   "views": 35049377,
+   "lift": 96.7,
+   "seconds": 10,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Kai Cenat Didn't Expect This YOYO Trick \ud83d\ude33",
+   "views": 25628747,
+   "lift": 70.7,
+   "seconds": 9,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Speed Lost His Shoes But His Fan Did Something Amazing \u2764\ufe0f#ishowspeed #edit",
+   "views": 7290422,
+   "lift": 65.0,
+   "seconds": 32,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Speed Tried to Meet the German President \ud83d\ude02#ishowspeed #edit",
+   "views": 6368404,
+   "lift": 56.8,
+   "seconds": 31,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Rakai Forget Tota Is From BRAZIL \ud83c\udde7\ud83c\uddf7\ud83e\udd76",
+   "views": 32219726,
+   "lift": 53.4,
+   "seconds": 35,
+   "channel": "CelebStream"
+  },
+  {
+   "title": "Speed Proved He's Actually A Good Guy \u2764\ufe0f#ishowspeed #edit",
+   "views": 5766298,
+   "lift": 51.4,
+   "seconds": 30,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Druski DESTROYED Kevin Hart\u2019s $600,000 Chair \ud83d\udc80",
+   "views": 17151369,
+   "lift": 47.3,
+   "seconds": 13,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Speed's Reaction Made This Girl's Day \ud83e\udd79#ishowspeed #edit",
+   "views": 5260397,
+   "lift": 46.9,
+   "seconds": 25,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Kai Cenat CAUGHT Santa With the GIFTS! \ud83d\ude02\ud83c\udf85",
+   "views": 16616532,
+   "lift": 45.8,
+   "seconds": 17,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Speed's Fan Made Something Special Just for Him \u2764\ufe0f#ishowspeed #edit",
+   "views": 3914193,
+   "lift": 34.9,
+   "seconds": 30,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Fanum Forgot Ray Had Been In The Taiwanese Military \ud83d\udc80\ud83e\udd76",
+   "views": 20083555,
+   "lift": 33.3,
+   "seconds": 32,
+   "channel": "CelebStream"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "speed zone 313",
+   "age_months": 5.4,
+   "median_views": 112121,
+   "views_30d": 71282977,
+   "uploads_per_day": 1.83
+  },
+  {
+   "name": "JZBN",
+   "age_months": 4.2,
+   "median_views": 60142,
+   "views_30d": 38889067,
+   "uploads_per_day": 1.02
+  },
+  {
+   "name": "Storm Origin ",
+   "age_months": 3.2,
+   "median_views": 44194,
+   "views_30d": 27997410,
+   "uploads_per_day": 0.62
+  },
+  {
+   "name": "StreamCoreHub",
+   "age_months": 3.7,
+   "median_views": 67442,
+   "views_30d": 27521700,
+   "uploads_per_day": 1.19
+  },
+  {
+   "name": "Clip Volume",
+   "age_months": 4.4,
+   "median_views": 7252,
+   "views_30d": 24551526,
+   "uploads_per_day": 3.35
+  },
+  {
+   "name": "MikiRants",
+   "age_months": 0.8,
+   "median_views": 156071,
+   "views_30d": 23407192,
+   "uploads_per_day": 0.76
+  }
+ ],
+ "benchmark_median_views": 52168
+}

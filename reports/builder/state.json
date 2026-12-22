@@ -2,25 +2,25 @@
  "source_weight": {
   "jynxzi": 2.99,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.87,
+  "ishowspeed": 0.82,
   "stableronaldo": 0.31,
-  "caseoh": 2.87,
+  "caseoh": 2.62,
   "xqc": 0.31,
-  "lacy": 1.98,
-  "theburntpeanut": 0.94
+  "lacy": 1.76,
+  "theburntpeanut": 0.84
  },
  "slot_weight": {
   "2": 0.67,
   "21": 2.42,
-  "8": 0.65,
-  "4": 0.89,
-  "22": 1.03,
-  "17": 2.93,
-  "6": 1.55,
+  "8": 0.64,
+  "4": 0.81,
+  "22": 1.72,
+  "17": 2.71,
+  "6": 1.38,
   "1": 0.31,
-  "5": 0.58,
-  "13": 2.66,
-  "20": 1.0
+  "5": 0.55,
+  "13": 2.25,
+  "20": 0.9
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -256,7 +256,10 @@
   "2962715366@151",
   "GDZl0wsyKtg@480",
   "2964124850@100",
-  "2964622055@427"
+  "2964622055@427",
+  "2965527003@61",
+  "2965387318@50",
+  "GDZl0wsyKtg@423"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -4931,6 +4934,84 @@
     "script": 0.35,
     "audience": 0.5
    }
+  },
+  "2965527003@61": {
+   "title": "CaseOh Spots A Bizarre Car Crash In Game \ud83d\ude2d",
+   "source": "caseoh",
+   "post_utc": "2026-12-23 03:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.64,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "2965387318@50": {
+   "title": "xQc Proposes A Tracer 1v1 For Twitch CEO Crown \ud83d\ude2d",
+   "source": "xqc",
+   "post_utc": "2026-12-23 06:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 2,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "caption_words"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.42,
+    "live": 0.12,
+    "script": 0.35,
+    "audience": 0.5
+   },
+   "video_id": "EU3LA6mWjg0",
+   "words": [
+    "challenge",
+    "crown",
+    "frogan",
+    "fund",
+    "legal",
+    "pitches",
+    "proposes",
+    "tracer",
+    "twitch"
+   ]
+  },
+  "GDZl0wsyKtg@423": {
+   "title": "Jynxzi Asks Check \"Wait, Really?\" \ud83d\udd25",
+   "source": "jynxzi",
+   "post_utc": "2026-12-22 22:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.35,
+    "layout": "face34",
+    "test": "gap"
+   },
+   "council": {
+    "trend": 0.0,
+    "study": 0.25,
+    "analytics": 0.76,
+    "live": 0.55,
+    "script": 0.9,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -5123,28 +5204,28 @@
  "own_results": [
   {
    "title": "Jynxzi Realizes His Mic Was Muted During Chess \ud83d\ude2d",
-   "views": 5,
-   "lift": 0.83
+   "views": 19,
+   "lift": 2.38
   },
   {
    "title": "CaseOh Starts Horror Demo Dashie Recommended \ud83d\ude2d\ud83c\udfae",
-   "views": 17,
-   "lift": 2.83
+   "views": 20,
+   "lift": 2.5
   },
   {
    "title": "Speed Kicks Off His Hong Kong Christmas Stream \ud83d\ude2d",
    "views": 12,
-   "lift": 2.0
+   "lift": 1.5
   },
   {
    "title": "CaseOh Spots Real Photo Mid Game \ud83d\ude2d",
-   "views": 4,
-   "lift": 0.67
+   "views": 5,
+   "lift": 0.62
   },
   {
    "title": "Jynxzi Announces Tomorrow's Schedule Mid Solo Queue \ud83d\ude2d",
    "views": 26,
-   "lift": 4.33
+   "lift": 3.25
   },
   {
    "title": "Lacy Exposes How Silky Uses The Urinal \ud83d\ude2d",
@@ -5154,22 +5235,22 @@
   {
    "title": "Lacy Finds Out Another Streamer Denied Watching Him \ud83d\ude2d",
    "views": 28,
-   "lift": 4.67
+   "lift": 3.5
   },
   {
    "title": "Peanut Defends His Joke Setup Mid Stream \ud83d\ude2d",
    "views": 5,
-   "lift": 0.83
+   "lift": 0.62
   },
   {
    "title": "Jynxzi Freezes Stream Playing Post Malone \ud83d\ude2d\ud83d\udc80",
    "views": 1,
-   "lift": 0.17
+   "lift": 0.12
   },
   {
    "title": "CaseOh Spots The Creature Moving Mid Game \ud83d\ude2d",
    "views": 21,
-   "lift": 3.5
+   "lift": 2.62
   },
   {
    "title": "xQc Calls Out GTA 6 30fps Haters \ud83d\udc80",
@@ -5179,52 +5260,52 @@
   {
    "title": "Speed Spots His Favorite Uncle In Shanghai \ud83d\ude2d",
    "views": 32,
-   "lift": 5.33
+   "lift": 4.0
   },
   {
    "title": "Jynxzi Catches Fan Trying To Enter His Hotel Room \ud83d\ude2d",
    "views": 1,
-   "lift": 0.17
+   "lift": 0.12
   },
   {
    "title": "CaseOh Defends Josh Getting Snapped Up \ud83d\ude2d",
    "views": 9,
-   "lift": 1.5
+   "lift": 1.12
   },
   {
    "title": "Jynxzi Shows Hoodie Aura \ud83d\ude02",
    "views": 4,
-   "lift": 0.67
+   "lift": 0.5
   },
   {
    "title": "Lacy Defends Yugi In The FaZe Courthouse \ud83d\ude2d",
    "views": 23,
-   "lift": 3.83
+   "lift": 2.88
   },
   {
    "title": "Jynxzi Prepares For Vegas Flight \u2708\ufe0f\ud83d\ude02",
    "views": 36,
-   "lift": 6.0
+   "lift": 4.5
   },
   {
    "title": "Speed Announces Dream Comeback \ud83c\udf89",
    "views": 8,
-   "lift": 1.33
+   "lift": 1.0
   },
   {
    "title": "CaseOh Forgets Who He Invited Over Mid Game \ud83d\ude2d",
    "views": 18,
-   "lift": 3.0
+   "lift": 2.25
   },
   {
    "title": "Jynxzi Reacts To Unexpected GTA Footage \ud83d\ude2d",
    "views": 26,
-   "lift": 4.33
+   "lift": 3.25
   },
   {
    "title": "xQc Calls Out Nick Eh 30 Over News Drama \ud83d\ude2d",
    "views": 11,
-   "lift": 1.83
+   "lift": 1.38
   },
   {
    "title": "Lacy Regrets Buying A $38 Drone \ud83d\ude2d",
@@ -5234,42 +5315,42 @@
   {
    "title": "Peanut Finds Out If Lucia Got In \ud83d\udeaa\ud83d\udc40",
    "views": 6,
-   "lift": 1.0
+   "lift": 0.75
   },
   {
    "title": "Jynxzi Tries Double Flanking In Legends Division \ud83d\ude2d",
    "views": 38,
-   "lift": 6.33
+   "lift": 4.75
   },
   {
    "title": "Speed Listens To The 2011 Jupiter Incident \ud83d\ude2d",
    "views": 153,
-   "lift": 25.5
+   "lift": 19.12
   },
   {
    "title": "Speed Asks Usain Bolt If He Can Go Pro \ud83c\udfc3\u26a1",
    "views": 3,
-   "lift": 0.5
+   "lift": 0.38
   },
   {
    "title": "Speed Crashes GTA 6 Before Saving \ud83d\ude2d",
    "views": 2,
-   "lift": 0.33
+   "lift": 0.25
   },
   {
    "title": "Jynxzi Raids AngryGingers After Ending His GTA 6 Stream \ud83d\ude2d",
    "views": 102,
-   "lift": 17.0
+   "lift": 12.75
   },
   {
    "title": "Speed Overwrites His 98% GTA 6 Save File \ud83d\udc80\ud83d\ude2d",
    "views": 2,
-   "lift": 0.33
+   "lift": 0.25
   },
   {
    "title": "Speed Finishes GTA 6 After 52 Hours Awake \ud83d\ude2d",
    "views": 3,
-   "lift": 0.5
+   "lift": 0.38
   }
  ],
  "tiktok": {
@@ -5287,80 +5368,6 @@
   }
  },
  "chat_spikes": {
-  "AHtPn8fmJ2Y": [
-   {
-    "t": 20904,
-    "ratio": 18.5,
-    "msgs": 53,
-    "sample": [
-     "w",
-     "w",
-     "Ww",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 5449,
-    "ratio": 17.0,
-    "msgs": 55,
-    "sample": [
-     "W",
-     "Www",
-     "Www",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 694,
-    "ratio": 16.2,
-    "msgs": 77,
-    "sample": [
-     "L",
-     "L",
-     "L",
-     "L",
-     "L"
-    ]
-   },
-   {
-    "t": 15459,
-    "ratio": 14.1,
-    "msgs": 64,
-    "sample": [
-     "L",
-     "L",
-     "L",
-     "L",
-     "L"
-    ]
-   },
-   {
-    "t": 15969,
-    "ratio": 13.4,
-    "msgs": 53,
-    "sample": [
-     "w",
-     "w",
-     "w",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 3244,
-    "ratio": 11.5,
-    "msgs": 81,
-    "sample": [
-     "W",
-     "W",
-     "W",
-     "W",
-     "W"
-    ]
-   }
-  ],
   "91c96JtcIFg": [],
   "aOOi7njlTEc": [
    {
@@ -6519,7 +6526,8 @@
      "?????????"
     ]
    }
-  ]
+  ],
+  "JqbnfqRQXSI": []
  },
  "edit": {
   "stats": {
