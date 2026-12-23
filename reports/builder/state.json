@@ -1,26 +1,27 @@
 {
  "source_weight": {
-  "jynxzi": 2.99,
+  "jynxzi": 2.89,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.82,
+  "ishowspeed": 0.79,
   "stableronaldo": 0.31,
-  "caseoh": 2.62,
+  "caseoh": 2.47,
   "xqc": 0.31,
-  "lacy": 1.76,
-  "theburntpeanut": 0.84
+  "lacy": 1.63,
+  "theburntpeanut": 0.78
  },
  "slot_weight": {
   "2": 0.67,
   "21": 2.42,
-  "8": 0.64,
-  "4": 0.81,
-  "22": 1.72,
-  "17": 2.71,
-  "6": 1.38,
+  "8": 0.63,
+  "4": 0.76,
+  "22": 2.13,
+  "17": 2.63,
+  "6": 1.28,
   "1": 0.31,
-  "5": 0.55,
-  "13": 2.25,
-  "20": 0.9
+  "5": 0.53,
+  "13": 2.0,
+  "20": 0.84,
+  "23": 0.9
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -259,7 +260,10 @@
   "2964622055@427",
   "2965527003@61",
   "2965387318@50",
-  "GDZl0wsyKtg@423"
+  "GDZl0wsyKtg@423",
+  "2965580332@6",
+  "2964372854@144",
+  "2965135124@29"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -5012,6 +5016,84 @@
     "script": 0.9,
     "audience": 0.5
    }
+  },
+  "2965580332@6": {
+   "title": "tastyteacups Asks Chat If He Looks Handsome \ud83d\ude2d",
+   "source": "twitch_tastyteacups",
+   "post_utc": "2026-12-23 20:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 0.15,
+    "study": 0.25,
+    "analytics": 0.61,
+    "live": 0.16,
+    "script": 0.6,
+    "audience": 0.5
+   }
+  },
+  "2964372854@144": {
+   "title": "Jynxzi Pleads For Drones On Match Point \ud83d\ude2d",
+   "source": "jynxzi",
+   "post_utc": "2026-12-24 00:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.08,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "punch"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.44,
+    "live": 0.1,
+    "script": 0.35,
+    "audience": 0.5
+   },
+   "video_id": "BT_FJmkt_7c",
+   "words": [
+    "away",
+    "coaching",
+    "drones",
+    "massacre",
+    "match",
+    "pleads",
+    "point",
+    "thrown",
+    "window"
+   ]
+  },
+  "2965135124@29": {
+   "title": "dragonboba_vt Shows Off The Best Car Ever \ud83d\ude2d",
+   "source": "twitch_dragonboba_vt",
+   "post_utc": "2026-12-24 03:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "fast",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "beat"
+   },
+   "council": {
+    "trend": 0.15,
+    "study": 0.25,
+    "analytics": 0.38,
+    "live": 0.29,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -5203,14 +5285,19 @@
  },
  "own_results": [
   {
+   "title": "Jynxzi Cuts Off Stream Schedule After Getting Jumpscared \ud83d\ude2d",
+   "views": 12,
+   "lift": 1.5
+  },
+  {
    "title": "Jynxzi Realizes His Mic Was Muted During Chess \ud83d\ude2d",
    "views": 19,
    "lift": 2.38
   },
   {
    "title": "CaseOh Starts Horror Demo Dashie Recommended \ud83d\ude2d\ud83c\udfae",
-   "views": 20,
-   "lift": 2.5
+   "views": 22,
+   "lift": 2.75
   },
   {
    "title": "Speed Kicks Off His Hong Kong Christmas Stream \ud83d\ude2d",
@@ -5346,11 +5433,6 @@
    "title": "Speed Overwrites His 98% GTA 6 Save File \ud83d\udc80\ud83d\ude2d",
    "views": 2,
    "lift": 0.25
-  },
-  {
-   "title": "Speed Finishes GTA 6 After 52 Hours Awake \ud83d\ude2d",
-   "views": 3,
-   "lift": 0.38
   }
  ],
  "tiktok": {
@@ -5368,81 +5450,6 @@
   }
  },
  "chat_spikes": {
-  "91c96JtcIFg": [],
-  "aOOi7njlTEc": [
-   {
-    "t": 19954,
-    "ratio": 15.6,
-    "msgs": 31,
-    "sample": [
-     "w",
-     "w",
-     "w",
-     "ww",
-     "w"
-    ]
-   },
-   {
-    "t": 20354,
-    "ratio": 12.7,
-    "msgs": 29,
-    "sample": [
-     "l",
-     "l",
-     "l",
-     "l",
-     "l"
-    ]
-   },
-   {
-    "t": 16929,
-    "ratio": 8.6,
-    "msgs": 34,
-    "sample": [
-     "L",
-     "L",
-     "L",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 13854,
-    "ratio": 8.4,
-    "msgs": 63,
-    "sample": [
-     "w",
-     "W bossman fr ",
-     "w",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 18949,
-    "ratio": 8.4,
-    "msgs": 37,
-    "sample": [
-     "w",
-     "w",
-     "w",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 6629,
-    "ratio": 7.3,
-    "msgs": 34,
-    "sample": [
-     "w",
-     "w",
-     "W",
-     "W",
-     "W"
-    ]
-   }
-  ],
   "oDbeULQ-RQw": [
    {
     "t": 13594,
@@ -6527,7 +6534,9 @@
     ]
    }
   ],
-  "JqbnfqRQXSI": []
+  "JqbnfqRQXSI": [],
+  "VnK2QEnDGjw": [],
+  "vNQD-M6joOc": []
  },
  "edit": {
   "stats": {

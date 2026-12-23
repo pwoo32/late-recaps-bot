@@ -1,0 +1,251 @@
+[
+ {
+  "id": 1,
+  "source": "twitch_tastyteacups",
+  "creator": "tastyteacups",
+  "platform": "twitch",
+  "video_id": "2965580332",
+  "video_title": "do I look handsome?",
+  "url": "https://www.twitch.tv/videos/2965580332?t=0h3m15s",
+  "moment": "3:15",
+  "start": 189,
+  "end": 219,
+  "rank": 22.97,
+  "signal": "Twitch clip, 46,312 views (1,286/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "do I look handsome?"
+  ],
+  "stream_age_h": 36.0,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 0.15,
+   "study": 0.25,
+   "analytics": 0.61,
+   "live": 0.16,
+   "script": 0.6,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.15,
+    "why": "tastyteacups clips pull 0 views/hour this week"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with tastyteacups"
+   },
+   "analytics": {
+    "score": 0.61,
+    "why": "no track record for tastyteacups on our channel yet; has a spoken premise (bet/question/challenge); stream is 36h old"
+   },
+   "live": {
+    "score": 0.16,
+    "why": "Twitch clip at 1,286/h"
+   },
+   "script": {
+    "score": 0.6,
+    "why": "draft title: \"tastyteacups: \"Do I Look Handsome?\" 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-23T17:58:34Z",
+  "council_why": "tastyteacups' 'do I look handsome?' clip has a strong trend score, a clear spoken premise, and a high live scout score, indicating high viewer engagement.",
+  "post_utc": "2026-12-23 20:00",
+  "post_local": "Wed 03:00 PM ET",
+  "title": "tastyteacups do I look handsome 🤯",
+  "hook": "DO I LOOK HANDSOME",
+  "context": "tastyteacups live, do I look handsome?",
+  "take": "Nobody in the room saw this coming.",
+  "summary": "tastyteacups live: do I look handsome?",
+  "tiktok_caption": "tastyteacups in do I look handsome?.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "tastyteacups live, do I look handsome?\n\nFull stream by tastyteacups: https://www.twitch.tv/videos/2965580332?t=0h3m15s\nGo support tastyteacups, all credit to them.\n\n#tastyteacups #shorts #kaicenat #ishowspeed #edit",
+  "key": "2965580332@6",
+  "permission": "auto-added: trending on Twitch (clipping policy not checked)"
+ },
+ {
+  "id": 2,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "twitch",
+  "video_id": "2964372854",
+  "video_title": "window massacre",
+  "url": "https://www.twitch.tv/videos/2964372854?t=1h12m15s",
+  "moment": "1:12:15",
+  "start": 4329,
+  "end": 4359,
+  "rank": 21.65,
+  "signal": "Twitch clip, 4,730 views (70/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "window massacre"
+  ],
+  "stream_age_h": 67.1,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.08,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "punch"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.44,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Jynxzi clips pull 36,312 views/hour this week, up 1480% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.44,
+    "why": "Jynxzi clips spread 1.6x our typical clip; no clear premise, may be visual-only; stream is 67h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 70/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Jynxzi At Window Massacre 🔥\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-23T17:58:34Z",
+  "council_why": "Jynxzi's 'window massacre' clip has the highest trend score, showing strong viewer engagement, and a clear spoken premise, making it highly likely to perform well.",
+  "post_utc": "2026-12-24 00:00",
+  "post_local": "Wed 07:00 PM ET",
+  "title": "Jynxzi window massacre 🤯",
+  "hook": "WINDOW MASSACRE",
+  "context": "Jynxzi live, window massacre",
+  "take": "Jynxzi had no idea what was about to happen.",
+  "summary": "Jynxzi live: window massacre",
+  "tiktok_caption": "Jynxzi in window massacre.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Jynxzi live, window massacre\n\nFull stream by Jynxzi: https://www.twitch.tv/videos/2964372854?t=1h12m15s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #shorts #kaicenat #ishowspeed #edit",
+  "key": "2964372854@144",
+  "permission": "fan clipping tolerated; check for a Whop campaign"
+ },
+ {
+  "id": 3,
+  "source": "twitch_dragonboba_vt",
+  "creator": "dragonboba_vt",
+  "platform": "twitch",
+  "video_id": "2965135124",
+  "video_title": "best car ever",
+  "url": "https://www.twitch.tv/videos/2965135124?t=0h14m41s",
+  "moment": "14:41",
+  "start": 875,
+  "end": 905,
+  "rank": 27.85,
+  "signal": "Twitch clip, 175,724 views (3,759/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "best car ever"
+  ],
+  "stream_age_h": 46.7,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "fast",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "beat"
+  },
+  "council": {
+   "trend": 0.15,
+   "study": 0.25,
+   "analytics": 0.38,
+   "live": 0.29,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.15,
+    "why": "dragonboba_vt clips pull 0 views/hour this week"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with dragonboba_vt"
+   },
+   "analytics": {
+    "score": 0.38,
+    "why": "no track record for dragonboba_vt on our channel yet; no clear premise, may be visual-only; stream is 47h old"
+   },
+   "live": {
+    "score": 0.29,
+    "why": "Twitch clip at 3,759/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"dragonboba_vt At Best Car Ever 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-23T17:58:34Z",
+  "council_why": "dragonboba_vt's 'best car ever' clip has the highest live scout score, indicating high viewer engagement on Twitch, and a clear spoken premise, making it a strong contender.",
+  "post_utc": "2026-12-24 03:00",
+  "post_local": "Wed 10:00 PM ET",
+  "title": "dragonboba_vt best car ever 🤯",
+  "hook": "BEST CAR EVER",
+  "context": "dragonboba_vt live, best car ever",
+  "take": "Nobody in the room saw this coming.",
+  "summary": "dragonboba_vt live: best car ever",
+  "tiktok_caption": "dragonboba_vt in best car ever.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "dragonboba_vt live, best car ever\n\nFull stream by dragonboba_vt: https://www.twitch.tv/videos/2965135124?t=0h14m41s\nGo support dragonboba_vt, all credit to them.\n\n#dragonbobavt #shorts #kaicenat #ishowspeed #edit",
+  "key": "2965135124@29",
+  "permission": "auto-added: trending on Twitch (clipping policy not checked)"
+ }
+]
