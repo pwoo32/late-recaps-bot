@@ -5020,8 +5020,8 @@
   "@TheDiaryOfACEO": "UCGq-a57w-aPwyi3pW7XLiHw"
  },
  "review": {
-  "at": "2026-12-22 18:05",
-  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-12-22_1805/report.md",
+  "at": "2026-12-23 17:57",
+  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-12-23_1757/report.md",
   "lessons": {
    "titles": [
     "Creator name first, then a bet or question in plain verbs, and never the result. Add a named guest or celebrity when one exists.",
@@ -5046,16 +5046,16 @@
    ]
   },
   "typical_views": 4.1,
-  "feed_tested": "5 of 7",
+  "feed_tested": "4 of 6",
   "make_more": [
-   "CaseOh (creator): 7 clips, 5 got a real feed test, typically 14 views, 2.1x our typical clip, 38% stayed past the swipe",
+   "CaseOh (creator): 7 clips, 5 got a real feed test, typically 14 views, 2.2x our typical clip, 38% stayed past the swipe",
    "morning (6am-noon ET) (post time): 8 clips, 4 got a real feed test, typically 10 views, 1.7x our typical clip, 40% stayed past the swipe",
-   "Jynxzi (creator): 22 clips, 10 got a real feed test, typically 8 views, 1.6x our typical clip, 46% stayed past the swipe",
-   "Twitch clip (found by): 25 clips, 11 got a real feed test, typically 7 views, 1.5x our typical clip, 38% stayed past the swipe",
+   "Jynxzi (creator): 22 clips, 11 got a real feed test, typically 8 views, 1.6x our typical clip, 49% stayed past the swipe",
+   "Twitch clip (found by): 25 clips, 11 got a real feed test, typically 7 views, 1.5x our typical clip, 41% stayed past the swipe",
    "quote title (Creator: \"line\") (title): 6 clips, 3 got a real feed test, typically 7 views, 1.4x our typical clip, 33% stayed past the swipe",
-   "31-45s (length): 27 clips, 11 got a real feed test, typically 6 views, 1.4x our typical clip, 44% stayed past the swipe",
+   "31-45s (length): 27 clips, 11 got a real feed test, typically 6 views, 1.4x our typical clip, 47% stayed past the swipe",
+   "says what happens (hook): 45 clips, 18 got a real feed test, typically 6 views, 1.4x our typical clip, 50% stayed past the swipe",
    "chat spike (found by): 18 clips, 9 got a real feed test, typically 6 views, 1.4x our typical clip, 43% stayed past the swipe",
-   "says what happens (hook): 45 clips, 17 got a real feed test, typically 6 views, 1.4x our typical clip, 49% stayed past the swipe",
    "under 20s (length): 6 clips, 3 got a real feed test, typically 6 views, 1.3x our typical clip, 42% stayed past the swipe",
    "over 45s (length): 12 clips, typically 237 views, 3.7x our typical TikTok clip (on TikTok)",
    "Kai Cenat (creator): 5 clips, typically 225 views, 2.7x our typical TikTok clip (on TikTok)",
@@ -5070,9 +5070,9 @@
    "Kai Cenat (creator): 13 clips, 0 got a real feed test, typically 1 views, 0.4x our typical clip, 53% stayed past the swipe",
    "stock reaction (Goes Crazy, Can't Believe...) (title): 11 clips, 2 got a real feed test, typically 1 views, 0.6x our typical clip, 33% stayed past the swipe",
    "generic tease (WAIT FOR IT...) (hook): 7 clips, 2 got a real feed test, typically 2 views, 0.6x our typical clip, 32% stayed past the swipe",
-   "over 45s (length): 23 clips, 4 got a real feed test, typically 2 views, 0.7x our typical clip, 66% stayed past the swipe",
+   "over 45s (length): 23 clips, 5 got a real feed test, typically 2 views, 0.7x our typical clip, 66% stayed past the swipe",
    "xQc (creator): 3 clips, 1 got a real feed test, typically 1 views, 0.7x our typical clip, 36% stayed past the swipe",
-   "viewer timestamp comments (found by): 37 clips, 6 got a real feed test, typically 2 views, 0.7x our typical clip, 56% stayed past the swipe",
+   "viewer timestamp comments (found by): 37 clips, 7 got a real feed test, typically 2 views, 0.7x our typical clip, 56% stayed past the swipe",
    "stake or challenge (hook): 9 clips, 2 got a real feed test, typically 2 views, 0.7x our typical clip, 41% stayed past the swipe",
    "question (hook): 21 clips, 5 got a real feed test, typically 3 views, 0.8x our typical clip, 48% stayed past the swipe",
    "Stable Ronaldo (creator): 4 clips, 1 got a real feed test, typically 2 views, 0.8x our typical clip, 42% stayed past the swipe",
@@ -5089,7 +5089,7 @@
    "stake or challenge (hook): 4 clips, typically 29 views, 0.8x our typical TikTok clip (on TikTok)"
   ],
   "source_score": {
-   "jynxzi": 1.61,
+   "jynxzi": 1.63,
    "caseoh": 2.0,
    "ishowspeed": 1.04,
    "lacy": 1.01,
@@ -5102,14 +5102,14 @@
    "n3on": 0.67
   },
   "hour_score": {
-   "17": 1.6,
-   "20": 0.89,
+   "17": 1.63,
+   "20": 0.87,
    "5": 0.93,
-   "6": 1.75,
-   "13": 1.85,
-   "4": 0.7,
-   "22": 1.3,
-   "8": 0.92,
+   "6": 1.74,
+   "13": 1.84,
+   "4": 0.73,
+   "22": 1.29,
+   "8": 0.91,
    "1": 0.56,
    "18": 0.6,
    "21": 0.73,
@@ -5118,12 +5118,12 @@
   "levers": {
    "found by": {
     "Twitch clip": 1.47,
-    "chat spike": 1.38,
+    "chat spike": 1.37,
     "viewer timestamp comments": 0.7
    },
    "stream age at post": {
-    "12-48h": 1.12,
-    "over 48h": 0.92,
+    "12-48h": 1.11,
+    "over 48h": 0.93,
     "under 12h": 0.86
    }
   },
@@ -5172,13 +5172,6 @@
     "verdict": null
    },
    {
-    "title": "CaseOh Get Jump Scared Mid Game \ud83d\ude2d",
-    "views": 16,
-    "avg_viewed": 54.620000000000005,
-    "stayed": 0.625,
-    "verdict": null
-   },
-   {
     "title": "Speed Gets a Red Card Against Cole Palmer \ud83d\ude2d",
     "views": 15,
     "avg_viewed": 23.62,
@@ -5187,9 +5180,9 @@
    },
    {
     "title": "Speed Kicks Off His Hong Kong Christmas Stream \ud83d\ude2d",
-    "views": 13,
-    "avg_viewed": 53.90999999999999,
-    "stayed": 0.5384615384615384,
+    "views": 12,
+    "avg_viewed": 60.41,
+    "stayed": 0.5,
     "verdict": null
    },
    {
@@ -5197,6 +5190,13 @@
     "views": 11,
     "avg_viewed": 56.36,
     "stayed": 0.36363636363636365,
+    "verdict": null
+   },
+   {
+    "title": "Jynxzi Pushes Through Promised Consort Radahn \ud83d\ude2d",
+    "views": 10,
+    "avg_viewed": 31.819999999999997,
+    "stayed": 0.3333333333333333,
     "verdict": null
    }
   ]
@@ -5358,7 +5358,7 @@
   "mode": "inbox",
   "stalled": {
    "since": "2026-11-14",
-   "checked": "2026-12-22 18:05",
+   "checked": "2026-12-23 17:57",
    "views": [
     1,
     0,
