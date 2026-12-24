@@ -1,27 +1,27 @@
 {
  "source_weight": {
-  "jynxzi": 2.89,
+  "jynxzi": 2.83,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.79,
+  "ishowspeed": 0.7,
   "stableronaldo": 0.31,
-  "caseoh": 2.47,
+  "caseoh": 2.38,
   "xqc": 0.31,
-  "lacy": 1.63,
-  "theburntpeanut": 0.78
+  "lacy": 1.55,
+  "theburntpeanut": 0.77
  },
  "slot_weight": {
   "2": 0.67,
   "21": 2.42,
   "8": 0.63,
-  "4": 0.76,
-  "22": 2.13,
-  "17": 2.63,
-  "6": 1.28,
+  "4": 0.73,
+  "22": 2.38,
+  "17": 2.58,
+  "6": 1.22,
   "1": 0.31,
-  "5": 0.53,
-  "13": 2.0,
-  "20": 0.84,
-  "23": 0.9
+  "5": 0.52,
+  "13": 1.85,
+  "20": 0.8,
+  "23": 0.84
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -263,7 +263,10 @@
   "GDZl0wsyKtg@423",
   "2965580332@6",
   "2964372854@144",
-  "2965135124@29"
+  "2965135124@29",
+  "SillyPolishedBurritoBleedPurple-P9gRQ1n-53KbOFqt@0",
+  "2966306617@769",
+  "2966444449@239"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -5094,6 +5097,72 @@
     "script": 0.35,
     "audience": 0.5
    }
+  },
+  "SillyPolishedBurritoBleedPurple-P9gRQ1n-53KbOFqt@0": {
+   "title": "Lacy Asks Lacey \"How Is It Not Handicapped Accessible?\" \ud83d\udd25",
+   "source": "lacy",
+   "post_utc": "2026-12-25 00:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.42,
+    "live": 0.1,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "2966306617@769": {
+   "title": "Peanut At Distant Scream \ud83d\ude2d",
+   "source": "theburntpeanut",
+   "post_utc": "2026-12-24 20:00",
+   "recipe": {
+    "length": 25,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "length"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.43,
+    "live": 0.1,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "2966444449@239": {
+   "title": "CaseOh At Vonza? \ud83d\ude31",
+   "source": "caseoh",
+   "post_utc": "2026-12-25 05:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.08,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "punch"
+   },
+   "council": {
+    "trend": 0.0,
+    "study": 0.25,
+    "analytics": 0.75,
+    "live": 0.1,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -5285,6 +5354,11 @@
  },
  "own_results": [
   {
+   "title": "xQc Proposes A Tracer 1v1 For Twitch CEO Crown \ud83d\ude2d",
+   "views": 4,
+   "lift": 0.5
+  },
+  {
    "title": "Jynxzi Cuts Off Stream Schedule After Getting Jumpscared \ud83d\ude2d",
    "views": 12,
    "lift": 1.5
@@ -5296,8 +5370,8 @@
   },
   {
    "title": "CaseOh Starts Horror Demo Dashie Recommended \ud83d\ude2d\ud83c\udfae",
-   "views": 22,
-   "lift": 2.75
+   "views": 23,
+   "lift": 2.88
   },
   {
    "title": "Speed Kicks Off His Hong Kong Christmas Stream \ud83d\ude2d",
@@ -5326,8 +5400,8 @@
   },
   {
    "title": "Peanut Defends His Joke Setup Mid Stream \ud83d\ude2d",
-   "views": 5,
-   "lift": 0.62
+   "views": 6,
+   "lift": 0.75
   },
   {
    "title": "Jynxzi Freezes Stream Playing Post Malone \ud83d\ude2d\ud83d\udc80",
@@ -5428,11 +5502,6 @@
    "title": "Jynxzi Raids AngryGingers After Ending His GTA 6 Stream \ud83d\ude2d",
    "views": 102,
    "lift": 12.75
-  },
-  {
-   "title": "Speed Overwrites His 98% GTA 6 Save File \ud83d\udc80\ud83d\ude2d",
-   "views": 2,
-   "lift": 0.25
   }
  ],
  "tiktok": {
@@ -5450,68 +5519,6 @@
   }
  },
  "chat_spikes": {
-  "oDbeULQ-RQw": [
-   {
-    "t": 13594,
-    "ratio": 9.2,
-    "msgs": 32,
-    "sample": [
-     "w",
-     "W",
-     "w",
-     "w",
-     "WWW"
-    ]
-   },
-   {
-    "t": 18144,
-    "ratio": 8.8,
-    "msgs": 23,
-    "sample": [
-     "w",
-     "w",
-     "w",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 14374,
-    "ratio": 8.4,
-    "msgs": 41,
-    "sample": [
-     "w",
-     "w",
-     "w",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 679,
-    "ratio": 8.3,
-    "msgs": 45,
-    "sample": [
-     "W",
-     "W",
-     "W",
-     "W",
-     "W"
-    ]
-   },
-   {
-    "t": 12624,
-    "ratio": 7.3,
-    "msgs": 31,
-    "sample": [
-     "yo",
-     "W",
-     "yo",
-     "yo",
-     "w"
-    ]
-   }
-  ],
   "UuJUZhyPiu8": [
    {
     "t": 5834,
@@ -6536,7 +6543,8 @@
   ],
   "JqbnfqRQXSI": [],
   "VnK2QEnDGjw": [],
-  "vNQD-M6joOc": []
+  "vNQD-M6joOc": [],
+  "RkYh0U5r1zM": []
  },
  "edit": {
   "stats": {

@@ -1,0 +1,338 @@
+{
+ "study_run": "channels_streamer_2026-12-24_1748",
+ "median_seconds": 26,
+ "length": [
+  {
+   "bucket": "0-15s",
+   "videos": 108,
+   "channels": 5,
+   "median_views": 765493,
+   "median_lift": 1.0
+  },
+  {
+   "bucket": "15-30s",
+   "videos": 206,
+   "channels": 10,
+   "median_views": 748571,
+   "median_lift": 0.99
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 131,
+   "channels": 8,
+   "median_views": 435874,
+   "median_lift": 0.61
+  },
+  {
+   "bucket": "45-60s",
+   "videos": 46,
+   "channels": 4,
+   "median_views": 4579081,
+   "median_lift": 2.22
+  }
+ ],
+ "cadence_median": 1.025,
+ "cadence_p75": 1.72,
+ "top_hours": [
+  [
+   2,
+   3.4032003741019334
+  ],
+  [
+   20,
+   2.4619080427691826
+  ],
+  [
+   5,
+   2.2542185498482454
+  ],
+  [
+   0,
+   2.1475738497991217
+  ]
+ ],
+ "hashtags": [
+  [
+   "#shorts",
+   269
+  ],
+  [
+   "#kaicenat",
+   232
+  ],
+  [
+   "#ishowspeed",
+   200
+  ],
+  [
+   "#edit",
+   192
+  ],
+  [
+   "#rakai",
+   110
+  ],
+  [
+   "#funny",
+   78
+  ],
+  [
+   "#streamer",
+   70
+  ],
+  [
+   "#ray",
+   70
+  ],
+  [
+   "#viral",
+   52
+  ],
+  [
+   "#fyp",
+   52
+  ],
+  [
+   "#memes",
+   51
+  ],
+  [
+   "#trending",
+   50
+  ]
+ ],
+ "hooks": [
+  [
+   "tota got his",
+   2
+  ],
+  [
+   "kai cenat found",
+   2
+  ],
+  [
+   "kai cenat was",
+   2
+  ]
+ ],
+ "title_chars": 41,
+ "title_cmp": {
+  "emoji": [
+   0.95,
+   0.89
+  ],
+  "question": [
+   0.01,
+   0.05
+  ],
+  "exclaim": [
+   0.17,
+   0.12
+  ],
+  "number": [
+   0.1,
+   0.09
+  ],
+  "quote": [
+   0.0,
+   0.02
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.0
+  ]
+ },
+ "sources": [
+  [
+   "kai cenat",
+   98
+  ],
+  [
+   "speed",
+   87
+  ],
+  [
+   "rakai",
+   71
+  ],
+  [
+   "ishowspeed",
+   69
+  ],
+  [
+   "tota",
+   55
+  ],
+  [
+   "avengers",
+   31
+  ],
+  [
+   "fanum",
+   13
+  ],
+  [
+   "gta 6",
+   13
+  ],
+  [
+   "meme",
+   11
+  ],
+  [
+   "jamal",
+   11
+  ],
+  [
+   "rayquan",
+   9
+  ],
+  [
+   "reece",
+   8
+  ],
+  [
+   "duke",
+   8
+  ],
+  [
+   "ronaldo",
+   7
+  ],
+  [
+   "kevin hart",
+   6
+  ]
+ ],
+ "winners": [
+  {
+   "title": "Speed Made Sure His Fan Got His Phone Back \u2764\ufe0f#ishowspeed #edit",
+   "views": 33390480,
+   "lift": 296.5,
+   "seconds": 30,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Kai Cenat\u2019s Cameraman Has WAY Too Much Aura \ud83d\ude2d\ud83d\udc80",
+   "views": 36644992,
+   "lift": 81.4,
+   "seconds": 10,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Rakai Forget Tota Is From BRAZIL \ud83c\udde7\ud83c\uddf7\ud83e\udd76",
+   "views": 34167511,
+   "lift": 66.5,
+   "seconds": 35,
+   "channel": "CelebStream"
+  },
+  {
+   "title": "Speed Lost His Shoes But His Fan Did Something Amazing \u2764\ufe0f#ishowspeed #edit",
+   "views": 7293855,
+   "lift": 64.8,
+   "seconds": 32,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Kai Turned Into Michael Jackson \ud83e\udd23\ud83d\udcc0",
+   "views": 30446878,
+   "lift": 59.3,
+   "seconds": 27,
+   "channel": "CelebStream"
+  },
+  {
+   "title": "Kai Cenat Didn't Expect This YOYO Trick \ud83d\ude33",
+   "views": 25893947,
+   "lift": 57.5,
+   "seconds": 9,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Speed Tried to Meet the German President \ud83d\ude02#ishowspeed #edit",
+   "views": 6378724,
+   "lift": 56.6,
+   "seconds": 31,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Kai Cenat CAUGHT Santa With the GIFTS! \ud83d\ude02\ud83c\udf85",
+   "views": 25154699,
+   "lift": 55.9,
+   "seconds": 17,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Speed's Reaction Made This Girl's Day \ud83e\udd79#ishowspeed #edit",
+   "views": 5859976,
+   "lift": 52.0,
+   "seconds": 25,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Speed Proved He's Actually A Good Guy \u2764\ufe0f#ishowspeed #edit",
+   "views": 5773282,
+   "lift": 51.3,
+   "seconds": 30,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Bro Learned His Lesson VERY Well \ud83d\ude02#ishowspeed #edit",
+   "views": 5347451,
+   "lift": 47.5,
+   "seconds": 32,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Fanum Forgot Ray Had Been In The Taiwanese Military \ud83d\udc80\ud83e\udd76",
+   "views": 20553446,
+   "lift": 40.0,
+   "seconds": 32,
+   "channel": "CelebStream"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "speed zone 313",
+   "age_months": 5.4,
+   "median_views": 112603,
+   "views_30d": 81942819,
+   "uploads_per_day": 1.89
+  },
+  {
+   "name": "GoalOrvion",
+   "age_months": 1.3,
+   "median_views": 87166,
+   "views_30d": 50585150,
+   "uploads_per_day": 1.56
+  },
+  {
+   "name": "JZBN",
+   "age_months": 4.2,
+   "median_views": 60408,
+   "views_30d": 41693958,
+   "uploads_per_day": 1.02
+  },
+  {
+   "name": "MikiRants",
+   "age_months": 0.9,
+   "median_views": 332321,
+   "views_30d": 29495155,
+   "uploads_per_day": 0.74
+  },
+  {
+   "name": "Storm Origin ",
+   "age_months": 3.3,
+   "median_views": 47931,
+   "views_30d": 28014774,
+   "uploads_per_day": 0.62
+  },
+  {
+   "name": "StreamCoreHub",
+   "age_months": 3.8,
+   "median_views": 67710,
+   "views_30d": 25154912,
+   "uploads_per_day": 1.18
+  }
+ ],
+ "benchmark_median_views": 54169
+}

@@ -1,0 +1,251 @@
+[
+ {
+  "id": 1,
+  "source": "lacy",
+  "creator": "Lacy",
+  "platform": "twitch_clip",
+  "video_id": "SillyPolishedBurritoBleedPurple-P9gRQ1n-53KbOFqt",
+  "video_title": "q",
+  "url": "https://www.twitch.tv/lacy/clip/SillyPolishedBurritoBleedPurple-P9gRQ1n-53KbOFqt",
+  "moment": "0:00",
+  "start": 0,
+  "end": 35,
+  "rank": 17.29,
+  "signal": "Twitch clip, 2,694 views (40/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "q"
+  ],
+  "stream_age_h": 66.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.42,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Lacy clips pull 19,299 views/hour this week, up 2093% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Lacy"
+   },
+   "analytics": {
+    "score": 0.42,
+    "why": "no track record for Lacy on our channel yet; Twitch clip moments do 1.5x; no clear premise, may be visual-only; stream is 66h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 40/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Lacy Can't Believe What Just Happened 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-24T17:48:52Z",
+  "council_why": "Lacy's clips are pulling exceptionally high views, and her content is trending strongly, making her a top pick.",
+  "post_utc": "2026-12-25 00:00",
+  "post_local": "Thu 07:00 PM ET",
+  "title": "Lacy q 🤯",
+  "hook": "Q",
+  "context": "Lacy live, q",
+  "take": "This is why chat can't stop clipping Lacy.",
+  "summary": "Lacy live: q",
+  "tiktok_caption": "Lacy in q.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Lacy live, q\n\nFull stream by Lacy: https://www.twitch.tv/lacy/clip/SillyPolishedBurritoBleedPurple-P9gRQ1n-53KbOFqt\nGo support Lacy, all credit to them.\n\n#lacy #shorts #kaicenat #ishowspeed #edit",
+  "key": "SillyPolishedBurritoBleedPurple-P9gRQ1n-53KbOFqt@0",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 2,
+  "source": "theburntpeanut",
+  "creator": "TheBurntPeanut",
+  "platform": "twitch",
+  "video_id": "2966306617",
+  "video_title": "The Distant scream lmao",
+  "url": "https://www.twitch.tv/videos/2966306617?t=6h24m56s",
+  "moment": "6:24:56",
+  "start": 23091,
+  "end": 23116,
+  "rank": 16.06,
+  "signal": "Twitch clip, 642 views (18/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "The Distant scream lmao"
+  ],
+  "stream_age_h": 35.3,
+  "spike": false,
+  "recipe": {
+   "length": 25,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "length"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.43,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Peanut clips pull 4,403 views/hour this week, up 8806% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Peanut"
+   },
+   "analytics": {
+    "score": 0.43,
+    "why": "Peanut clips spread 1.1x our typical clip; no clear premise, may be visual-only; stream is 35h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 18/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Peanut At Distant Scream 😭\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-24T17:48:52Z",
+  "council_why": "TheBurntPeanut's clips are also trending well, and his content has a clear visual premise, which is likely to engage viewers.",
+  "post_utc": "2026-12-24 20:00",
+  "post_local": "Thu 03:00 PM ET",
+  "title": "Peanut The Distant scream 🤯",
+  "hook": "THE DISTANT SCREAM",
+  "context": "TheBurntPeanut live, The Distant scream lmao",
+  "take": "Keep your eyes on Peanut right here.",
+  "summary": "TheBurntPeanut live: The Distant scream lmao",
+  "tiktok_caption": "Peanut in The Distant scream lmao.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "TheBurntPeanut live, The Distant scream lmao\n\nFull stream by TheBurntPeanut: https://www.twitch.tv/videos/2966306617?t=6h24m56s\nGo support TheBurntPeanut, all credit to them.\n\n#theburntpeanut #burntpeanut #shorts #kaicenat #ishowspeed #edit",
+  "key": "2966306617@769",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 3,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2966444449",
+  "video_title": "Vonza?",
+  "url": "https://www.twitch.tv/videos/2966444449?t=1h59m49s",
+  "moment": "1:59:49",
+  "start": 7183,
+  "end": 7213,
+  "rank": 13.88,
+  "signal": "Twitch clip, 2,097 views (57/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Vonza?"
+  ],
+  "stream_age_h": 36.8,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.08,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "punch"
+  },
+  "council": {
+   "trend": 0.0,
+   "study": 0.25,
+   "analytics": 0.75,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.0,
+    "why": "CaseOh clips pull 0 views/hour this week, down 100% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.75,
+    "why": "CaseOh clips spread 2.0x our typical clip; has a spoken premise (bet/question/challenge); stream is 37h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 57/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At Vonza? 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-24T17:48:52Z",
+  "council_why": "CaseOh's clip has a clear spoken premise, which can quickly grab a viewer's attention, and his content is currently trending positively.",
+  "post_utc": "2026-12-25 05:00",
+  "post_local": "Fri 12:00 AM ET",
+  "title": "CaseOh Vonza 🤯",
+  "hook": "VONZA",
+  "context": "CaseOh live, Vonza?",
+  "take": "This is why chat can't stop clipping CaseOh.",
+  "summary": "CaseOh live: Vonza?",
+  "tiktok_caption": "CaseOh in Vonza?.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "CaseOh live, Vonza?\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2966444449?t=1h59m49s\nGo support CaseOh, all credit to them.\n\n#caseoh #shorts #kaicenat #ishowspeed #edit",
+  "key": "2966444449@239",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ }
+]
