@@ -1,0 +1,341 @@
+[
+ {
+  "id": 1,
+  "source": "lacy",
+  "creator": "Lacy",
+  "platform": "twitch",
+  "video_id": "2966152181",
+  "video_title": "a",
+  "url": "https://www.twitch.tv/videos/2966152181?t=0h27m47s",
+  "moment": "27:47",
+  "start": 1661,
+  "end": 1691,
+  "rank": 18.23,
+  "signal": "Twitch clip, 3,439 views (73/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "a"
+  ],
+  "stream_age_h": 47.0,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.38,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Lacy clips pull 19,299 views/hour this week, up 2093% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Lacy"
+   },
+   "analytics": {
+    "score": 0.38,
+    "why": "no track record for Lacy on our channel yet; no clear premise, may be visual-only; stream is 47h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 73/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Lacy Didn't See This Coming 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-24T20:21:27Z",
+  "council_why": "Lacy's clips have a strong trend with high views per hour, and the moment has a clear premise, making it highly likely to get views.",
+  "post_utc": "2026-12-25 00:00",
+  "post_local": "Thu 07:00 PM ET",
+  "title": "Lacy Defends His Lamborghini Temerario 😭🚗",
+  "hook": "HE ROASTED THE WRONG CAR",
+  "context": "Lacy arguing about his new Lamborghini",
+  "take": "Nobody spends six figures on a brand new supercar just to get told their garage is completely worthless.",
+  "summary": "Lacy argues with his friends after they call his new Lamborghini Temerario the worst car he could have bought. Watch his instant defense inside the garage.",
+  "tiktok_caption": "Lacy tries defending his new Lamborghini Temerario after getting completely roasted",
+  "hashtags": [
+   "#shorts",
+   "#lacy",
+   "#streamer"
+  ],
+  "tags": [
+   "Lacy",
+   "Lacy Twitch",
+   "Lamborghini Temerario",
+   "Lacy car",
+   "FaZe Lacy",
+   "FaZe Clan",
+   "Lacy clips",
+   "supercar debate"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Lacy argues with his friends after they call his new Lamborghini Temerario the worst car he could have bought. Watch his instant defense inside the garage.\n\nFull stream by Lacy: https://www.twitch.tv/videos/2966152181?t=0h27m47s\nGo support Lacy, all credit to them.\n\n#shorts #lacy #streamer",
+  "key": "2966152181@55",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Calling someone a hater is the fastest way to admit you bought the wrong trim.",
+  "aside": "He actually thought chat would back him up on this purchase.",
+  "aside_after": "a shitty Temerario",
+  "script_source": "transcript",
+  "upload_tags": [
+   "Lacy",
+   "Lacy Twitch",
+   "Lamborghini Temerario",
+   "Lacy car",
+   "FaZe Lacy",
+   "FaZe Clan",
+   "Lacy clips",
+   "supercar debate",
+   "lacy",
+   "shorts"
+  ],
+  "youtube_id": "yPc7_jh73AU"
+ },
+ {
+  "id": 2,
+  "source": "theburntpeanut",
+  "creator": "TheBurntPeanut",
+  "platform": "twitch",
+  "video_id": "2965389770",
+  "video_title": "Don't do that again",
+  "url": "https://www.twitch.tv/videos/2965389770?t=1h24m49s",
+  "moment": "1:24:49",
+  "start": 5084,
+  "end": 5109,
+  "rank": 12.1,
+  "signal": "Twitch clip, 1,799 views (27/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Don't do that again"
+  ],
+  "stream_age_h": 66.8,
+  "spike": false,
+  "recipe": {
+   "length": 25,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "length"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.37,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Peanut clips pull 4,403 views/hour this week, up 8806% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Peanut"
+   },
+   "analytics": {
+    "score": 0.37,
+    "why": "Peanut clips spread 1.1x our typical clip; no clear premise, may be visual-only; stream is 67h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 27/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Peanut At Don't Do 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-24T20:21:27Z",
+  "council_why": "TheBurntPeanut's clips have a significant trend with a substantial increase in views per hour, and the moment has a clear premise, making it a strong candidate.",
+  "post_utc": "2026-12-25 05:00",
+  "post_local": "Fri 12:00 AM ET",
+  "title": "Peanut Warns Chat After A Close Call 😭",
+  "hook": "DON'T EVER DO THAT AGAIN",
+  "context": "Peanut live on stream",
+  "take": "One risky play almost ruined his entire run, and he immediately made sure nobody tried it twice.",
+  "summary": "TheBurntPeanut gives a firm warning to chat after a chaotic moment threatens his stream. Peanut explains why they cannot do that again.",
+  "tiktok_caption": "Peanut had to lay down the rules immediately after that close call",
+  "hashtags": [
+   "#shorts",
+   "#streamer",
+   "#gaming"
+  ],
+  "tags": [
+   "TheBurntPeanut",
+   "Peanut",
+   "Peanut Rust",
+   "TheBurntPeanut clips",
+   "Peanut stream",
+   "Rust clips",
+   "Twitch highlights",
+   "gaming clips"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "TheBurntPeanut gives a firm warning to chat after a chaotic moment threatens his stream. Peanut explains why they cannot do that again.\n\nFull stream by TheBurntPeanut: https://www.twitch.tv/videos/2965389770?t=1h24m49s\nGo support TheBurntPeanut, all credit to them.\n\n#shorts #streamer #gaming #theburntpeanut #burntpeanut",
+  "key": "2965389770@169",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "He made his boundary crystal clear, and chat knew right away not to push him further.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "TheBurntPeanut",
+   "Peanut",
+   "Peanut Rust",
+   "TheBurntPeanut clips",
+   "Peanut stream",
+   "Rust clips",
+   "Twitch highlights",
+   "gaming clips",
+   "theburntpeanut",
+   "burnt peanut",
+   "the burnt peanut",
+   "peanut",
+   "shorts"
+  ]
+ },
+ {
+  "id": 3,
+  "source": "twitch_tastyteacups",
+  "creator": "tastyteacups",
+  "platform": "twitch",
+  "video_id": "2965580332",
+  "video_title": "Austrian Painter moment",
+  "url": "https://www.twitch.tv/videos/2965580332?t=0h17m19s",
+  "moment": "17:19",
+  "start": 1033,
+  "end": 1063,
+  "rank": 22.14,
+  "signal": "Twitch clip, 80,867 views (1,273/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Austrian Painter moment"
+  ],
+  "stream_age_h": 63.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.08,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "punch"
+  },
+  "council": {
+   "trend": 0.15,
+   "study": 0.25,
+   "analytics": 0.6,
+   "live": 0.16,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.15,
+    "why": "tastyteacups clips pull 0 views/hour this week"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with tastyteacups"
+   },
+   "analytics": {
+    "score": 0.6,
+    "why": "no track record for tastyteacups on our channel yet; no clear premise, may be visual-only; news people search for (guest Austrian Painter), like our only 50+ view Short; stream is 64h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.16,
+    "why": "Twitch clip at 1,273/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"tastyteacups At Austrian Painter Moment 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-24T20:21:27Z",
+  "council_why": "tastyteacups' clip has a high live scout score, indicating strong engagement, and the moment has a clear premise, making it a good choice despite the lack of track record on the channel.",
+  "post_utc": "2026-12-25 08:00",
+  "post_local": "Fri 03:00 AM ET",
+  "title": "Tastyteacups Spots An Unfortunate Painting 😭",
+  "hook": "WAIT UNTIL YOU SEE IT",
+  "context": "tastyteacups reviewing live on stream",
+  "take": "Everything seemed like normal art until a single glance made the entire stream realize what it looked like.",
+  "summary": "tastyteacups notices a wildly unfortunate resemblance during an art review on stream. An unexpected painting moment sparks instant chaos.",
+  "tiktok_caption": "tastyteacups instantly realized what that painting looked like live on stream",
+  "hashtags": [
+   "#shorts",
+   "#funny",
+   "#streamer"
+  ],
+  "tags": [
+   "tastyteacups",
+   "tastyteacups clip",
+   "tastyteacups live",
+   "art stream",
+   "Twitch clips",
+   "funny streamer moments",
+   "stream highlights",
+   "viral clips"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "tastyteacups notices a wildly unfortunate resemblance during an art review on stream. An unexpected painting moment sparks instant chaos.\n\nFull stream by tastyteacups: https://www.twitch.tv/videos/2965580332?t=0h17m19s\nGo support tastyteacups, all credit to them.\n\n#shorts #funny #streamer #tastyteacups",
+  "key": "2965580332@34",
+  "permission": "auto-added: trending on Twitch (clipping policy not checked)",
+  "payoff": "There was simply no saving that canvas after everyone in the room made the exact same comparison.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "tastyteacups",
+   "tastyteacups clip",
+   "tastyteacups live",
+   "art stream",
+   "Twitch clips",
+   "funny streamer moments",
+   "stream highlights",
+   "viral clips",
+   "shorts"
+  ]
+ }
+]

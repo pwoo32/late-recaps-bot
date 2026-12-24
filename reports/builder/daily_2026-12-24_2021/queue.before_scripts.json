@@ -1,0 +1,251 @@
+[
+ {
+  "id": 1,
+  "source": "lacy",
+  "creator": "Lacy",
+  "platform": "twitch",
+  "video_id": "2966152181",
+  "video_title": "a",
+  "url": "https://www.twitch.tv/videos/2966152181?t=0h27m47s",
+  "moment": "27:47",
+  "start": 1661,
+  "end": 1691,
+  "rank": 18.23,
+  "signal": "Twitch clip, 3,439 views (73/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "a"
+  ],
+  "stream_age_h": 47.0,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.38,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Lacy clips pull 19,299 views/hour this week, up 2093% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Lacy"
+   },
+   "analytics": {
+    "score": 0.38,
+    "why": "no track record for Lacy on our channel yet; no clear premise, may be visual-only; stream is 47h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 73/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Lacy Didn't See This Coming 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-24T20:21:27Z",
+  "council_why": "Lacy's clips have a strong trend with high views per hour, and the moment has a clear premise, making it highly likely to get views.",
+  "post_utc": "2026-12-25 00:00",
+  "post_local": "Thu 07:00 PM ET",
+  "title": "Lacy a 🤯",
+  "hook": "A",
+  "context": "Lacy live, a",
+  "take": "Keep your eyes on Lacy right here.",
+  "summary": "Lacy live: a",
+  "tiktok_caption": "Lacy in a.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Lacy live, a\n\nFull stream by Lacy: https://www.twitch.tv/videos/2966152181?t=0h27m47s\nGo support Lacy, all credit to them.\n\n#lacy #shorts #kaicenat #ishowspeed #edit",
+  "key": "2966152181@55",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 2,
+  "source": "theburntpeanut",
+  "creator": "TheBurntPeanut",
+  "platform": "twitch",
+  "video_id": "2965389770",
+  "video_title": "Don't do that again",
+  "url": "https://www.twitch.tv/videos/2965389770?t=1h24m49s",
+  "moment": "1:24:49",
+  "start": 5084,
+  "end": 5109,
+  "rank": 12.1,
+  "signal": "Twitch clip, 1,799 views (27/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Don't do that again"
+  ],
+  "stream_age_h": 66.8,
+  "spike": false,
+  "recipe": {
+   "length": 25,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "length"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.37,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Peanut clips pull 4,403 views/hour this week, up 8806% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Peanut"
+   },
+   "analytics": {
+    "score": 0.37,
+    "why": "Peanut clips spread 1.1x our typical clip; no clear premise, may be visual-only; stream is 67h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 27/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Peanut At Don't Do 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-24T20:21:27Z",
+  "council_why": "TheBurntPeanut's clips have a significant trend with a substantial increase in views per hour, and the moment has a clear premise, making it a strong candidate.",
+  "post_utc": "2026-12-25 05:00",
+  "post_local": "Fri 12:00 AM ET",
+  "title": "Peanut Don't do that again 🤯",
+  "hook": "DON'T DO THAT AGAIN",
+  "context": "TheBurntPeanut live, Don't do that again",
+  "take": "Keep your eyes on Peanut right here.",
+  "summary": "TheBurntPeanut live: Don't do that again",
+  "tiktok_caption": "Peanut in Don't do that again.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "TheBurntPeanut live, Don't do that again\n\nFull stream by TheBurntPeanut: https://www.twitch.tv/videos/2965389770?t=1h24m49s\nGo support TheBurntPeanut, all credit to them.\n\n#theburntpeanut #burntpeanut #shorts #kaicenat #ishowspeed #edit",
+  "key": "2965389770@169",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 3,
+  "source": "twitch_tastyteacups",
+  "creator": "tastyteacups",
+  "platform": "twitch",
+  "video_id": "2965580332",
+  "video_title": "Austrian Painter moment",
+  "url": "https://www.twitch.tv/videos/2965580332?t=0h17m19s",
+  "moment": "17:19",
+  "start": 1033,
+  "end": 1063,
+  "rank": 22.14,
+  "signal": "Twitch clip, 80,867 views (1,273/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Austrian Painter moment"
+  ],
+  "stream_age_h": 63.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.08,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "punch"
+  },
+  "council": {
+   "trend": 0.15,
+   "study": 0.25,
+   "analytics": 0.6,
+   "live": 0.16,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.15,
+    "why": "tastyteacups clips pull 0 views/hour this week"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with tastyteacups"
+   },
+   "analytics": {
+    "score": 0.6,
+    "why": "no track record for tastyteacups on our channel yet; no clear premise, may be visual-only; news people search for (guest Austrian Painter), like our only 50+ view Short; stream is 64h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.16,
+    "why": "Twitch clip at 1,273/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"tastyteacups At Austrian Painter Moment 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-24T20:21:27Z",
+  "council_why": "tastyteacups' clip has a high live scout score, indicating strong engagement, and the moment has a clear premise, making it a good choice despite the lack of track record on the channel.",
+  "post_utc": "2026-12-25 08:00",
+  "post_local": "Fri 03:00 AM ET",
+  "title": "tastyteacups Austrian Painter moment 🤯",
+  "hook": "AUSTRIAN PAINTER MOMENT",
+  "context": "tastyteacups live, Austrian Painter moment",
+  "take": "Nobody in the room saw this coming.",
+  "summary": "tastyteacups live: Austrian Painter moment",
+  "tiktok_caption": "tastyteacups in Austrian Painter moment.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "tastyteacups live, Austrian Painter moment\n\nFull stream by tastyteacups: https://www.twitch.tv/videos/2965580332?t=0h17m19s\nGo support tastyteacups, all credit to them.\n\n#tastyteacups #shorts #kaicenat #ishowspeed #edit",
+  "key": "2965580332@34",
+  "permission": "auto-added: trending on Twitch (clipping policy not checked)"
+ }
+]

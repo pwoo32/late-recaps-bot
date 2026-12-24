@@ -1,27 +1,27 @@
 {
  "source_weight": {
-  "jynxzi": 2.83,
+  "jynxzi": 2.8,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.7,
+  "ishowspeed": 0.65,
   "stableronaldo": 0.31,
-  "caseoh": 2.38,
+  "caseoh": 2.33,
   "xqc": 0.31,
-  "lacy": 1.55,
-  "theburntpeanut": 0.77
+  "lacy": 1.5,
+  "theburntpeanut": 0.76
  },
  "slot_weight": {
   "2": 0.67,
   "21": 2.42,
   "8": 0.63,
-  "4": 0.73,
-  "22": 2.38,
-  "17": 2.58,
-  "6": 1.22,
+  "4": 0.71,
+  "22": 2.53,
+  "17": 2.55,
+  "6": 1.18,
   "1": 0.31,
-  "5": 0.52,
-  "13": 1.85,
-  "20": 0.8,
-  "23": 0.84
+  "5": 0.51,
+  "13": 1.76,
+  "20": 0.78,
+  "23": 0.8
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -266,7 +266,10 @@
   "2965135124@29",
   "SillyPolishedBurritoBleedPurple-P9gRQ1n-53KbOFqt@0",
   "2966306617@769",
-  "2966444449@239"
+  "2966444449@239",
+  "2966152181@55",
+  "2965389770@169",
+  "2965580332@34"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -5163,6 +5166,81 @@
     "script": 0.35,
     "audience": 0.5
    }
+  },
+  "2966152181@55": {
+   "title": "Lacy Defends His Lamborghini Temerario \ud83d\ude2d\ud83d\ude97",
+   "source": "lacy",
+   "post_utc": "2026-12-25 00:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.38,
+    "live": 0.1,
+    "script": 0.35,
+    "audience": 0.5
+   },
+   "video_id": "yPc7_jh73AU",
+   "words": [
+    "arguing",
+    "defends",
+    "lamborghini",
+    "roasted",
+    "temerario",
+    "wrong"
+   ]
+  },
+  "2965389770@169": {
+   "title": "Peanut Warns Chat After A Close Call \ud83d\ude2d",
+   "source": "theburntpeanut",
+   "post_utc": "2026-12-25 05:00",
+   "recipe": {
+    "length": 25,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "length"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.37,
+    "live": 0.1,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "2965580332@34": {
+   "title": "Tastyteacups Spots An Unfortunate Painting \ud83d\ude2d",
+   "source": "twitch_tastyteacups",
+   "post_utc": "2026-12-25 08:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.08,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "punch"
+   },
+   "council": {
+    "trend": 0.15,
+    "study": 0.25,
+    "analytics": 0.6,
+    "live": 0.16,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -5355,8 +5433,8 @@
  "own_results": [
   {
    "title": "xQc Proposes A Tracer 1v1 For Twitch CEO Crown \ud83d\ude2d",
-   "views": 4,
-   "lift": 0.5
+   "views": 3,
+   "lift": 0.38
   },
   {
    "title": "Jynxzi Cuts Off Stream Schedule After Getting Jumpscared \ud83d\ude2d",
