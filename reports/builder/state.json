@@ -5171,8 +5171,8 @@
   "@TheDiaryOfACEO": "UCGq-a57w-aPwyi3pW7XLiHw"
  },
  "review": {
-  "at": "2026-12-24 17:48",
-  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-12-24_1748/report.md",
+  "at": "2026-12-24 20:21",
+  "report": "/home/runner/work/late-recaps-bot/late-recaps-bot/reports/review_2026-12-24_2021/report.md",
   "lessons": {
    "titles": [
     "Creator name first, then a bet or question in plain verbs, and never the result. Add a named guest or celebrity when one exists.",
@@ -5197,17 +5197,17 @@
    ]
   },
   "typical_views": 4.2,
-  "feed_tested": "5 of 7",
+  "feed_tested": "5 of 6",
   "make_more": [
-   "CaseOh (creator): 7 clips, 5 got a real feed test, typically 14 views, 2.2x our typical clip, 41% stayed past the swipe",
+   "CaseOh (creator): 7 clips, 5 got a real feed test, typically 14 views, 2.1x our typical clip, 40% stayed past the swipe",
    "morning (6am-noon ET) (post time): 8 clips, 4 got a real feed test, typically 10 views, 1.7x our typical clip, 40% stayed past the swipe",
    "Jynxzi (creator): 23 clips, 12 got a real feed test, typically 8 views, 1.6x our typical clip, 48% stayed past the swipe",
    "Twitch clip (found by): 25 clips, 11 got a real feed test, typically 7 views, 1.5x our typical clip, 42% stayed past the swipe",
-   "quote title (Creator: \"line\") (title): 6 clips, 3 got a real feed test, typically 7 views, 1.4x our typical clip, 33% stayed past the swipe",
    "chat spike (found by): 19 clips, 10 got a real feed test, typically 7 views, 1.4x our typical clip, 42% stayed past the swipe",
+   "quote title (Creator: \"line\") (title): 6 clips, 3 got a real feed test, typically 7 views, 1.4x our typical clip, 33% stayed past the swipe",
    "says what happens (hook): 46 clips, 19 got a real feed test, typically 6 views, 1.4x our typical clip, 50% stayed past the swipe",
-   "31-45s (length): 27 clips, 11 got a real feed test, typically 6 views, 1.4x our typical clip, 48% stayed past the swipe",
-   "under 20s (length): 7 clips, 4 got a real feed test, typically 7 views, 1.3x our typical clip, 44% stayed past the swipe",
+   "31-45s (length): 27 clips, 11 got a real feed test, typically 6 views, 1.4x our typical clip, 47% stayed past the swipe",
+   "under 20s (length): 7 clips, 4 got a real feed test, typically 7 views, 1.3x our typical clip, 42% stayed past the swipe",
    "over 45s (length): 12 clips, typically 237 views, 3.7x our typical TikTok clip (on TikTok)",
    "Kai Cenat (creator): 5 clips, typically 225 views, 2.7x our typical TikTok clip (on TikTok)",
    "question (hook): 14 clips, typically 134 views, 2.4x our typical TikTok clip (on TikTok)",
@@ -5223,7 +5223,7 @@
    "generic tease (WAIT FOR IT...) (hook): 7 clips, 2 got a real feed test, typically 2 views, 0.6x our typical clip, 32% stayed past the swipe",
    "over 45s (length): 23 clips, 5 got a real feed test, typically 2 views, 0.7x our typical clip, 66% stayed past the swipe",
    "xQc (creator): 3 clips, 1 got a real feed test, typically 1 views, 0.7x our typical clip, 36% stayed past the swipe",
-   "viewer timestamp comments (found by): 37 clips, 7 got a real feed test, typically 2 views, 0.7x our typical clip, 57% stayed past the swipe",
+   "viewer timestamp comments (found by): 37 clips, 7 got a real feed test, typically 2 views, 0.7x our typical clip, 56% stayed past the swipe",
    "stake or challenge (hook): 9 clips, 2 got a real feed test, typically 2 views, 0.7x our typical clip, 41% stayed past the swipe",
    "question (hook): 21 clips, 5 got a real feed test, typically 3 views, 0.7x our typical clip, 48% stayed past the swipe",
    "Stable Ronaldo (creator): 4 clips, 1 got a real feed test, typically 2 views, 0.8x our typical clip, 42% stayed past the swipe",
@@ -5254,10 +5254,10 @@
   "hour_score": {
    "23": 0.87,
    "17": 1.62,
-   "20": 0.87,
+   "20": 0.88,
    "5": 0.92,
    "6": 1.73,
-   "13": 1.86,
+   "13": 1.85,
    "4": 0.72,
    "22": 1.28,
    "8": 0.9,
@@ -5323,17 +5323,17 @@
     "verdict": null
    },
    {
-    "title": "Jynxzi Cuts Off Stream Schedule After Getting Jumpscared \ud83d\ude2d",
-    "views": 12,
-    "avg_viewed": 86.58,
+    "title": "Speed Kicks Off His Hong Kong Christmas Stream \ud83d\ude2d",
+    "views": 13,
+    "avg_viewed": 60.41,
     "stayed": 0.5,
     "verdict": null
    },
    {
-    "title": "Speed Kicks Off His Hong Kong Christmas Stream \ud83d\ude2d",
+    "title": "Jynxzi Cuts Off Stream Schedule After Getting Jumpscared \ud83d\ude2d",
     "views": 12,
-    "avg_viewed": 60.41,
-    "stayed": 0.5,
+    "avg_viewed": 65.02,
+    "stayed": 0.4166666666666667,
     "verdict": null
    },
    {
@@ -5346,8 +5346,8 @@
    {
     "title": "Jynxzi Pushes Through Promised Consort Radahn \ud83d\ude2d",
     "views": 10,
-    "avg_viewed": 25.370000000000005,
-    "stayed": 0.42857142857142855,
+    "avg_viewed": 44.31,
+    "stayed": 0.4,
     "verdict": null
    }
   ]
@@ -5509,7 +5509,7 @@
   "mode": "inbox",
   "stalled": {
    "since": "2026-11-14",
-   "checked": "2026-12-24 17:48",
+   "checked": "2026-12-24 20:21",
    "views": [
     1,
     0,
