@@ -1,27 +1,28 @@
 {
  "source_weight": {
-  "jynxzi": 2.8,
+  "jynxzi": 2.71,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.65,
+  "ishowspeed": 0.54,
   "stableronaldo": 0.31,
-  "caseoh": 2.33,
-  "xqc": 0.31,
-  "lacy": 1.5,
+  "caseoh": 2.3,
+  "xqc": 0.36,
+  "lacy": 1.48,
   "theburntpeanut": 0.76
  },
  "slot_weight": {
   "2": 0.67,
   "21": 2.42,
   "8": 0.63,
-  "4": 0.71,
-  "22": 2.53,
-  "17": 2.55,
-  "6": 1.18,
+  "4": 0.7,
+  "22": 2.62,
+  "17": 2.53,
+  "6": 1.16,
   "1": 0.31,
   "5": 0.51,
-  "13": 1.76,
-  "20": 0.78,
-  "23": 0.8
+  "13": 1.71,
+  "20": 0.82,
+  "23": 0.78,
+  "0": 1.8
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -269,7 +270,10 @@
   "2966444449@239",
   "2966152181@55",
   "2965389770@169",
-  "2965580332@34"
+  "2965580332@34",
+  "clip_01MAPJV5NN8FV5A9AFWWJNFQ4W@0",
+  "rSVE3g4KpHc@140",
+  "2967923651@260"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -5241,6 +5245,90 @@
     "script": 0.35,
     "audience": 0.5
    }
+  },
+  "clip_01MAPJV5NN8FV5A9AFWWJNFQ4W@0": {
+   "title": "xQc Can't Believe What Just Happened \ud83d\ude31",
+   "source": "xqc",
+   "post_utc": "2026-12-26 00:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.51,
+    "live": 0.13,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "rSVE3g4KpHc@140": {
+   "title": "Jynxzi Explains His Goal To Become Grandmaster \ud83d\ude2d\u265f\ufe0f",
+   "source": "jynxzi",
+   "post_utc": "2026-12-26 05:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "slow",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "beat"
+   },
+   "council": {
+    "trend": 0.0,
+    "study": 0.25,
+    "analytics": 0.86,
+    "live": 0.55,
+    "script": 1.0,
+    "audience": 0.5
+   },
+   "video_id": "Z8u-UWHahEo",
+   "words": [
+    "become",
+    "chess",
+    "christmas",
+    "explains",
+    "goal",
+    "grandmaster",
+    "guesses",
+    "happen",
+    "lmaoooo",
+    "making",
+    "merry",
+    "reaches",
+    "reviewing",
+    "thinks",
+    "wont"
+   ]
+  },
+  "2967923651@260": {
+   "title": "xQc Reacts To The Degloved Video \ud83d\ude2d\ud83d\udc80",
+   "source": "xqc",
+   "post_utc": "2026-12-25 20:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 2,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "caption_words"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.42,
+    "live": 0.17,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -5432,9 +5520,14 @@
  },
  "own_results": [
   {
+   "title": "Jynxzi Pleads For Drones On Match Point \ud83d\ude2d",
+   "views": 2,
+   "lift": 0.25
+  },
+  {
    "title": "xQc Proposes A Tracer 1v1 For Twitch CEO Crown \ud83d\ude2d",
-   "views": 3,
-   "lift": 0.38
+   "views": 7,
+   "lift": 0.88
   },
   {
    "title": "Jynxzi Cuts Off Stream Schedule After Getting Jumpscared \ud83d\ude2d",
@@ -5448,13 +5541,13 @@
   },
   {
    "title": "CaseOh Starts Horror Demo Dashie Recommended \ud83d\ude2d\ud83c\udfae",
-   "views": 23,
-   "lift": 2.88
+   "views": 24,
+   "lift": 3.0
   },
   {
    "title": "Speed Kicks Off His Hong Kong Christmas Stream \ud83d\ude2d",
-   "views": 12,
-   "lift": 1.5
+   "views": 14,
+   "lift": 1.75
   },
   {
    "title": "CaseOh Spots Real Photo Mid Game \ud83d\ude2d",
@@ -5575,11 +5668,6 @@
    "title": "Speed Crashes GTA 6 Before Saving \ud83d\ude2d",
    "views": 2,
    "lift": 0.25
-  },
-  {
-   "title": "Jynxzi Raids AngryGingers After Ending His GTA 6 Stream \ud83d\ude2d",
-   "views": 102,
-   "lift": 12.75
   }
  ],
  "tiktok": {
@@ -5597,68 +5685,6 @@
   }
  },
  "chat_spikes": {
-  "UuJUZhyPiu8": [
-   {
-    "t": 5834,
-    "ratio": 5.0,
-    "msgs": 49,
-    "sample": [
-     "LMAO",
-     "mate bro",
-     "LMAOOOOOOO",
-     "WTF",
-     "mate broooooo"
-    ]
-   },
-   {
-    "t": 2704,
-    "ratio": 4.4,
-    "msgs": 42,
-    "sample": [
-     "What\u2019s the dc ",
-     "w",
-     "w",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 694,
-    "ratio": 4.2,
-    "msgs": 25,
-    "sample": [
-     "Ww",
-     "Www",
-     "Ww",
-     "BRO YOUSHOULDVE DONE BARATIE",
-     "W"
-    ]
-   },
-   {
-    "t": 2924,
-    "ratio": 3.8,
-    "msgs": 44,
-    "sample": [
-     "W",
-     "W",
-     "W",
-     "W",
-     "Www"
-    ]
-   },
-   {
-    "t": 6119,
-    "ratio": 3.2,
-    "msgs": 69,
-    "sample": [
-     "LMAOOOOOO",
-     "ww",
-     "ww",
-     "ww",
-     "ww"
-    ]
-   }
-  ],
   "TsONJysVFQI": [],
   "VUajzF1PgI8": [],
   "1pZ37rwHKuA": [],
@@ -6622,7 +6648,69 @@
   "JqbnfqRQXSI": [],
   "VnK2QEnDGjw": [],
   "vNQD-M6joOc": [],
-  "RkYh0U5r1zM": []
+  "RkYh0U5r1zM": [],
+  "rSVE3g4KpHc": [
+   {
+    "t": 4214,
+    "ratio": 7.6,
+    "msgs": 63,
+    "sample": [
+     "WONT HAPPEN WTF",
+     "bro is NEVER making to gm",
+     "LMAOOOO",
+     "keep dreaming yo",
+     "LMAO FR"
+    ]
+   },
+   {
+    "t": 9684,
+    "ratio": 6.2,
+    "msgs": 104,
+    "sample": [
+     "bro what ",
+     "wtf?????",
+     "wtf no",
+     "Nooooooo what are you doing ",
+     "no way"
+    ]
+   },
+   {
+    "t": 5999,
+    "ratio": 5.4,
+    "msgs": 144,
+    "sample": [
+     "?????",
+     "?????",
+     "Bro",
+     "BRO",
+     "BRO"
+    ]
+   },
+   {
+    "t": 4459,
+    "ratio": 4.9,
+    "msgs": 38,
+    "sample": [
+     "w gifter",
+     "?????",
+     "w",
+     "w",
+     "yoo"
+    ]
+   },
+   {
+    "t": 5369,
+    "ratio": 3.2,
+    "msgs": 82,
+    "sample": [
+     "????????",
+     "pawn 34 takew????",
+     "What",
+     "??????",
+     " TAKE????"
+    ]
+   }
+  ]
  },
  "edit": {
   "stats": {

@@ -1,0 +1,253 @@
+[
+ {
+  "id": 1,
+  "source": "xqc",
+  "creator": "xQc",
+  "platform": "kick_clip",
+  "video_id": "clip_01MAPJV5NN8FV5A9AFWWJNFQ4W",
+  "video_title": "jnpdsrxa",
+  "url": "https://kick.com/xqc/clips/clip_01MAPJV5NN8FV5A9AFWWJNFQ4W",
+  "moment": "0:00",
+  "start": 0,
+  "end": 35,
+  "rank": 15.73,
+  "signal": "Twitch clip, 3,589 views (683/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "jnpdsrxa"
+  ],
+  "stream_age_h": 5.3,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.51,
+   "live": 0.13,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "xQc clips pull 1,039 views/hour this week, up 2078% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with xQc"
+   },
+   "analytics": {
+    "score": 0.51,
+    "why": "xQc clips spread 0.8x our typical clip; no clear premise, may be visual-only; stream is 5h old (fresh)"
+   },
+   "live": {
+    "score": 0.13,
+    "why": "Twitch clip at 683/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"xQc Is Left Speechless 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-25T17:48:18Z",
+  "council_why": "xQc's clips are performing exceptionally well, with a significant increase in views and engagement, and the clip has a clear visual premise that could attract a wide audience.",
+  "post_utc": "2026-12-26 00:00",
+  "post_local": "Fri 07:00 PM ET",
+  "title": "xQc jnpdsrxa 🤯",
+  "hook": "JNPDSRXA",
+  "context": "xQc live, jnpdsrxa",
+  "take": "xQc had no idea what was about to happen.",
+  "summary": "xQc live: jnpdsrxa",
+  "tiktok_caption": "xQc in jnpdsrxa.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "xQc live, jnpdsrxa\n\nFull stream by xQc: https://kick.com/xqc/clips/clip_01MAPJV5NN8FV5A9AFWWJNFQ4W\nGo support xQc, all credit to them.\n\n#xqc #shorts #kaicenat #ishowspeed #edit",
+  "key": "clip_01MAPJV5NN8FV5A9AFWWJNFQ4W@0",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 2,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "rSVE3g4KpHc",
+  "video_title": "MERRY CHRISTMAS EVE",
+  "url": "https://www.youtube.com/watch?v=rSVE3g4KpHc&t=4214s",
+  "moment": "1:10:14",
+  "start": 4208,
+  "end": 4238,
+  "rank": 22.21,
+  "signal": "chat went 7.6x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "WONT HAPPEN WTF",
+   "bro is NEVER making to gm",
+   "LMAOOOO"
+  ],
+  "stream_age_h": 16.2,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "beat"
+  },
+  "council": {
+   "trend": 0.0,
+   "study": 0.25,
+   "analytics": 0.86,
+   "live": 0.55,
+   "script": 1.0,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.0,
+    "why": "Jynxzi clips pull 2,181 views/hour this week, down 92% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.86,
+    "why": "Jynxzi clips spread 1.6x our typical clip; chat spike moments do 1.4x; has a spoken premise (bet/question/challenge); stream is 16h old"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 7.6x"
+   },
+   "script": {
+    "score": 1.0,
+    "why": "draft title: \"Jynxzi: \"Are They Are They Punking Us?\" 🔥\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-25T17:48:18Z",
+  "council_why": "Jynxzi's clip has a strong reaction from the stream viewers, with a clear spoken premise that could resonate with the audience, and the clip's spread is above average.",
+  "post_utc": "2026-12-26 05:00",
+  "post_local": "Sat 12:00 AM ET",
+  "title": "Jynxzi WONT HAPPEN WTF 🤯",
+  "hook": "WONT HAPPEN WTF",
+  "context": "Jynxzi live, MERRY CHRISTMAS EVE",
+  "take": "Keep your eyes on Jynxzi right here.",
+  "summary": "Jynxzi live: MERRY CHRISTMAS EVE",
+  "tiktok_caption": "Jynxzi in MERRY CHRISTMAS EVE.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Jynxzi live, MERRY CHRISTMAS EVE\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=rSVE3g4KpHc&t=4214s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #shorts #kaicenat #ishowspeed #edit",
+  "key": "rSVE3g4KpHc@140",
+  "permission": "fan clipping tolerated; check for a Whop campaign"
+ },
+ {
+  "id": 3,
+  "source": "xqc",
+  "creator": "xQc",
+  "platform": "twitch",
+  "video_id": "2967923651",
+  "video_title": "DEGLOVED",
+  "url": "https://www.twitch.tv/videos/2967923651?t=2h10m21s",
+  "moment": "2:10:21",
+  "start": 7815,
+  "end": 7845,
+  "rank": 26.63,
+  "signal": "Twitch clip, 29,030 views (1,493/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "DEGLOVED"
+  ],
+  "stream_age_h": 19.4,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.42,
+   "live": 0.17,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "xQc clips pull 1,039 views/hour this week, up 2078% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with xQc"
+   },
+   "analytics": {
+    "score": 0.42,
+    "why": "xQc clips spread 0.8x our typical clip; no clear premise, may be visual-only; stream is 19h old"
+   },
+   "live": {
+    "score": 0.17,
+    "why": "Twitch clip at 1,493/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"xQc At Degloved ❤️\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-25T17:48:18Z",
+  "council_why": "xQc's clip from a fresh stream has a high potential for breakout performance, with a significant increase in views and engagement, and the clip's spread is above average.",
+  "post_utc": "2026-12-25 20:00",
+  "post_local": "Fri 03:00 PM ET",
+  "title": "xQc DEGLOVED 🤯",
+  "hook": "DEGLOVED",
+  "context": "xQc live, DEGLOVED",
+  "take": "xQc had no idea what was about to happen.",
+  "summary": "xQc live: DEGLOVED",
+  "tiktok_caption": "xQc in DEGLOVED.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "xQc live, DEGLOVED\n\nFull stream by xQc: https://www.twitch.tv/videos/2967923651?t=2h10m21s\nGo support xQc, all credit to them.\n\n#xqc #shorts #kaicenat #ishowspeed #edit",
+  "key": "2967923651@260",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ }
+]
