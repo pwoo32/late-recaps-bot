@@ -8081,3 +8081,98 @@ Title/description: /home/runner/work/late-recaps-bot/late-recaps-bot/reports/bui
   TikTok test draft: the account has had no reach since 2026-11-14; this clip passed every gate, and the next review checks whether TikTok shows it to anyone.
   TikTok: [2] draft in your TikTok inbox. Post it at Fri 03:00 PM ET with this caption:
     Jynxzi really thinks he is going to reach Grandmaster in chess soon #jynxzi #livestream #jynxziclips #streamerclips #funny
+[streamer] searching: streamer clips
+[streamer] searching: kai cenat
+[streamer] searching: ishowspeed
+[streamer] searching: twitch clips
+Fetching stats for 189 videos
+Fetching subscriber counts for 90 channels
+Done. Report: /home/runner/work/late-recaps-bot/late-recaps-bot/reports/2026-12-26_1655/report.md
+searching: streamer clips
+searching: kai cenat
+searching: ishowspeed
+searching: twitch clips
+60 candidate channels
+Done. Report: /home/runner/work/late-recaps-bot/late-recaps-bot/reports/channels_streamer_2026-12-26_1655/report.md
+[0;93m2026-12-26 17:06:33.364705054 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Done. Report: /home/runner/work/late-recaps-bot/late-recaps-bot/reports/builder/track_2026-12-26_1655.md  (quota used: 2)
+Looking for streamers going viral right now on Twitch and Kick...
+  trending: 75 Twitch streamers with clips in the last 24h
+  trending: 0 of 6 Kick watchlist channels with clips in the last 24h
+  trending: missed636 (twitch) best clip 2,076 views/h, 0 channels already clipping them
+[ishowspeed] reading recent streams/videos
+  reading the room on "irl stream in South Korea 🇰🇷 (Korean Subtitles)" (chat replay, most replayed)
+[jynxzi] reading recent streams/videos
+  reading the room on "MERRY CHRISTMAS" (chat replay, most replayed)
+  reading the room on "MERRY CHRISTMAS EVE" (chat replay, most replayed)
+    5 chat spikes
+  19 Twitch clips from jynxzi
+[adin_ross] reading recent streams/videos
+  40 Kick clips from adinross
+[n3on] reading recent streams/videos
+  36 Kick clips from n3on
+[caseoh] reading recent streams/videos
+  19 Twitch clips from caseoh_
+[xqc] reading recent streams/videos
+  18 Twitch clips from xqc
+  39 Kick clips from xqc
+[lacy] reading recent streams/videos
+  20 Twitch clips from lacy
+[plaqueboymax] reading recent streams/videos
+  20 Twitch clips from plaqueboymax
+[theburntpeanut] reading recent streams/videos
+  20 Twitch clips from theburntpeanut
+[stableronaldo] reading recent streams/videos
+  20 Twitch clips from stableronaldo
+[twitch_tastyteacups] reading recent streams/videos
+  8 Twitch clips from tastyteacups
+[twitch_missed636] reading recent streams/videos
+  13 Twitch clips from missed636
+Hot topic GTA 6: 1 of 123 trending clips, 1% of views (not boosted)
+Clip council: 16 candidates, every agent votes...
+  picked Speed at 55:34 (council 0.73): IShowSpeed at 55:34 of 'irl stream in South Korea 🇰🇷 (Korean Subtitles)' has a strong council score, high trend research
+  picked Speed at 35:24 (council 0.64): IShowSpeed at 35:24 of 'irl stream in Singapore 🇸🇬' features a unique and unexpected encounter, which could attract a lo
+  picked Peanut at 4:07:02 (council 0.32): TheBurntPeanut at 4:07:02 of 'Goose Cardiac Arrest' has a high trend researcher score and a clear spoken premise, indica
+Writing scripts...
+  [1] IShowSpeed at 55:34: writing from captions (142 words)
+  [2] IShowSpeed at 35:24: writing from captions (41 words)
+  [3] TheBurntPeanut at 4:07:02: writing from comments
+Gemini models: gemini-flash-latest, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash
+  Gemini gemini-flash-latest: ReadTimeout
+  Gemini gemini-3.8-flash: HTTP 503
+  Gemini gemini-3.8-flash: HTTP 503
+  Gemini gemini-3.7-flash: HTTP 503
+  Gemini gemini-3.7-flash: HTTP 503
+Gemini answered with gemini-3.6-flash.
+Scripts written by gemini.
+  [3] model script uses a word moderation flags ("Arrest"); using the free writer
+Done. Queue: /home/runner/work/late-recaps-bot/late-recaps-bot/reports/builder/daily_2026-12-26_1655/queue.md  (quota used: 47)
+[1] Speed Meets Stella From Hearts2Hearts In Korea 😭
+Downloading 55:28-55:58 of https://www.youtube.com/watch?v=A9_aOWaeCt8
+Transcribing with whisper small.en (first run downloads the model)...
+Re-writing the script from what's actually said in the clip...
+  [1] IShowSpeed at 55:34: writing from transcript (47 words)
+  Gemini gemini-flash-latest: HTTP 503
+Gemini answered with gemini-flash-latest.
+Scripts written by gemini.
+Cut 2.2s of dead air (2 jump cuts).
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files:  80%|████████  | 8/10 [00:06<00:01,  1.19it/s]Fetching 10 files:  90%|█████████ | 9/10 [00:09<00:01,  1.09s/it]Fetching 10 files: 100%|██████████| 10/10 [00:11<00:00,  1.33s/it]Fetching 10 files: 100%|██████████| 10/10 [00:11<00:00,  1.16s/it]
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+  0%|          | 0/1000 [00:00<?, ?it/s]  0%|          | 2/1000 [00:00<01:18, 12.70it/s]  0%|          | 4/1000 [00:00<01:13, 13.47it/s]  1%|          | 6/1000 [00:00<01:11, 13.88it/s]  1%|          | 8/1000 [00:00<01:10, 14.02it/s]  1%|          | 10/1000 [00:00<01:10, 14.08it/s]  1%|          | 12/1000 [00:00<01:09, 14.13it/s]  1%|▏         | 14/1000 [00:01<01:09, 14.13it/s]  2%|▏         | 16/1000 [00:01<01:09, 14.09it/s]  2%|▏         | 18/1000 [00:01<01:09, 14.08it/s]  2%|▏         | 20/1000 [00:01<01:09, 14.07it/s]  2%|▏         | 22/1000 [00:01<01:09, 14.05it/s]  2%|▏         | 24/1000 [00:01<01:09, 14.05it/s]  3%|▎         | 26/1000 [00:01<01:09, 14.08it/s]  3%|▎         | 28/1000 [00:01<01:09, 14.04it/s]  3%|▎         | 30/1000 [00:02<01:09, 13.98it/s]  3%|▎         | 32/1000 [00:02<01:08, 14.05it/s]  3%|▎         | 34/1000 [00:02<01:08, 14.02it/s]  4%|▎         | 36/1000 [00:02<01:09, 13.94it/s]  4%|▍         | 38/1000 [00:02<01:10, 13.70it/s]  4%|▍         | 40/1000 [00:02<01:09, 13.73it/s]  4%|▍         | 42/1000 [00:03<01:09, 13.87it/s]  4%|▍         | 44/1000 [00:03<01:08, 13.97it/s]  5%|▍         | 46/1000 [00:03<01:07, 14.07it/s]  5%|▍         | 48/1000 [00:03<01:07, 14.07it/s]  5%|▌         | 50/1000 [00:03<01:07, 14.10it/s]  5%|▌         | 52/1000 [00:03<01:07, 14.14it/s]  5%|▌         | 54/1000 [00:03<01:06, 14.16it/s]  6%|▌         | 56/1000 [00:03<01:06, 14.12it/s]  6%|▌         | 58/1000 [00:04<01:06, 14.16it/s]  6%|▌         | 60/1000 [00:04<01:06, 14.17it/s]  6%|▌         | 62/1000 [00:04<01:06, 14.19it/s]  6%|▋         | 64/1000 [00:04<01:06, 14.17it/s]  7%|▋         | 66/1000 [00:04<01:05, 14.18it/s]  7%|▋         | 68/1000 [00:04<01:05, 14.16it/s]  7%|▋         | 70/1000 [00:04<01:05, 14.10it/s]  7%|▋         | 72/1000 [00:05<01:05, 14.09it/s]  7%|▋         | 74/1000 [00:05<01:05, 14.11it/s]  8%|▊         | 76/1000 [00:05<01:05, 14.12it/s]  8%|▊         | 78/1000 [00:05<01:04, 14.19it/s]  8%|▊         | 80/1000 [00:05<01:04, 14.17it/s]  8%|▊         | 82/1000 [00:05<01:04, 14.16it/s]  8%|▊         | 84/1000 [00:05<01:04, 14.12it/s]  9%|▊         | 86/1000 [00:06<01:04, 14.09it/s]  9%|▉         | 88/1000 [00:06<01:04, 14.10it/s]  9%|▉         | 90/1000 [00:06<01:04, 14.11it/s]  9%|▉         | 92/1000 [00:06<01:04, 14.13it/s]  9%|▉         | 94/1000 [00:06<01:04, 14.12it/s] 10%|▉         | 96/1000 [00:06<01:04, 14.11it/s] 10%|▉         | 98/1000 [00:06<01:04, 14.07it/s] 10%|█         | 100/1000 [00:07<01:03, 14.09it/s] 10%|█         | 102/1000 [00:07<01:03, 14.10it/s] 10%|█         | 104/1000 [00:07<01:03, 14.10it/s] 11%|█         | 106/1000 [00:07<01:03, 14.10it/s] 11%|█         | 108/1000 [00:07<01:03, 14.09it/s] 11%|█         | 110/1000 [00:07<01:03, 14.04it/s] 11%|█         | 112/1000 [00:07<01:03, 13.99it/s] 11%|█▏        | 114/1000 [00:08<01:03, 13.99it/s] 12%|█▏        | 116/1000 [00:08<01:02, 14.05it/s] 12%|█▏        | 118/1000 [00:08<01:02, 14.09it/s] 12%|█▏        | 120/1000 [00:08<01:02, 14.09it/s] 12%|█▏        | 122/1000 [00:08<01:02, 14.04it/s] 12%|█▏        | 124/1000 [00:08<01:02, 14.05it/s] 13%|█▎        | 126/1000 [00:08<01:02, 14.04it/s] 13%|█▎        | 128/1000 [00:09<01:02, 14.02it/s] 13%|█▎        | 130/1000 [00:09<01:02, 13.99it/s] 13%|█▎        | 132/1000 [00:09<01:01, 14.01it/s] 13%|█▎        | 134/1000 [00:09<01:01, 13.99it/s] 14%|█▎        | 136/1000 [00:09<01:01, 14.02it/s] 14%|█▍        | 138/1000 [00:09<01:01, 13.91it/s] 14%|█▍        | 140/1000 [00:09<01:01, 13.93it/s] 14%|█▍        | 142/1000 [00:10<01:01, 13.94it/s] 14%|█▍        | 143/1000 [00:10<01:01, 13.95it/s]
+S3 Token -> Mel Inference...
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:01<00:01,  1.29s/it]100%|██████████| 2/2 [00:02<00:00,  1.28s/it]100%|██████████| 2/2 [00:02<00:00,  1.28s/it]
+  0%|          | 0/1000 [00:00<?, ?it/s]  0%|          | 2/1000 [00:00<01:08, 14.64it/s]  0%|          | 4/1000 [00:00<01:08, 14.59it/s]  1%|          | 6/1000 [00:00<01:08, 14.45it/s]  1%|          | 8/1000 [00:00<01:08, 14.50it/s]  1%|          | 10/1000 [00:00<01:08, 14.45it/s]  1%|          | 12/1000 [00:00<01:08, 14.43it/s]  1%|▏         | 14/1000 [00:00<01:08, 14.37it/s]  2%|▏         | 16/1000 [00:01<01:08, 14.41it/s]  2%|▏         | 18/1000 [00:01<01:08, 14.40it/s]  2%|▏         | 20/1000 [00:01<01:08, 14.40it/s]  2%|▏         | 22/1000 [00:01<01:08, 14.27it/s]  2%|▏         | 24/1000 [00:01<01:10, 13.91it/s]  3%|▎         | 26/1000 [00:01<01:10, 13.90it/s]  3%|▎         | 28/1000 [00:01<01:10, 13.81it/s]  3%|▎         | 30/1000 [00:02<01:09, 13.98it/s]  3%|▎         | 32/1000 [00:02<01:08, 14.08it/s]  3%|▎         | 34/1000 [00:02<01:08, 14.13it/s]  4%|▎         | 36/1000 [00:02<01:08, 14.14it/s]  4%|▍         | 38/1000 [00:02<01:07, 14.22it/s]  4%|▍         | 40/1000 [00:02<01:07, 14.29it/s]  4%|▍         | 42/1000 [00:02<01:06, 14.34it/s]  4%|▍         | 44/1000 [00:03<01:06, 14.36it/s]  5%|▍         | 46/1000 [00:03<01:06, 14.33it/s]  5%|▍         | 48/1000 [00:03<01:06, 14.36it/s]  5%|▌         | 50/1000 [00:03<01:06, 14.33it/s]  5%|▌         | 52/1000 [00:03<01:06, 14.33it/s]  5%|▌         | 54/1000 [00:03<01:06, 14.29it/s]  6%|▌         | 56/1000 [00:03<01:06, 14.24it/s]  6%|▌         | 58/1000 [00:04<01:05, 14.28it/s]  6%|▌         | 60/1000 [00:04<01:05, 14.28it/s]  6%|▌         | 62/1000 [00:04<01:05, 14.28it/s]  6%|▋         | 64/1000 [00:04<01:05, 14.28it/s]  7%|▋         | 66/1000 [00:04<01:05, 14.29it/s]  7%|▋         | 68/1000 [00:04<01:06, 14.08it/s]  7%|▋         | 70/1000 [00:04<01:05, 14.10it/s]  7%|▋         | 72/1000 [00:05<01:05, 14.13it/s]  7%|▋         | 72/1000 [00:05<01:06, 14.04it/s]
+S3 Token -> Mel Inference...
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:01<00:01,  1.02s/it]100%|██████████| 2/2 [00:02<00:00,  1.02s/it]100%|██████████| 2/2 [00:02<00:00,  1.02s/it]
+Pause-and-explain at 19.6s for 3.5s: He just performed for a massive crowd to impress them.
+  0%|          | 0/1000 [00:00<?, ?it/s]  0%|          | 2/1000 [00:00<01:09, 14.43it/s]  0%|          | 4/1000 [00:00<01:09, 14.42it/s]  1%|          | 6/1000 [00:00<01:08, 14.41it/s]  1%|          | 8/1000 [00:00<01:08, 14.41it/s]  1%|          | 10/1000 [00:00<01:08, 14.39it/s]  1%|          | 12/1000 [00:00<01:08, 14.36it/s]  1%|▏         | 14/1000 [00:00<01:08, 14.36it/s]  2%|▏         | 16/1000 [00:01<01:08, 14.29it/s]  2%|▏         | 18/1000 [00:01<01:09, 14.21it/s]  2%|▏         | 20/1000 [00:01<01:09, 14.19it/s]  2%|▏         | 22/1000 [00:01<01:09, 14.08it/s]  2%|▏         | 24/1000 [00:01<01:09, 14.05it/s]  3%|▎         | 26/1000 [00:01<01:09, 13.99it/s]  3%|▎         | 28/1000 [00:01<01:10, 13.77it/s]  3%|▎         | 30/1000 [00:02<01:11, 13.61it/s]  3%|▎         | 32/1000 [00:02<01:11, 13.55it/s]  3%|▎         | 34/1000 [00:02<01:11, 13.57it/s]  4%|▎         | 36/1000 [00:02<01:09, 13.78it/s]  4%|▍         | 38/1000 [00:02<01:09, 13.76it/s]  4%|▍         | 40/1000 [00:02<01:09, 13.84it/s]  4%|▍         | 42/1000 [00:02<01:09, 13.87it/s]  4%|▍         | 44/1000 [00:03<01:08, 13.90it/s]  5%|▍         | 46/1000 [00:03<01:08, 13.97it/s]  5%|▍         | 48/1000 [00:03<01:07, 14.06it/s]  5%|▌         | 50/1000 [00:03<01:08, 13.96it/s]  5%|▌         | 52/1000 [00:03<01:08, 13.87it/s]  5%|▌         | 54/1000 [00:03<01:08, 13.90it/s]  6%|▌         | 56/1000 [00:04<01:08, 13.81it/s]  6%|▌         | 58/1000 [00:04<01:08, 13.68it/s]  6%|▌         | 60/1000 [00:04<01:08, 13.65it/s]  6%|▌         | 62/1000 [00:04<01:08, 13.70it/s]  6%|▋         | 64/1000 [00:04<01:07, 13.84it/s]  7%|▋         | 66/1000 [00:04<01:06, 13.96it/s]  7%|▋         | 68/1000 [00:04<01:06, 14.05it/s]  7%|▋         | 70/1000 [00:05<01:05, 14.11it/s]  7%|▋         | 72/1000 [00:05<01:06, 14.05it/s]  7%|▋         | 74/1000 [00:05<01:06, 14.03it/s]  8%|▊         | 76/1000 [00:05<01:05, 14.07it/s]  8%|▊         | 78/1000 [00:05<01:05, 14.15it/s]  8%|▊         | 80/1000 [00:05<01:04, 14.16it/s]  8%|▊         | 82/1000 [00:05<01:05, 14.08it/s]  8%|▊         | 84/1000 [00:06<01:05, 13.96it/s]  9%|▊         | 86/1000 [00:06<01:05, 13.85it/s]  9%|▉         | 88/1000 [00:06<01:06, 13.81it/s]  9%|▉         | 90/1000 [00:06<01:06, 13.75it/s]  9%|▉         | 92/1000 [00:06<01:06, 13.59it/s]  9%|▉         | 94/1000 [00:06<01:07, 13.49it/s] 10%|▉         | 96/1000 [00:06<01:08, 13.24it/s] 10%|▉         | 98/1000 [00:07<01:07, 13.42it/s] 10%|█         | 100/1000 [00:07<01:06, 13.44it/s] 10%|█         | 102/1000 [00:07<01:06, 13.54it/s] 10%|█         | 104/1000 [00:07<01:05, 13.58it/s] 11%|█         | 106/1000 [00:07<01:05, 13.60it/s] 11%|█         | 108/1000 [00:07<01:05, 13.63it/s] 11%|█         | 110/1000 [00:07<01:04, 13.72it/s] 11%|█         | 112/1000 [00:08<01:05, 13.51it/s] 11%|█▏        | 114/1000 [00:08<01:07, 13.07it/s] 12%|█▏        | 116/1000 [00:08<01:06, 13.38it/s] 12%|█▏        | 116/1000 [00:08<01:04, 13.71it/s]
+S3 Token -> Mel Inference...
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:01<00:01,  1.20s/it]100%|██████████| 2/2 [00:02<00:00,  1.20s/it]100%|██████████| 2/2 [00:02<00:00,  1.20s/it]
+Framing on the face at 53% across.
+Done. Video: /home/runner/work/late-recaps-bot/late-recaps-bot/reports/builder/daily_2026-12-26_1655/clips/01_A9_aOWaeCt8_111.mp4
+Title/description: /home/runner/work/late-recaps-bot/late-recaps-bot/reports/builder/daily_2026-12-26_1655/clips/01_A9_aOWaeCt8_111.txt
+  uploaded https://youtube.com/shorts/2vkVlyk4QBk (goes public Sat 07:00 PM ET)
+[2] not posted: today's 1 post(s) already went up; kept as a backup
+[3] not posted: today's 1 post(s) already went up; kept as a backup
+  TikTok on hold: the last 14 posts (since 2026-11-14) got under 10 views each, so TikTok isn't showing this account. A test draft went out in the last 72h; waiting on its views (README: TikTok reach).

@@ -1,0 +1,334 @@
+{
+ "study_run": "channels_streamer_2026-12-26_1655",
+ "median_seconds": 22,
+ "length": [
+  {
+   "bucket": "0-15s",
+   "videos": 152,
+   "channels": 7,
+   "median_views": 428640,
+   "median_lift": 0.9
+  },
+  {
+   "bucket": "15-30s",
+   "videos": 215,
+   "channels": 10,
+   "median_views": 532063,
+   "median_lift": 1.04
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 89,
+   "channels": 7,
+   "median_views": 487140,
+   "median_lift": 0.83
+  },
+  {
+   "bucket": "45-60s",
+   "videos": 38,
+   "channels": 3,
+   "median_views": 4968336,
+   "median_lift": 1.88
+  }
+ ],
+ "cadence_median": 1.0550000000000002,
+ "cadence_p75": 1.79,
+ "top_hours": [
+  [
+   9,
+   1.9578272582044967
+  ],
+  [
+   0,
+   1.9278330773517767
+  ],
+  [
+   14,
+   1.780696018361702
+  ],
+  [
+   22,
+   1.7323205335198726
+  ]
+ ],
+ "hashtags": [
+  [
+   "#ishowspeed",
+   253
+  ],
+  [
+   "#shorts",
+   246
+  ],
+  [
+   "#edit",
+   244
+  ],
+  [
+   "#kaicenat",
+   230
+  ],
+  [
+   "#rakai",
+   87
+  ],
+  [
+   "#funny",
+   53
+  ],
+  [
+   "#fyp",
+   52
+  ],
+  [
+   "#viral",
+   51
+  ],
+  [
+   "#memes",
+   51
+  ],
+  [
+   "#trending",
+   50
+  ],
+  [
+   "#clips",
+   50
+  ],
+  [
+   "#gelnox",
+   47
+  ]
+ ],
+ "hooks": [
+  [
+   "kai cenat &",
+   2
+  ],
+  [
+   "kai cenat found",
+   2
+  ]
+ ],
+ "title_chars": 47,
+ "title_cmp": {
+  "emoji": [
+   0.96,
+   0.93
+  ],
+  "question": [
+   0.02,
+   0.04
+  ],
+  "exclaim": [
+   0.4,
+   0.28
+  ],
+  "number": [
+   0.09,
+   0.12
+  ],
+  "quote": [
+   0.02,
+   0.02
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.0
+  ]
+ },
+ "sources": [
+  [
+   "ishowspeed",
+   140
+  ],
+  [
+   "kai cenat",
+   138
+  ],
+  [
+   "ishowspeed edit",
+   97
+  ],
+  [
+   "rakai",
+   52
+  ],
+  [
+   "avengers",
+   35
+  ],
+  [
+   "fanum",
+   19
+  ],
+  [
+   "duke",
+   18
+  ],
+  [
+   "tota",
+   16
+  ],
+  [
+   "gta 6",
+   15
+  ],
+  [
+   "duke dennis",
+   14
+  ],
+  [
+   "meme",
+   13
+  ],
+  [
+   "jamal",
+   11
+  ],
+  [
+   "spiderman",
+   10
+  ],
+  [
+   "agent",
+   9
+  ],
+  [
+   "ronaldo",
+   8
+  ]
+ ],
+ "winners": [
+  {
+   "title": "Speed Made Sure His Fan Got His Phone Back \u2764\ufe0f#ishowspeed #edit",
+   "views": 35888675,
+   "lift": 309.4,
+   "seconds": 30,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Kai Cenat\u2019s Cameraman Has WAY Too Much Aura \ud83d\ude2d\ud83d\udc80",
+   "views": 37949297,
+   "lift": 84.0,
+   "seconds": 10,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Bro Learned His Lesson VERY Well \ud83d\ude02#ishowspeed #edit",
+   "views": 8465484,
+   "lift": 73.0,
+   "seconds": 32,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Speed Lost His Shoes But His Fan Did Something Amazing \u2764\ufe0f#ishowspeed #edit",
+   "views": 7297866,
+   "lift": 62.9,
+   "seconds": 32,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Kai Cenat & John Cena Can't Believe They Got Fanum Taxed!\ud83c\udf54\ud83d\ude02",
+   "views": 12554616,
+   "lift": 60.8,
+   "seconds": 23,
+   "channel": "BKVC"
+  },
+  {
+   "title": "Kai Cenat CAUGHT Santa With the GIFTS! \ud83d\ude02\ud83c\udf85",
+   "views": 26437387,
+   "lift": 58.5,
+   "seconds": 17,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Kai Cenat Pulls A Clutch Move & Avoids Getting Fanum Taxed!\ud83d\ude02\ud83d\ude0e",
+   "views": 12085878,
+   "lift": 58.5,
+   "seconds": 25,
+   "channel": "BKVC"
+  },
+  {
+   "title": "Kai Cenat Didn't Expect This YOYO Trick \ud83d\ude33",
+   "views": 26102779,
+   "lift": 57.8,
+   "seconds": 9,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "IShowSpeed Tries To Prove He Is Bald!\ud83e\udd23\ud83d\ude02",
+   "views": 11472052,
+   "lift": 55.5,
+   "seconds": 18,
+   "channel": "BKVC"
+  },
+  {
+   "title": "Speed Tried to Meet the German President \ud83d\ude02#ishowspeed #edit",
+   "views": 6405583,
+   "lift": 55.2,
+   "seconds": 31,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Speed's Reaction Made This Girl's Day \ud83e\udd79#ishowspeed #edit",
+   "views": 6280536,
+   "lift": 54.1,
+   "seconds": 25,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Speed Proved He's Actually A Good Guy \u2764\ufe0f#ishowspeed #edit",
+   "views": 5779019,
+   "lift": 49.8,
+   "seconds": 30,
+   "channel": "speed zone 313"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "speed zone 313",
+   "age_months": 5.5,
+   "median_views": 116002,
+   "views_30d": 89865892,
+   "uploads_per_day": 1.91
+  },
+  {
+   "name": "GoalOrvion",
+   "age_months": 1.4,
+   "median_views": 77962,
+   "views_30d": 50517202,
+   "uploads_per_day": 1.61
+  },
+  {
+   "name": "JZBN",
+   "age_months": 4.3,
+   "median_views": 68142,
+   "views_30d": 42966010,
+   "uploads_per_day": 1.0
+  },
+  {
+   "name": "MikiRants",
+   "age_months": 1.0,
+   "median_views": 273247,
+   "views_30d": 32911441,
+   "uploads_per_day": 0.76
+  },
+  {
+   "name": "Storm Origin ",
+   "age_months": 3.3,
+   "median_views": 47987,
+   "views_30d": 27691883,
+   "uploads_per_day": 0.61
+  },
+  {
+   "name": "LGDRY-HQ",
+   "age_months": 5.9,
+   "median_views": 37687,
+   "views_30d": 23753236,
+   "uploads_per_day": 1.78
+  }
+ ],
+ "benchmark_median_views": 55913
+}

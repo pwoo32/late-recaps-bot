@@ -1,0 +1,255 @@
+[
+ {
+  "id": 1,
+  "source": "ishowspeed",
+  "creator": "IShowSpeed",
+  "platform": "youtube",
+  "video_id": "A9_aOWaeCt8",
+  "video_title": "irl stream in South Korea 🇰🇷 (Korean Subtitles)",
+  "url": "https://www.youtube.com/watch?v=A9_aOWaeCt8&t=3334s",
+  "moment": "55:34",
+  "start": 3328,
+  "end": 3358,
+  "rank": 24.9,
+  "signal": "6 timestamp comments, 68 likes",
+  "signals": [
+   "comments"
+  ],
+  "quotes": [
+   "CARMEN",
+   "Carmen and stela",
+   "H2H"
+  ],
+  "stream_age_h": 7.8,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 0.8,
+   "study": 1.0,
+   "analytics": 0.93,
+   "live": 0.41,
+   "script": 1.0,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.8,
+    "why": "Speed clips pull 1,710,139 views/hour this week, up 49% since the last scan"
+   },
+   "study": {
+    "score": 1.0,
+    "why": "7 of the top channels' breakout Shorts are Speed clips; Speed is in 237 of their recent titles"
+   },
+   "analytics": {
+    "score": 0.93,
+    "why": "Speed clips spread 1.0x our typical clip; viewer timestamp comments moments do 0.7x; has a spoken premise (bet/question/challenge); news people search for (guest South Korea), like our only 50+ view Short; stream is 8h old (fresh)"
+   },
+   "live": {
+    "score": 0.41,
+    "why": "6 timestamp comments, 68 likes"
+   },
+   "script": {
+    "score": 1.0,
+    "why": "draft title: \"Speed Asks Carmen \"Wait, What IS IT Called?\" 🔥\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-26T16:55:59Z",
+  "council_why": "IShowSpeed at 55:34 of 'irl stream in South Korea 🇰🇷 (Korean Subtitles)' has a strong council score, high trend researcher score, and a clear spoken premise, making it highly likely to perform well.",
+  "post_utc": "2026-12-27 00:00",
+  "post_local": "Sat 07:00 PM ET",
+  "title": "Speed CARMEN 🤯",
+  "hook": "CARMEN",
+  "context": "IShowSpeed live, irl stream in South Korea 🇰🇷 (Korean Subtitles)",
+  "take": "This is why chat can't stop clipping Speed.",
+  "summary": "IShowSpeed live: irl stream in South Korea 🇰🇷 (Korean Subtitles)",
+  "tiktok_caption": "Speed in irl stream in South Korea 🇰🇷 (Korean Subtitles).",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "IShowSpeed live, irl stream in South Korea 🇰🇷 (Korean Subtitles)\n\nFull stream by IShowSpeed: https://www.youtube.com/watch?v=A9_aOWaeCt8&t=3334s\nGo support IShowSpeed, all credit to them.\n\n#ishowspeed #speed #shorts #edit #kaicenat",
+  "key": "A9_aOWaeCt8@111",
+  "permission": "fan clipping is widespread and tolerated; no official paid program found (Oct 2026)"
+ },
+ {
+  "id": 2,
+  "source": "ishowspeed",
+  "creator": "IShowSpeed",
+  "platform": "youtube",
+  "video_id": "VnK2QEnDGjw",
+  "video_title": "irl stream in Singapore 🇸🇬",
+  "url": "https://www.youtube.com/watch?v=VnK2QEnDGjw&t=2124s",
+  "moment": "35:24",
+  "start": 2118,
+  "end": 2148,
+  "rank": 22.47,
+  "signal": "12 timestamp comments, 273 likes",
+  "signals": [
+   "comments"
+  ],
+  "quotes": [
+   "speed randomly met the future king of Bhutan 🇧🇹",
+   "speed casually met the Prince Of Bhutan🇧🇹",
+   "Bhutan future king 🇧🇹"
+  ],
+  "stream_age_h": 76.6,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.35,
+   "layout": "face34",
+   "test": "gap"
+  },
+  "council": {
+   "trend": 0.8,
+   "study": 1.0,
+   "analytics": 0.48,
+   "live": 0.45,
+   "script": 0.9,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.8,
+    "why": "Speed clips pull 1,710,139 views/hour this week, up 49% since the last scan"
+   },
+   "study": {
+    "score": 1.0,
+    "why": "7 of the top channels' breakout Shorts are Speed clips; Speed is in 237 of their recent titles"
+   },
+   "analytics": {
+    "score": 0.48,
+    "why": "Speed clips spread 1.0x our typical clip; viewer timestamp comments moments do 0.7x; has a spoken premise (bet/question/challenge); stream is 77h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.45,
+    "why": "12 timestamp comments, 273 likes"
+   },
+   "script": {
+    "score": 0.9,
+    "why": "draft title: \"Speed Asks Trip \">> How Is It So Many Kids?\" 😱\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-26T16:55:59Z",
+  "council_why": "IShowSpeed at 35:24 of 'irl stream in Singapore 🇸🇬' features a unique and unexpected encounter, which could attract a lot of views due to its novelty and the stream's freshness.",
+  "post_utc": "2026-12-26 17:00",
+  "post_local": "Sat 12:00 PM ET",
+  "title": "Speed speed randomly met the future king of B 🤯",
+  "hook": "SPEED RANDOMLY MET THE FUTURE KING OF BH",
+  "context": "IShowSpeed live, irl stream in Singapore 🇸🇬",
+  "take": "Speed had no idea what was about to happen.",
+  "summary": "IShowSpeed live: irl stream in Singapore 🇸🇬",
+  "tiktok_caption": "Speed in irl stream in Singapore 🇸🇬.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "IShowSpeed live, irl stream in Singapore 🇸🇬\n\nFull stream by IShowSpeed: https://www.youtube.com/watch?v=VnK2QEnDGjw&t=2124s\nGo support IShowSpeed, all credit to them.\n\n#ishowspeed #speed #shorts #edit #kaicenat",
+  "key": "VnK2QEnDGjw@70",
+  "permission": "fan clipping is widespread and tolerated; no official paid program found (Oct 2026)"
+ },
+ {
+  "id": 3,
+  "source": "theburntpeanut",
+  "creator": "TheBurntPeanut",
+  "platform": "twitch",
+  "video_id": "2966306617",
+  "video_title": "Goose Cardiac Arrest",
+  "url": "https://www.twitch.tv/videos/2966306617?t=4h7m2s",
+  "moment": "4:07:02",
+  "start": 14816,
+  "end": 14846,
+  "rank": 10.87,
+  "signal": "Twitch clip, 556 views (7/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Goose Cardiac Arrest"
+  ],
+  "stream_age_h": 84.6,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "crop43",
+   "test": "layout"
+  },
+  "council": {
+   "trend": 0.42,
+   "study": 0.25,
+   "analytics": 0.6,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.42,
+    "why": "Peanut clips pull 6,754 views/hour this week, up 136% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Peanut"
+   },
+   "analytics": {
+    "score": 0.6,
+    "why": "Peanut clips spread 1.1x our typical clip; no clear premise, may be visual-only; news people search for (guest Goose Cardiac), like our only 50+ view Short; stream is 85h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 7/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Peanut Is Left Speechless 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-26T16:55:59Z",
+  "council_why": "TheBurntPeanut at 4:07:02 of 'Goose Cardiac Arrest' has a high trend researcher score and a clear spoken premise, indicating potential for high engagement and views.",
+  "post_utc": "2026-12-27 03:00",
+  "post_local": "Sat 10:00 PM ET",
+  "title": "Peanut Goose Cardiac Arrest 🤯",
+  "hook": "GOOSE CARDIAC ARREST",
+  "context": "TheBurntPeanut live, Goose Cardiac Arrest",
+  "take": "Keep your eyes on Peanut right here.",
+  "summary": "TheBurntPeanut live: Goose Cardiac Arrest",
+  "tiktok_caption": "Peanut in Goose Cardiac Arrest.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "TheBurntPeanut live, Goose Cardiac Arrest\n\nFull stream by TheBurntPeanut: https://www.twitch.tv/videos/2966306617?t=4h7m2s\nGo support TheBurntPeanut, all credit to them.\n\n#theburntpeanut #burntpeanut #ishowspeed #shorts #edit #kaicenat",
+  "key": "2966306617@494",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ }
+]
