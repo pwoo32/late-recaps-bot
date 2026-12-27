@@ -1,0 +1,334 @@
+{
+ "study_run": "channels_streamer_2026-12-27_1727",
+ "median_seconds": 28,
+ "length": [
+  {
+   "bucket": "0-15s",
+   "videos": 105,
+   "channels": 5,
+   "median_views": 580270,
+   "median_lift": 0.95
+  },
+  {
+   "bucket": "15-30s",
+   "videos": 171,
+   "channels": 10,
+   "median_views": 588124,
+   "median_lift": 1.0
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 124,
+   "channels": 8,
+   "median_views": 488305,
+   "median_lift": 0.84
+  },
+  {
+   "bucket": "45-60s",
+   "videos": 92,
+   "channels": 5,
+   "median_views": 1016862,
+   "median_lift": 1.69
+  }
+ ],
+ "cadence_median": 0.9850000000000001,
+ "cadence_p75": 1.3624999999999998,
+ "top_hours": [
+  [
+   0,
+   1.9216704438572314
+  ],
+  [
+   22,
+   1.7784274467666854
+  ],
+  [
+   9,
+   1.6938503689142652
+  ],
+  [
+   20,
+   1.6296596748282424
+  ]
+ ],
+ "hashtags": [
+  [
+   "#ishowspeed",
+   274
+  ],
+  [
+   "#shorts",
+   252
+  ],
+  [
+   "#edit",
+   242
+  ],
+  [
+   "#kaicenat",
+   180
+  ],
+  [
+   "#rakai",
+   80
+  ],
+  [
+   "#funny",
+   53
+  ],
+  [
+   "#fyp",
+   52
+  ],
+  [
+   "#viral",
+   51
+  ],
+  [
+   "#memes",
+   51
+  ],
+  [
+   "#trending",
+   50
+  ],
+  [
+   "#clips",
+   50
+  ],
+  [
+   "#gelnox",
+   47
+  ]
+ ],
+ "hooks": [
+  [
+   "ishowspeed gets shocked",
+   2
+  ],
+  [
+   "kai cenat found",
+   2
+  ]
+ ],
+ "title_chars": 47,
+ "title_cmp": {
+  "emoji": [
+   0.95,
+   0.9
+  ],
+  "question": [
+   0.02,
+   0.05
+  ],
+  "exclaim": [
+   0.25,
+   0.19
+  ],
+  "number": [
+   0.1,
+   0.07
+  ],
+  "quote": [
+   0.0,
+   0.02
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.0
+  ]
+ },
+ "sources": [
+  [
+   "ishowspeed",
+   159
+  ],
+  [
+   "ishowspeed edit",
+   96
+  ],
+  [
+   "kaicenat",
+   95
+  ],
+  [
+   "rakai",
+   54
+  ],
+  [
+   "avengers",
+   34
+  ],
+  [
+   "tota",
+   28
+  ],
+  [
+   "gta 6",
+   14
+  ],
+  [
+   "jamal",
+   14
+  ],
+  [
+   "spider man",
+   12
+  ],
+  [
+   "fanum",
+   11
+  ],
+  [
+   "meme",
+   10
+  ],
+  [
+   "duke dennis",
+   9
+  ],
+  [
+   "reece",
+   8
+  ],
+  [
+   "ronaldo",
+   7
+  ],
+  [
+   "agent00",
+   7
+  ]
+ ],
+ "winners": [
+  {
+   "title": "IShowSpeed Gets SHOCKED by INSANE HUMANOID ROBOTS in China! \ud83e\udd2f\ud83e\udd16",
+   "views": 33707624,
+   "lift": 933.3,
+   "seconds": 60,
+   "channel": "Speedyshorts"
+  },
+  {
+   "title": "IShowSpeed KICKS a Chinese Robot\u2026 BUT IT WON'T STAY DOWN! \ud83d\ude2d\ud83e\udd16",
+   "views": 17668255,
+   "lift": 489.2,
+   "seconds": 60,
+   "channel": "Speedyshorts"
+  },
+  {
+   "title": "Kai Cenat\u2019s Cameraman Has WAY Too Much Aura \ud83d\ude2d\ud83d\udc80",
+   "views": 38483137,
+   "lift": 85.1,
+   "seconds": 10,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Bro Learned His Lesson VERY Well \ud83d\ude02#ishowspeed #edit",
+   "views": 9337362,
+   "lift": 79.0,
+   "seconds": 32,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Speed Lost His Shoes But His Fan Did Something Amazing \u2764\ufe0f#ishowspeed #edit",
+   "views": 7301853,
+   "lift": 61.8,
+   "seconds": 32,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Kai Cenat CAUGHT Santa With the GIFTS! \ud83d\ude02\ud83c\udf85",
+   "views": 26813466,
+   "lift": 59.3,
+   "seconds": 17,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Kai Cenat Didn't Expect This YOYO Trick \ud83d\ude33",
+   "views": 26129432,
+   "lift": 57.8,
+   "seconds": 9,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Speed's Reaction Made This Girl's Day \ud83e\udd79#ishowspeed #edit",
+   "views": 6452440,
+   "lift": 54.6,
+   "seconds": 25,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Speed Tried to Meet the German President \ud83d\ude02#ishowspeed #edit",
+   "views": 6443901,
+   "lift": 54.5,
+   "seconds": 31,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Speed Proved He's Actually A Good Guy \u2764\ufe0f#ishowspeed #edit",
+   "views": 5781572,
+   "lift": 48.9,
+   "seconds": 30,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "IShowSpeed TAKES ON a RANDOM GUY'S CALISTHENICS CHALLENGE in Hong Kong! \ud83d\ude2d\ud83d\udd25",
+   "views": 1682319,
+   "lift": 46.6,
+   "seconds": 60,
+   "channel": "Speedyshorts"
+  },
+  {
+   "title": "Druski DESTROYED Kevin Hart\u2019s $600,000 Chair \ud83d\udc80",
+   "views": 19108094,
+   "lift": 42.3,
+   "seconds": 13,
+   "channel": "ClipMadeHim"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "speed zone 313",
+   "age_months": 5.5,
+   "median_views": 118187,
+   "views_30d": 60220355,
+   "uploads_per_day": 1.97
+  },
+  {
+   "name": "GoalOrvion",
+   "age_months": 1.4,
+   "median_views": 65062,
+   "views_30d": 51361573,
+   "uploads_per_day": 1.66
+  },
+  {
+   "name": "JZBN",
+   "age_months": 4.3,
+   "median_views": 68088,
+   "views_30d": 39273641,
+   "uploads_per_day": 1.02
+  },
+  {
+   "name": "MikiRants",
+   "age_months": 1.0,
+   "median_views": 211070,
+   "views_30d": 34462867,
+   "uploads_per_day": 0.8
+  },
+  {
+   "name": "LGDRY-HQ",
+   "age_months": 5.9,
+   "median_views": 37771,
+   "views_30d": 24100702,
+   "uploads_per_day": 1.71
+  },
+  {
+   "name": "Stream Rush",
+   "age_months": 7.6,
+   "median_views": 99531,
+   "views_30d": 23351489,
+   "uploads_per_day": 0.77
+  }
+ ],
+ "benchmark_median_views": 52396
+}

@@ -1,28 +1,28 @@
 {
  "source_weight": {
-  "jynxzi": 2.65,
+  "jynxzi": 2.64,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.47,
+  "ishowspeed": 0.43,
   "stableronaldo": 0.31,
-  "caseoh": 2.28,
-  "xqc": 0.57,
-  "lacy": 1.19,
+  "caseoh": 2.27,
+  "xqc": 0.74,
+  "lacy": 1.06,
   "theburntpeanut": 0.76
  },
  "slot_weight": {
   "2": 0.67,
   "21": 2.42,
-  "8": 0.78,
+  "8": 0.72,
   "4": 0.7,
-  "22": 2.67,
-  "17": 2.52,
-  "6": 1.15,
+  "22": 2.7,
+  "17": 2.56,
+  "6": 1.14,
   "1": 0.31,
-  "5": 0.51,
-  "13": 1.68,
-  "20": 0.87,
-  "23": 0.77,
-  "0": 1.38
+  "5": 0.46,
+  "13": 1.66,
+  "20": 0.9,
+  "23": 0.76,
+  "0": 1.18
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -276,7 +276,10 @@
   "2967923651@260",
   "A9_aOWaeCt8@111",
   "VnK2QEnDGjw@70",
-  "2966306617@494"
+  "2966306617@494",
+  "2969723826@19",
+  "2968696152@82",
+  "2969723826@368"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -5409,6 +5412,82 @@
     "script": 0.35,
     "audience": 0.5
    }
+  },
+  "2969723826@19": {
+   "title": "xQc Tries a New Survival Game After Waking Up \ud83d\ude2d",
+   "source": "xqc",
+   "post_utc": "2026-12-28 00:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.63,
+    "live": 0.1,
+    "script": 0.35,
+    "audience": 0.5
+   },
+   "video_id": "af9PJIcYIhc",
+   "words": [
+    "brand",
+    "game",
+    "gameplay",
+    "playing",
+    "starts",
+    "survival",
+    "waking"
+   ]
+  },
+  "2968696152@82": {
+   "title": "Ronaldo Gets Caught Typing In Chat \ud83d\ude2d\ud83d\udc80",
+   "source": "stableronaldo",
+   "post_utc": "2026-12-27 20:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "slow",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "beat"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.54,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "2969723826@368": {
+   "title": "xQc Explains Why He Needs Lirik \ud83d\ude2d\ud83e\udd1d",
+   "source": "xqc",
+   "post_utc": "2026-12-28 03:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "normal",
+    "caption_words": 2,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "caption_words"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.45,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -5601,9 +5680,14 @@
  },
  "own_results": [
   {
+   "title": "Jynxzi Explains His Goal To Become Grandmaster \ud83d\ude2d\u265f\ufe0f",
+   "views": 0,
+   "lift": 0.0
+  },
+  {
    "title": "Lacy Defends His Lamborghini Temerario \ud83d\ude2d\ud83d\ude97",
-   "views": 6,
-   "lift": 0.75
+   "views": 7,
+   "lift": 0.88
   },
   {
    "title": "Jynxzi Pleads For Drones On Match Point \ud83d\ude2d",
@@ -5612,8 +5696,8 @@
   },
   {
    "title": "xQc Proposes A Tracer 1v1 For Twitch CEO Crown \ud83d\ude2d",
-   "views": 7,
-   "lift": 0.88
+   "views": 8,
+   "lift": 1.0
   },
   {
    "title": "Jynxzi Cuts Off Stream Schedule After Getting Jumpscared \ud83d\ude2d",
@@ -5622,8 +5706,8 @@
   },
   {
    "title": "Jynxzi Realizes His Mic Was Muted During Chess \ud83d\ude2d",
-   "views": 19,
-   "lift": 2.38
+   "views": 21,
+   "lift": 2.62
   },
   {
    "title": "CaseOh Starts Horror Demo Dashie Recommended \ud83d\ude2d\ud83c\udfae",
@@ -5744,11 +5828,6 @@
    "title": "Speed Listens To The 2011 Jupiter Incident \ud83d\ude2d",
    "views": 153,
    "lift": 19.12
-  },
-  {
-   "title": "Speed Asks Usain Bolt If He Can Go Pro \ud83c\udfc3\u26a1",
-   "views": 3,
-   "lift": 0.38
   }
  ],
  "tiktok": {
@@ -5766,7 +5845,6 @@
   }
  },
  "chat_spikes": {
-  "1pZ37rwHKuA": [],
   "b-jLc8ikZoM": [
    {
     "t": 18699,
@@ -6791,7 +6869,64 @@
    }
   ],
   "A9_aOWaeCt8": [],
-  "qOHXupg9qEA": []
+  "qOHXupg9qEA": [],
+  "lZ21SCcUy_k": [
+   {
+    "t": 9204,
+    "ratio": 6.3,
+    "msgs": 175,
+    "sample": [
+     "\"takes takes takes\" Bro thinks hes hikaru",
+     "NAHHHH",
+     "bro",
+     "BROOOOO",
+     "I knew that was coming lmao "
+    ]
+   },
+   {
+    "t": 4634,
+    "ratio": 4.8,
+    "msgs": 109,
+    "sample": [
+     "LMAOOOOOOOOOOOOOOOOOOOOOOOO",
+     "resign bro",
+     "LMAOOOOOOOOOO",
+     "LMAOO",
+     "LMAOOOOO"
+    ]
+   },
+   {
+    "t": 18929,
+    "ratio": 4.2,
+    "msgs": 74,
+    "sample": [
+     "No way",
+     "Yoooooooooooo",
+     "No way"
+    ]
+   },
+   {
+    "t": 15624,
+    "ratio": 4.1,
+    "msgs": 150,
+    "sample": [
+     "HOLYAURA BRO",
+     "AURA BRO"
+    ]
+   },
+   {
+    "t": 15849,
+    "ratio": 4.1,
+    "msgs": 123,
+    "sample": [
+     "like 400 bro",
+     "W donater",
+     "BRO",
+     "W junko",
+     " Bro"
+    ]
+   }
+  ]
  },
  "edit": {
   "stats": {

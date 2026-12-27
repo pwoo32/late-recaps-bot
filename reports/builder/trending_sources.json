@@ -454,12 +454,12 @@
   "permission": "auto-added: trending on Twitch (clipping policy not checked)",
   "campaign_cpm": null,
   "first_seen": "2026-12-22T18:06:40+00:00",
-  "last_seen": "2026-12-24T20:21:27+00:00",
+  "last_seen": "2026-12-27T17:28:32+00:00",
   "trending": true,
   "crowd_channels": 0,
   "crowd": 1.3,
-  "best_clip_vph": 2806,
-  "clips_24h": 2
+  "best_clip_vph": 1977,
+  "clips_24h": 1
  },
  "twitch_missed636": {
   "name": "missed636",
@@ -481,5 +481,47 @@
   "crowd": 1.3,
   "best_clip_vph": 2076,
   "clips_24h": 1
+ },
+ "twitch_steelmage": {
+  "name": "Steelmage",
+  "short": "Steelmage",
+  "niche": "streamer",
+  "twitch": "steelmage",
+  "aliases": [
+   "steelmage"
+  ],
+  "hashtags": [
+   "#steelmage"
+  ],
+  "permission": "auto-added: trending on Twitch (clipping policy not checked)",
+  "campaign_cpm": null,
+  "first_seen": "2026-12-27T17:28:32+00:00",
+  "last_seen": "2026-12-27T17:28:32+00:00",
+  "trending": true,
+  "crowd_channels": 0,
+  "crowd": 1.3,
+  "best_clip_vph": 4458,
+  "clips_24h": 3
+ },
+ "twitch_quin69": {
+  "name": "Quin69",
+  "short": "Quin69",
+  "niche": "streamer",
+  "twitch": "quin69",
+  "aliases": [
+   "quin69"
+  ],
+  "hashtags": [
+   "#quin69"
+  ],
+  "permission": "auto-added: trending on Twitch (clipping policy not checked)",
+  "campaign_cpm": null,
+  "first_seen": "2026-12-27T17:28:32+00:00",
+  "last_seen": "2026-12-27T17:28:32+00:00",
+  "trending": true,
+  "crowd_channels": 0,
+  "crowd": 1.3,
+  "best_clip_vph": 1583,
+  "clips_24h": 6
  }
 }

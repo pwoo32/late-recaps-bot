@@ -1,0 +1,251 @@
+[
+ {
+  "id": 1,
+  "source": "xqc",
+  "creator": "xQc",
+  "platform": "twitch",
+  "video_id": "2969723826",
+  "video_title": "xqc new game?",
+  "url": "https://www.twitch.tv/videos/2969723826?t=0h9m50s",
+  "moment": "9:50",
+  "start": 584,
+  "end": 614,
+  "rank": 14.08,
+  "signal": "Twitch clip, 943 views (51/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "xqc new game?"
+  ],
+  "stream_age_h": 18.3,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.63,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "xQc clips pull 29,087 views/hour this week, up 58174% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with xQc"
+   },
+   "analytics": {
+    "score": 0.63,
+    "why": "xQc clips spread 0.8x our typical clip; has a spoken premise (bet/question/challenge); stream is 18h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 51/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"xQc At New Game? 🔥\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-27T17:28:32Z",
+  "council_why": "xQc's clips are currently performing exceptionally well, with a significant increase in views, and the stream is relatively fresh.",
+  "post_utc": "2026-12-28 00:00",
+  "post_local": "Sun 07:00 PM ET",
+  "title": "xQc xqc new game 🤯",
+  "hook": "XQC NEW GAME",
+  "context": "xQc live, xqc new game?",
+  "take": "xQc really thought this was a good idea.",
+  "summary": "xQc live: xqc new game?",
+  "tiktok_caption": "xQc in xqc new game?.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "xQc live, xqc new game?\n\nFull stream by xQc: https://www.twitch.tv/videos/2969723826?t=0h9m50s\nGo support xQc, all credit to them.\n\n#xqc #ishowspeed #shorts #edit #kaicenat",
+  "key": "2969723826@19",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 2,
+  "source": "stableronaldo",
+  "creator": "Stable Ronaldo",
+  "platform": "twitch",
+  "video_id": "2968696152",
+  "video_title": "RON TYPED WHATT???",
+  "url": "https://www.twitch.tv/videos/2968696152?t=0h41m20s",
+  "moment": "41:20",
+  "start": 2474,
+  "end": 2504,
+  "rank": 16.28,
+  "signal": "Twitch clip, 7,609 views (170/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "RON TYPED WHATT???"
+  ],
+  "stream_age_h": 44.8,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "beat"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.54,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Ronaldo clips pull 8,073 views/hour this week, up 16146% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Ronaldo"
+   },
+   "analytics": {
+    "score": 0.54,
+    "why": "Ronaldo clips spread 0.8x our typical clip; has a spoken premise (bet/question/challenge); stream is 45h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 170/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Ronaldo At RON Typed Whatt??? 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-27T17:28:32Z",
+  "council_why": "Stable Ronaldo's clips are also performing very well, with a substantial increase in views, and the stream is fresh.",
+  "post_utc": "2026-12-27 20:00",
+  "post_local": "Sun 03:00 PM ET",
+  "title": "Ronaldo RON TYPED WHATT 🤯",
+  "hook": "RON TYPED WHATT",
+  "context": "Stable Ronaldo live, RON TYPED WHATT???",
+  "take": "Ronaldo really thought this was a good idea.",
+  "summary": "Stable Ronaldo live: RON TYPED WHATT???",
+  "tiktok_caption": "Ronaldo in RON TYPED WHATT???.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Stable Ronaldo live, RON TYPED WHATT???\n\nFull stream by Stable Ronaldo: https://www.twitch.tv/videos/2968696152?t=0h41m20s\nGo support Stable Ronaldo, all credit to them.\n\n#stableronaldo #ishowspeed #shorts #edit #kaicenat",
+  "key": "2968696152@82",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 3,
+  "source": "xqc",
+  "creator": "xQc",
+  "platform": "twitch",
+  "video_id": "2969723826",
+  "video_title": "XQC says he needs Lirik for a project",
+  "url": "https://www.twitch.tv/videos/2969723826?t=3h4m10s",
+  "moment": "3:04:10",
+  "start": 11044,
+  "end": 11074,
+  "rank": 18.84,
+  "signal": "Twitch clip, 3,416 views (222/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "XQC says he needs Lirik for a project"
+  ],
+  "stream_age_h": 15.4,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "normal",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.45,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "xQc clips pull 29,087 views/hour this week, up 58174% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with xQc"
+   },
+   "analytics": {
+    "score": 0.45,
+    "why": "xQc clips spread 0.8x our typical clip; no clear premise, may be visual-only; stream is 15h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 222/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"xQc At Says He Needs Lirik 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-27T17:28:32Z",
+  "council_why": "xQc's clips continue to perform strongly, and the premise of him needing Lirik for a project adds a clear and engaging premise.",
+  "post_utc": "2026-12-28 03:00",
+  "post_local": "Sun 10:00 PM ET",
+  "title": "xQc XQC says he needs Lirik for a project 🤯",
+  "hook": "XQC SAYS HE NEEDS LIRIK FOR A PROJECT",
+  "context": "xQc live, XQC says he needs Lirik for a project",
+  "take": "xQc really thought this was a good idea.",
+  "summary": "xQc live: XQC says he needs Lirik for a project",
+  "tiktok_caption": "xQc in XQC says he needs Lirik for a project.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "xQc live, XQC says he needs Lirik for a project\n\nFull stream by xQc: https://www.twitch.tv/videos/2969723826?t=3h4m10s\nGo support xQc, all credit to them.\n\n#xqc #ishowspeed #shorts #edit #kaicenat",
+  "key": "2969723826@368",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ }
+]
