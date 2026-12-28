@@ -1,0 +1,334 @@
+{
+ "study_run": "channels_streamer_2026-12-28_2133",
+ "median_seconds": 24,
+ "length": [
+  {
+   "bucket": "0-15s",
+   "videos": 132,
+   "channels": 6,
+   "median_views": 576501,
+   "median_lift": 0.96
+  },
+  {
+   "bucket": "15-30s",
+   "videos": 192,
+   "channels": 10,
+   "median_views": 549468,
+   "median_lift": 1.03
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 104,
+   "channels": 7,
+   "median_views": 322672,
+   "median_lift": 0.71
+  },
+  {
+   "bucket": "45-60s",
+   "videos": 62,
+   "channels": 4,
+   "median_views": 4529772,
+   "median_lift": 3.1
+  }
+ ],
+ "cadence_median": 0.9750000000000001,
+ "cadence_p75": 1.8775,
+ "top_hours": [
+  [
+   0,
+   3.628301761429006
+  ],
+  [
+   9,
+   2.017630821977511
+  ],
+  [
+   11,
+   1.6867492273113116
+  ],
+  [
+   5,
+   1.6603671249151635
+  ]
+ ],
+ "hashtags": [
+  [
+   "#ishowspeed",
+   274
+  ],
+  [
+   "#edit",
+   252
+  ],
+  [
+   "#shorts",
+   247
+  ],
+  [
+   "#kaicenat",
+   247
+  ],
+  [
+   "#rakai",
+   86
+  ],
+  [
+   "#funny",
+   65
+  ],
+  [
+   "#memes",
+   52
+  ],
+  [
+   "#fyp",
+   52
+  ],
+  [
+   "#viral",
+   51
+  ],
+  [
+   "#trending",
+   50
+  ],
+  [
+   "#clips",
+   50
+  ],
+  [
+   "#funnymemes",
+   49
+  ]
+ ],
+ "hooks": [
+  [
+   "bro was not",
+   2
+  ],
+  [
+   "kai cenat found",
+   2
+  ]
+ ],
+ "title_chars": 48,
+ "title_cmp": {
+  "emoji": [
+   0.96,
+   0.88
+  ],
+  "question": [
+   0.05,
+   0.06
+  ],
+  "exclaim": [
+   0.3,
+   0.26
+  ],
+  "number": [
+   0.06,
+   0.13
+  ],
+  "quote": [
+   0.0,
+   0.02
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.0
+  ]
+ },
+ "sources": [
+  [
+   "kai cenat",
+   122
+  ],
+  [
+   "ishowspeed edit",
+   95
+  ],
+  [
+   "rakai",
+   51
+  ],
+  [
+   "avengers",
+   38
+  ],
+  [
+   "duke dennis",
+   19
+  ],
+  [
+   "tota",
+   14
+  ],
+  [
+   "fanum",
+   14
+  ],
+  [
+   "jamal",
+   11
+  ],
+  [
+   "crazy",
+   11
+  ],
+  [
+   "meme",
+   11
+  ],
+  [
+   "gta 6",
+   11
+  ],
+  [
+   "spider man",
+   10
+  ],
+  [
+   "christmas",
+   10
+  ],
+  [
+   "agent",
+   9
+  ],
+  [
+   "ronaldo",
+   9
+  ]
+ ],
+ "winners": [
+  {
+   "title": "Jamal Officially Did The CHINA DANCE In China! \ud83e\udd23\ud83c\udde8\ud83c\uddf3",
+   "views": 111929984,
+   "lift": 660.3,
+   "seconds": 47,
+   "channel": "Insane"
+  },
+  {
+   "title": "Mateo\u2019s Aura Is on Another Level \ud83e\udd76\ud83d\udd25",
+   "views": 23121442,
+   "lift": 136.4,
+   "seconds": 33,
+   "channel": "Insane"
+  },
+  {
+   "title": "Is This Really Magic?\ud83d\ude10 #kaicenat #magic #magician #iphone #tesla #tricks",
+   "views": 20038035,
+   "lift": 118.2,
+   "seconds": 26,
+   "channel": "Insane"
+  },
+  {
+   "title": "Imagine If They Had Given Joe a Chance\u2026 \ud83d\ude2d\ud83d\udc94",
+   "views": 18758260,
+   "lift": 110.7,
+   "seconds": 37,
+   "channel": "Insane"
+  },
+  {
+   "title": "Kai Cenat\u2019s Cameraman Has WAY Too Much Aura \ud83d\ude2d\ud83d\udc80",
+   "views": 39428363,
+   "lift": 87.0,
+   "seconds": 10,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "What if the Jupiter Incident Was Just a DREAM? \u2764\ufe0f\u200d\ud83e\ude79\ud83c\udf84",
+   "views": 14736947,
+   "lift": 86.9,
+   "seconds": 46,
+   "channel": "Insane"
+  },
+  {
+   "title": "Bro Learned His Lesson VERY Well \ud83d\ude02#ishowspeed #edit",
+   "views": 10333012,
+   "lift": 83.1,
+   "seconds": 32,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "All They Had to Do Was Accept Joe\u2026 \ud83e\udd40\ud83d\udc94",
+   "views": 14088259,
+   "lift": 83.1,
+   "seconds": 57,
+   "channel": "Insane"
+  },
+  {
+   "title": "THEY ALL CAME HOME! \ud83e\udd79\u2764\ufe0f",
+   "views": 13558880,
+   "lift": 80.0,
+   "seconds": 57,
+   "channel": "Insane"
+  },
+  {
+   "title": "Merry Christmas, I love you all! \ud83c\udf84\u2764\ufe0f",
+   "views": 12352292,
+   "lift": 72.9,
+   "seconds": 50,
+   "channel": "Insane"
+  },
+  {
+   "title": "Kai Cenat CAUGHT Santa With the GIFTS! \ud83d\ude02\ud83c\udf85",
+   "views": 27308211,
+   "lift": 60.2,
+   "seconds": 17,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Speed Lost His Shoes But His Fan Did Something Amazing \u2764\ufe0f#ishowspeed #edit",
+   "views": 7306161,
+   "lift": 58.8,
+   "seconds": 32,
+   "channel": "speed zone 313"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "speed zone 313",
+   "age_months": 5.6,
+   "median_views": 124319,
+   "views_30d": 66941314,
+   "uploads_per_day": 1.95
+  },
+  {
+   "name": "GoalOrvion",
+   "age_months": 1.5,
+   "median_views": 62489,
+   "views_30d": 52055082,
+   "uploads_per_day": 1.65
+  },
+  {
+   "name": "JZBN",
+   "age_months": 4.4,
+   "median_views": 68123,
+   "views_30d": 39520247,
+   "uploads_per_day": 1.02
+  },
+  {
+   "name": "MikiRants",
+   "age_months": 1.0,
+   "median_views": 185839,
+   "views_30d": 36674860,
+   "uploads_per_day": 0.8
+  },
+  {
+   "name": "Storm Origin ",
+   "age_months": 3.4,
+   "median_views": 48049,
+   "views_30d": 27756806,
+   "uploads_per_day": 0.59
+  },
+  {
+   "name": "Stream Rush",
+   "age_months": 7.6,
+   "median_views": 100225,
+   "views_30d": 24971057,
+   "uploads_per_day": 0.75
+  }
+ ],
+ "benchmark_median_views": 40935
+}

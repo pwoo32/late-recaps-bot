@@ -1,28 +1,28 @@
 {
  "source_weight": {
-  "jynxzi": 2.64,
+  "jynxzi": 2.68,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.43,
+  "ishowspeed": 0.53,
   "stableronaldo": 0.31,
-  "caseoh": 2.27,
-  "xqc": 0.74,
-  "lacy": 1.06,
+  "caseoh": 2.21,
+  "xqc": 0.84,
+  "lacy": 0.99,
   "theburntpeanut": 0.76
  },
  "slot_weight": {
   "2": 0.67,
   "21": 2.42,
-  "8": 0.72,
+  "8": 0.68,
   "4": 0.7,
-  "22": 2.7,
-  "17": 2.56,
-  "6": 1.14,
+  "22": 2.72,
+  "17": 2.64,
+  "6": 1.13,
   "1": 0.31,
-  "5": 0.46,
-  "13": 1.66,
-  "20": 0.9,
+  "5": 0.43,
+  "13": 1.65,
+  "20": 0.94,
   "23": 0.76,
-  "0": 1.18
+  "0": 1.91
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -279,7 +279,10 @@
   "2966306617@494",
   "2969723826@19",
   "2968696152@82",
-  "2969723826@368"
+  "2969723826@368",
+  "uYMHSpJm6RM@44",
+  "2970871707@230",
+  "DreamyKitschySalamanderNotLikeThis-IX5wF2HHrcmr1PR9@0"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -5488,6 +5491,90 @@
     "script": 0.35,
     "audience": 0.5
    }
+  },
+  "uYMHSpJm6RM@44": {
+   "title": "Jynxzi Tries Pushing A Pawn At 700 Elo \ud83d\ude2d\u265f\ufe0f",
+   "source": "jynxzi",
+   "post_utc": "2026-12-29 00:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "slow",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.81,
+    "live": 0.55,
+    "script": 1.0,
+    "audience": 0.5
+   },
+   "video_id": "HH3s9oa-Dds",
+   "words": [
+    "blunder",
+    "chess",
+    "cook",
+    "dont",
+    "goat",
+    "grinding",
+    "i'll",
+    "line",
+    "love",
+    "much",
+    "pawn",
+    "pushing",
+    "rapid",
+    "rating",
+    "yoooo"
+   ]
+  },
+  "2970871707@230": {
+   "title": "CaseOh Spots An Uninvited Guest Mid Game \ud83d\ude2d",
+   "source": "caseoh",
+   "post_utc": "2026-12-29 09:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "slow",
+    "caption_words": 2,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "caption_words"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.83,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "DreamyKitschySalamanderNotLikeThis-IX5wF2HHrcmr1PR9@0": {
+   "title": "tastyteacups Finds Another Key Mid Game \ud83d\ude2d",
+   "source": "twitch_tastyteacups",
+   "post_utc": "2026-12-29 06:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "slow",
+    "caption_words": 3,
+    "gap": 0.35,
+    "layout": "face34",
+    "test": "gap"
+   },
+   "council": {
+    "trend": 0.15,
+    "study": 0.25,
+    "analytics": 0.48,
+    "live": 0.19,
+    "script": 0.6,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -5680,6 +5767,11 @@
  },
  "own_results": [
   {
+   "title": "Speed Meets Carmen From Hearts2Hearts In Korea \ud83d\ude2d",
+   "views": 138,
+   "lift": 17.25
+  },
+  {
    "title": "Jynxzi Explains His Goal To Become Grandmaster \ud83d\ude2d\u265f\ufe0f",
    "views": 0,
    "lift": 0.0
@@ -5706,18 +5798,18 @@
   },
   {
    "title": "Jynxzi Realizes His Mic Was Muted During Chess \ud83d\ude2d",
-   "views": 21,
-   "lift": 2.62
+   "views": 22,
+   "lift": 2.75
   },
   {
    "title": "CaseOh Starts Horror Demo Dashie Recommended \ud83d\ude2d\ud83c\udfae",
-   "views": 28,
-   "lift": 3.5
+   "views": 29,
+   "lift": 3.62
   },
   {
    "title": "Speed Kicks Off His Hong Kong Christmas Stream \ud83d\ude2d",
-   "views": 15,
-   "lift": 1.88
+   "views": 16,
+   "lift": 2.0
   },
   {
    "title": "CaseOh Spots Real Photo Mid Game \ud83d\ude2d",
@@ -5823,11 +5915,6 @@
    "title": "Jynxzi Tries Double Flanking In Legends Division \ud83d\ude2d",
    "views": 38,
    "lift": 4.75
-  },
-  {
-   "title": "Speed Listens To The 2011 Jupiter Incident \ud83d\ude2d",
-   "views": 153,
-   "lift": 19.12
   }
  ],
  "tiktok": {
@@ -5845,81 +5932,6 @@
   }
  },
  "chat_spikes": {
-  "b-jLc8ikZoM": [
-   {
-    "t": 18699,
-    "ratio": 21.2,
-    "msgs": 150,
-    "sample": [
-     "crazy",
-     "W",
-     "W",
-     "W",
-     "W"
-    ]
-   },
-   {
-    "t": 3544,
-    "ratio": 13.9,
-    "msgs": 213,
-    "sample": [
-     "L",
-     "L",
-     "l",
-     "L",
-     "L"
-    ]
-   },
-   {
-    "t": 3849,
-    "ratio": 10.3,
-    "msgs": 64,
-    "sample": [
-     "w",
-     "w",
-     "w",
-     "w",
-     "w"
-    ]
-   },
-   {
-    "t": 9414,
-    "ratio": 10.1,
-    "msgs": 75,
-    "sample": [
-     "L",
-     "L",
-     "L",
-     "L",
-     "L"
-    ]
-   },
-   {
-    "t": 5229,
-    "ratio": 8.5,
-    "msgs": 71,
-    "sample": [
-     "L",
-     "L",
-     "L",
-     "L",
-     "L"
-    ]
-   },
-   {
-    "t": 6089,
-    "ratio": 7.9,
-    "msgs": 83,
-    "sample": [
-     "bro",
-     "L",
-     "l",
-     "l",
-     "l"
-    ]
-   }
-  ],
-  "nCfDQhOnUJA": [],
   "EDX3lihPePU": [
    {
     "t": 4899,
@@ -6924,6 +6936,94 @@
      "BRO",
      "W junko",
      " Bro"
+    ]
+   }
+  ],
+  "uYMHSpJm6RM": [
+   {
+    "t": 1329,
+    "ratio": 5.0,
+    "msgs": 149,
+    "sample": [
+     "yo, 1v1 me jynxzi Ill cook you. I'll let you do rapid so you dont blunder as much (love your stream, ur the goat)",
+     "Yo",
+     "yoooo",
+     "Yooo",
+     "yo"
+    ]
+   },
+   {
+    "t": 1689,
+    "ratio": 3.9,
+    "msgs": 190,
+    "sample": [
+     "\\Bro losty",
+     "Lost lmao",
+     "lmao",
+     "holy clipfarm",
+     "bro got back ranked"
+    ]
+   },
+   {
+    "t": 5699,
+    "ratio": 3.4,
+    "msgs": 138,
+    "sample": [
+     "freeeee rook brooo",
+     "lmaooooo",
+     "W ELO",
+     "What?",
+     "ww"
+    ]
+   },
+   {
+    "t": 3359,
+    "ratio": 3.1,
+    "msgs": 111,
+    "sample": [
+     "?????",
+     "????",
+     "????",
+     "??????",
+     "WHAT IS HE ON ?"
+    ]
+   },
+   {
+    "t": 7049,
+    "ratio": 3.1,
+    "msgs": 146,
+    "sample": [
+     "what are they waiting for",
+     "LMAO",
+     "LMAOOOO",
+     "yo",
+     "LLLL"
+    ]
+   },
+   {
+    "t": 4059,
+    "ratio": 3.0,
+    "msgs": 151,
+    "sample": [
+     "LMAOOOOOOOOOOOO",
+     "what are we doing",
+     "W guy",
+     "W",
+     "W"
+    ]
+   }
+  ],
+  "B1sE8oG1CX8": [
+   {
+    "t": 3024,
+    "ratio": 2.5,
+    "msgs": 85,
+    "sample": [
+     "W VAPE",
+     "L VAPE",
+     "L vape",
+     "L vaper",
+     "l"
     ]
    }
   ]

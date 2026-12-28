@@ -1,0 +1,346 @@
+[
+ {
+  "id": 1,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "uYMHSpJm6RM",
+  "video_title": "PUSHING 700 ELO",
+  "url": "https://www.youtube.com/watch?v=uYMHSpJm6RM&t=1329s",
+  "moment": "22:09",
+  "start": 1323,
+  "end": 1353,
+  "rank": 38.89,
+  "signal": "chat went 5.0x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "yo, 1v1 me jynxzi Ill cook you. I'll let you do rapid so you dont blunder as much (love your stream, ur the goat)",
+   "Yo",
+   "yoooo"
+  ],
+  "stream_age_h": 20.4,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.81,
+   "live": 0.55,
+   "script": 1.0,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Jynxzi clips pull 580 views/hour this week, up 1161% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.81,
+    "why": "Jynxzi clips spread 1.5x our typical clip; chat spike moments do 1.3x; has a spoken premise (bet/question/challenge); stream is 20h old"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 5.0x"
+   },
+   "script": {
+    "score": 1.0,
+    "why": "draft title: \"Jynxzi vs Hey 🔥\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-28T21:34:27Z",
+  "council_why": "High council score, strong analytics, and high chat engagement make this a standout moment.",
+  "post_utc": "2026-12-29 00:00",
+  "post_local": "Mon 07:00 PM ET",
+  "title": "Jynxzi Tries Pushing A Pawn At 700 Elo 😭♟️",
+  "hook": "700 ELO ON THE LINE",
+  "context": "Jynxzi grinding chess rating live on stream",
+  "take": "One single blunder here resets twenty minutes of pure sweat, and he genuinely thinks this pawn push is genius.",
+  "summary": "Jynxzi debates pushing his pawn while trying to reach 700 Elo on Chess.com during his live stream. Watch his rapid calculation quickly fall apart mid match.",
+  "tiktok_caption": "Jynxzi trying to calculate chess moves while pushing 700 Elo #jynxzi #livestream #jynxziclips #streamerclips #clips",
+  "hashtags": [
+   "#jynxzi",
+   "#shorts",
+   "#clips"
+  ],
+  "tags": [
+   "jynxzi",
+   "jynxzi chess",
+   "jynxzi 700 elo",
+   "jynxzi clips",
+   "jynxzi twitch",
+   "chess.com",
+   "jynxzi blunder",
+   "jynxzi funny moments",
+   "twitch clips",
+   "jynxzi rage"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Jynxzi debates pushing his pawn while trying to reach 700 Elo on Chess.com during his live stream. Watch his rapid calculation quickly fall apart mid match.\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=uYMHSpJm6RM&t=1329s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #shorts #clips",
+  "key": "uYMHSpJm6RM@44",
+  "permission": "fan clipping tolerated; check for a Whop campaign",
+  "payoff": "He calculated three moves ahead without realizing he just hung his entire game for free.",
+  "aside": "Whenever he questions his own logic out loud, disaster follows immediately.",
+  "aside_after": "push the pawn?",
+  "script_source": "transcript",
+  "upload_tags": [
+   "jynxzi",
+   "jynxzi chess",
+   "jynxzi 700 elo",
+   "jynxzi clips",
+   "jynxzi twitch",
+   "chess.com",
+   "jynxzi blunder",
+   "jynxzi funny moments",
+   "twitch clips",
+   "jynxzi rage",
+   "shorts"
+  ],
+  "youtube_id": "HH3s9oa-Dds",
+  "tiktok_id": "v_inbox_file~v2.7724473251002615822",
+  "tiktok_post_at": "2026-12-28T19:00-05:00"
+ },
+ {
+  "id": 2,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2970871707",
+  "video_title": "I guess we just cool with it",
+  "url": "https://www.twitch.tv/videos/2970871707?t=1h55m7s",
+  "moment": "1:55:07",
+  "start": 6901,
+  "end": 6931,
+  "rank": 47.03,
+  "signal": "Twitch clip, 3,386 views (204/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "I guess we just cool with it"
+  ],
+  "stream_age_h": 16.6,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.83,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "CaseOh clips pull 1,520 views/hour this week, up 3040% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.83,
+    "why": "CaseOh clips spread 2.0x our typical clip; has a spoken premise (bet/question/challenge); stream is 17h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 204/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At Guess We Just Cool 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-28T21:34:27Z",
+  "council_why": "CaseOh's recent surge in popularity and strong analytics suggest this could perform well.",
+  "post_utc": "2026-12-29 09:00",
+  "post_local": "Tue 04:00 AM ET",
+  "title": "CaseOh Spots An Uninvited Guest Mid Game 😭",
+  "hook": "HE REALLY ACTED UNBOTHERED",
+  "context": "CaseOh realizes something is strange mid game",
+  "take": "He spotted something entirely unhinged in front of him and chose to act completely unbothered.",
+  "summary": "CaseOh decides to ignore an uninvited visitor during his latest horror stream playthrough.",
+  "tiktok_caption": "CaseOh acts completely unbothered during his stream",
+  "hashtags": [
+   "#shorts",
+   "#funny",
+   "#memes"
+  ],
+  "tags": [
+   "CaseOh",
+   "caseoh funny moments",
+   "caseoh horror game",
+   "caseoh clips",
+   "caseoh stream",
+   "twitch clips",
+   "caseoh raging",
+   "caseoh live"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "CaseOh decides to ignore an uninvited visitor during his latest horror stream playthrough.\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2970871707?t=1h55m7s\nGo support CaseOh, all credit to them.\n\n#shorts #funny #memes #caseoh",
+  "key": "2970871707@230",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Pretending nothing went wrong might be the only survival strategy he has left in these horror games.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "CaseOh",
+   "caseoh funny moments",
+   "caseoh horror game",
+   "caseoh clips",
+   "caseoh stream",
+   "twitch clips",
+   "caseoh raging",
+   "caseoh live",
+   "caseoh",
+   "case oh",
+   "shorts"
+  ]
+ },
+ {
+  "id": 3,
+  "source": "twitch_tastyteacups",
+  "creator": "tastyteacups",
+  "platform": "twitch_clip",
+  "video_id": "DreamyKitschySalamanderNotLikeThis-IX5wF2HHrcmr1PR9",
+  "video_title": "another key",
+  "url": "https://www.twitch.tv/tastyteacups/clip/DreamyKitschySalamanderNotLikeThis-IX5wF2HHrcmr1PR9",
+  "moment": "0:00",
+  "start": 0,
+  "end": 17.6,
+  "rank": 35.03,
+  "signal": "Twitch clip, 65,162 views (1,752/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "another key"
+  ],
+  "stream_age_h": 37.2,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.35,
+   "layout": "face34",
+   "test": "gap"
+  },
+  "council": {
+   "trend": 0.15,
+   "study": 0.25,
+   "analytics": 0.48,
+   "live": 0.19,
+   "script": 0.6,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.15,
+    "why": "tastyteacups clips pull 0 views/hour this week"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with tastyteacups"
+   },
+   "analytics": {
+    "score": 0.48,
+    "why": "no track record for tastyteacups on our channel yet; Twitch clip moments do 1.4x; no clear premise, may be visual-only; stream is 37h old"
+   },
+   "live": {
+    "score": 0.19,
+    "why": "Twitch clip at 1,752/h"
+   },
+   "script": {
+    "score": 0.6,
+    "why": "draft title: \"tastyteacups: \"Another Key\" 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-28T21:34:27Z",
+  "council_why": "tastyteacups' high live clip engagement and potential for breakout performance make this a strong pick.",
+  "post_utc": "2026-12-29 06:00",
+  "post_local": "Tue 01:00 AM ET",
+  "title": "tastyteacups Finds Another Key Mid Game 😭",
+  "hook": "ANOTHER KEY FOUND",
+  "context": "tastyteacups searches for escape items mid game",
+  "take": "Finding another key was supposed to unlock progress, but it just created another puzzle to solve.",
+  "summary": "tastyteacups discovers another mystery key while trying to make progress through the demo.",
+  "tiktok_caption": "tastyteacups discovers another key while trying to escape",
+  "hashtags": [
+   "#shorts",
+   "#clips",
+   "#funny"
+  ],
+  "tags": [
+   "tastyteacups",
+   "tastyteacups stream",
+   "tastyteacups clips",
+   "twitch clips",
+   "gaming moments",
+   "horror game",
+   "indie game",
+   "stream highlights"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "tastyteacups discovers another mystery key while trying to make progress through the demo.\n\nFull stream by tastyteacups: https://www.twitch.tv/tastyteacups/clip/DreamyKitschySalamanderNotLikeThis-IX5wF2HHrcmr1PR9\nGo support tastyteacups, all credit to them.\n\n#shorts #clips #funny #tastyteacups",
+  "key": "DreamyKitschySalamanderNotLikeThis-IX5wF2HHrcmr1PR9@0",
+  "permission": "auto-added: trending on Twitch (clipping policy not checked)",
+  "payoff": "At this point collecting extra keys is just postponing whatever monster is waiting in that hallway.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "tastyteacups",
+   "tastyteacups stream",
+   "tastyteacups clips",
+   "twitch clips",
+   "gaming moments",
+   "horror game",
+   "indie game",
+   "stream highlights",
+   "shorts"
+  ]
+ }
+]

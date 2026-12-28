@@ -1,0 +1,253 @@
+[
+ {
+  "id": 1,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "uYMHSpJm6RM",
+  "video_title": "PUSHING 700 ELO",
+  "url": "https://www.youtube.com/watch?v=uYMHSpJm6RM&t=1329s",
+  "moment": "22:09",
+  "start": 1323,
+  "end": 1353,
+  "rank": 38.89,
+  "signal": "chat went 5.0x its normal pace",
+  "signals": [
+   "chat spike"
+  ],
+  "quotes": [
+   "yo, 1v1 me jynxzi Ill cook you. I'll let you do rapid so you dont blunder as much (love your stream, ur the goat)",
+   "Yo",
+   "yoooo"
+  ],
+  "stream_age_h": 20.4,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.81,
+   "live": 0.55,
+   "script": 1.0,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Jynxzi clips pull 580 views/hour this week, up 1161% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.81,
+    "why": "Jynxzi clips spread 1.5x our typical clip; chat spike moments do 1.3x; has a spoken premise (bet/question/challenge); stream is 20h old"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 5.0x"
+   },
+   "script": {
+    "score": 1.0,
+    "why": "draft title: \"Jynxzi vs Hey 🔥\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-28T21:34:27Z",
+  "council_why": "High council score, strong analytics, and high chat engagement make this a standout moment.",
+  "post_utc": "2026-12-29 00:00",
+  "post_local": "Mon 07:00 PM ET",
+  "title": "Jynxzi yo, 1v1 me jynxzi Ill cook you. I'll le 🤯",
+  "hook": "YO, 1V1 ME JYNXZI ILL COOK YOU. I'LL LET",
+  "context": "Jynxzi live, PUSHING 700 ELO",
+  "take": "Keep your eyes on Jynxzi right here.",
+  "summary": "Jynxzi live: PUSHING 700 ELO",
+  "tiktok_caption": "Jynxzi in PUSHING 700 ELO.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "Jynxzi live, PUSHING 700 ELO\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=uYMHSpJm6RM&t=1329s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #ishowspeed #edit #shorts #kaicenat",
+  "key": "uYMHSpJm6RM@44",
+  "permission": "fan clipping tolerated; check for a Whop campaign"
+ },
+ {
+  "id": 2,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2970871707",
+  "video_title": "I guess we just cool with it",
+  "url": "https://www.twitch.tv/videos/2970871707?t=1h55m7s",
+  "moment": "1:55:07",
+  "start": 6901,
+  "end": 6931,
+  "rank": 47.03,
+  "signal": "Twitch clip, 3,386 views (204/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "I guess we just cool with it"
+  ],
+  "stream_age_h": 16.6,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.83,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "CaseOh clips pull 1,520 views/hour this week, up 3040% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.83,
+    "why": "CaseOh clips spread 2.0x our typical clip; has a spoken premise (bet/question/challenge); stream is 17h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 204/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At Guess We Just Cool 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-28T21:34:27Z",
+  "council_why": "CaseOh's recent surge in popularity and strong analytics suggest this could perform well.",
+  "post_utc": "2026-12-29 09:00",
+  "post_local": "Tue 04:00 AM ET",
+  "title": "CaseOh I guess we just cool with it 🤯",
+  "hook": "I GUESS WE JUST COOL WITH IT",
+  "context": "CaseOh live, I guess we just cool with it",
+  "take": "Nobody in the room saw this coming.",
+  "summary": "CaseOh live: I guess we just cool with it",
+  "tiktok_caption": "CaseOh in I guess we just cool with it.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "CaseOh live, I guess we just cool with it\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2970871707?t=1h55m7s\nGo support CaseOh, all credit to them.\n\n#caseoh #ishowspeed #edit #shorts #kaicenat",
+  "key": "2970871707@230",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)"
+ },
+ {
+  "id": 3,
+  "source": "twitch_tastyteacups",
+  "creator": "tastyteacups",
+  "platform": "twitch_clip",
+  "video_id": "DreamyKitschySalamanderNotLikeThis-IX5wF2HHrcmr1PR9",
+  "video_title": "another key",
+  "url": "https://www.twitch.tv/tastyteacups/clip/DreamyKitschySalamanderNotLikeThis-IX5wF2HHrcmr1PR9",
+  "moment": "0:00",
+  "start": 0,
+  "end": 17.6,
+  "rank": 35.03,
+  "signal": "Twitch clip, 65,162 views (1,752/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "another key"
+  ],
+  "stream_age_h": 37.2,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.35,
+   "layout": "face34",
+   "test": "gap"
+  },
+  "council": {
+   "trend": 0.15,
+   "study": 0.25,
+   "analytics": 0.48,
+   "live": 0.19,
+   "script": 0.6,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.15,
+    "why": "tastyteacups clips pull 0 views/hour this week"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with tastyteacups"
+   },
+   "analytics": {
+    "score": 0.48,
+    "why": "no track record for tastyteacups on our channel yet; Twitch clip moments do 1.4x; no clear premise, may be visual-only; stream is 37h old"
+   },
+   "live": {
+    "score": 0.19,
+    "why": "Twitch clip at 1,752/h"
+   },
+   "script": {
+    "score": 0.6,
+    "why": "draft title: \"tastyteacups: \"Another Key\" 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-28T21:34:27Z",
+  "council_why": "tastyteacups' high live clip engagement and potential for breakout performance make this a strong pick.",
+  "post_utc": "2026-12-29 06:00",
+  "post_local": "Tue 01:00 AM ET",
+  "title": "tastyteacups another key 🤯",
+  "hook": "ANOTHER KEY",
+  "context": "tastyteacups live, another key",
+  "take": "tastyteacups really thought this was a good idea.",
+  "summary": "tastyteacups live: another key",
+  "tiktok_caption": "tastyteacups in another key.",
+  "hashtags": [],
+  "tags": [],
+  "draft": true,
+  "writer": "template",
+  "description": "tastyteacups live, another key\n\nFull stream by tastyteacups: https://www.twitch.tv/tastyteacups/clip/DreamyKitschySalamanderNotLikeThis-IX5wF2HHrcmr1PR9\nGo support tastyteacups, all credit to them.\n\n#tastyteacups #ishowspeed #edit #shorts #kaicenat",
+  "key": "DreamyKitschySalamanderNotLikeThis-IX5wF2HHrcmr1PR9@0",
+  "permission": "auto-added: trending on Twitch (clipping policy not checked)"
+ }
+]
