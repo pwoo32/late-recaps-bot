@@ -1,28 +1,28 @@
 {
  "source_weight": {
-  "jynxzi": 2.68,
+  "jynxzi": 2.71,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.53,
+  "ishowspeed": 0.59,
   "stableronaldo": 0.31,
-  "caseoh": 2.21,
-  "xqc": 0.84,
-  "lacy": 0.99,
+  "caseoh": 2.18,
+  "xqc": 0.75,
+  "lacy": 0.94,
   "theburntpeanut": 0.76
  },
  "slot_weight": {
   "2": 0.67,
   "21": 2.42,
-  "8": 0.68,
+  "8": 0.66,
   "4": 0.7,
-  "22": 2.72,
-  "17": 2.64,
+  "22": 2.73,
+  "17": 2.68,
   "6": 1.13,
   "1": 0.31,
-  "5": 0.43,
-  "13": 1.65,
-  "20": 0.94,
+  "5": 0.41,
+  "13": 1.64,
+  "20": 0.96,
   "23": 0.76,
-  "0": 1.91
+  "0": 1.5
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -282,7 +282,10 @@
   "2969723826@368",
   "uYMHSpJm6RM@44",
   "2970871707@230",
-  "DreamyKitschySalamanderNotLikeThis-IX5wF2HHrcmr1PR9@0"
+  "DreamyKitschySalamanderNotLikeThis-IX5wF2HHrcmr1PR9@0",
+  "2969425201@1030",
+  "uYMHSpJm6RM@55",
+  "BlushingSpinelessPangolinM4xHeh-L6Hk2XCPsqF-2Ezd@0"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -5575,6 +5578,84 @@
     "script": 0.6,
     "audience": 0.5
    }
+  },
+  "2969425201@1030": {
+   "title": "Peanut Gets Wiped After Hutch Stays Silent \ud83d\ude2d",
+   "source": "theburntpeanut",
+   "post_utc": "2026-12-30 00:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "slow",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.68,
+    "live": 0.1,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "uYMHSpJm6RM@55": {
+   "title": "Jynxzi Blunders His Back Rank In 700 Elo Chess \ud83d\ude2d",
+   "source": "jynxzi",
+   "post_utc": "2026-12-30 06:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.2,
+    "beat": "slow",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "punch"
+   },
+   "council": {
+    "trend": 0.58,
+    "study": 0.25,
+    "analytics": 0.71,
+    "live": 0.55,
+    "script": 1.0,
+    "audience": 0.5
+   },
+   "video_id": "DgNNGi6zh_8",
+   "words": [
+    "back",
+    "blunders",
+    "board",
+    "chess",
+    "entire",
+    "knight",
+    "missed",
+    "pushing",
+    "rank"
+   ]
+  },
+  "BlushingSpinelessPangolinM4xHeh-L6Hk2XCPsqF-2Ezd@0": {
+   "title": "tastyteacups Shows Chat Her Eye Close Up \ud83d\udc41\ufe0f\ud83d\ude2d",
+   "source": "twitch_tastyteacups",
+   "post_utc": "2026-12-30 03:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "fast",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "beat"
+   },
+   "council": {
+    "trend": 0.15,
+    "study": 0.25,
+    "analytics": 0.78,
+    "live": 0.18,
+    "script": 0.6,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -5767,9 +5848,14 @@
  },
  "own_results": [
   {
+   "title": "xQc Tries a New Survival Game After Waking Up \ud83d\ude2d",
+   "views": 2,
+   "lift": 0.25
+  },
+  {
    "title": "Speed Meets Carmen From Hearts2Hearts In Korea \ud83d\ude2d",
-   "views": 138,
-   "lift": 17.25
+   "views": 139,
+   "lift": 17.38
   },
   {
    "title": "Jynxzi Explains His Goal To Become Grandmaster \ud83d\ude2d\u265f\ufe0f",
@@ -5873,8 +5959,8 @@
   },
   {
    "title": "Lacy Defends Yugi In The FaZe Courthouse \ud83d\ude2d",
-   "views": 23,
-   "lift": 2.88
+   "views": 25,
+   "lift": 3.12
   },
   {
    "title": "Jynxzi Prepares For Vegas Flight \u2708\ufe0f\ud83d\ude02",
@@ -5910,11 +5996,6 @@
    "title": "Peanut Finds Out If Lucia Got In \ud83d\udeaa\ud83d\udc40",
    "views": 6,
    "lift": 0.75
-  },
-  {
-   "title": "Jynxzi Tries Double Flanking In Legends Division \ud83d\ude2d",
-   "views": 38,
-   "lift": 4.75
   }
  ],
  "tiktok": {
@@ -5932,68 +6013,6 @@
   }
  },
  "chat_spikes": {
-  "EDX3lihPePU": [
-   {
-    "t": 4899,
-    "ratio": 10.2,
-    "msgs": 150,
-    "sample": [
-     "l",
-     "L",
-     "L",
-     "L",
-     "l"
-    ]
-   },
-   {
-    "t": 5439,
-    "ratio": 8.4,
-    "msgs": 55,
-    "sample": [
-     "w",
-     "w",
-     "w",
-     "L",
-     "w"
-    ]
-   },
-   {
-    "t": 19414,
-    "ratio": 7.4,
-    "msgs": 48,
-    "sample": [
-     "Pre-recorded????????",
-     "pre-recorded?????????/",
-     "Pre-recorded????????",
-     "pre-recorded?????????/",
-     "pre-recorded?????????/"
-    ]
-   },
-   {
-    "t": 27809,
-    "ratio": 7.0,
-    "msgs": 27,
-    "sample": [
-     "L",
-     "L",
-     "L",
-     "L",
-     "L"
-    ]
-   },
-   {
-    "t": 27329,
-    "ratio": 6.8,
-    "msgs": 33,
-    "sample": [
-     "yo babes where are you",
-     "Someone said you deserve that vape lmao",
-     "L phone phase",
-     "L vaperL vaper",
-     "L vaper"
-    ]
-   }
-  ],
   "nOi0TmZw6uM": [],
   "abL_jautDYI": [],
   "qU8mTPTxjE0": [
@@ -7026,7 +7045,8 @@
      "l"
     ]
    }
-  ]
+  ],
+  "zfU8zVKO7Ko": []
  },
  "edit": {
   "stats": {

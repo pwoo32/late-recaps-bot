@@ -1,0 +1,117 @@
+[
+ {
+  "niche": "streamer",
+  "label": "Streamer clips (Twitch/Kick/YouTube live)",
+  "videos": 127,
+  "channels": 101,
+  "median_vph_top25": 31167.9,
+  "median_views": 157087,
+  "p75_outlier": 51.4,
+  "small_channel_hit_rate": 0.576,
+  "top3_channel_share": 0.399,
+  "median_engagement": 0.0147,
+  "shorts_rpm": 0.02,
+  "campaign_cpm": 2.0,
+  "reuse_risk": 0.35,
+  "est_earn_per_clip_shorts": 3.14,
+  "est_earn_per_clip_campaign": 314.17,
+  "payout_per_1k": 2.02,
+  "top_videos": [
+   {
+    "id": "ym6xk7hh5cc",
+    "url": "https://www.youtube.com/shorts/ym6xk7hh5cc",
+    "title": "Speed GAVE UP on it but He DIDN'T\u2764\ufe0f\u200d\ud83e\ude79\u2764\ufe0f\u200d\ud83e\ude79",
+    "channel_id": "UCT2XojFAea6rQWgSYHXM7nA",
+    "channel": "SpeedShor7s",
+    "published": "2026-12-27T15:49:58Z",
+    "tags": [],
+    "seconds": 75,
+    "views": 26151442,
+    "hours": 51.0,
+    "views_per_hour": 512290.6,
+    "engagement": 0.0258,
+    "channel_subs": 1080000,
+    "outlier": 24.21
+   },
+   {
+    "id": "v1l5n51wlaQ",
+    "url": "https://www.youtube.com/shorts/v1l5n51wlaQ",
+    "title": "Speed thought they were trolling him but... \ud83d\ude2d\u2764\ufe0f",
+    "channel_id": "UCjcZfaPzpgifneY4aZgLGrQ",
+    "channel": "deagzzzshorts",
+    "published": "2026-12-28T16:36:59Z",
+    "tags": [
+     "ishowspeed",
+     "ishowspeed edits",
+     "edits"
+    ],
+    "seconds": 54,
+    "views": 6058083,
+    "hours": 26.3,
+    "views_per_hour": 230657.2,
+    "engagement": 0.0367,
+    "channel_subs": 7230000,
+    "outlier": 0.84
+   },
+   {
+    "id": "F5KEY7BlUG4",
+    "url": "https://www.youtube.com/shorts/F5KEY7BlUG4",
+    "title": "W Unc Speed \ud83e\udd79\u2764\ufe0f\u200d\ud83e\ude79",
+    "channel_id": "UCNx3YwJ63XQljP6KgJ_94jw",
+    "channel": "Speededitshorts",
+    "published": "2026-12-27T17:37:01Z",
+    "tags": [
+     "Ishowspeed",
+     "South Korea",
+     "motivation"
+    ],
+    "seconds": 43,
+    "views": 8034458,
+    "hours": 49.3,
+    "views_per_hour": 163090.2,
+    "engagement": 0.0502,
+    "channel_subs": 562000,
+    "outlier": 14.3
+   },
+   {
+    "id": "DKiBcTXlWzo",
+    "url": "https://www.youtube.com/shorts/DKiBcTXlWzo",
+    "title": "Speed Fell Asleep During His Stream With K-pop Star Minnie \ud83d\ude2d\u2764\ufe0f\u200d\ud83e\ude79",
+    "channel_id": "UCizbjdVRrT_lw85kV7iRUAQ",
+    "channel": "Liu Clipper",
+    "published": "2026-12-27T00:39:00Z",
+    "tags": [],
+    "seconds": 24,
+    "views": 8935453,
+    "hours": 66.2,
+    "views_per_hour": 134913.8,
+    "engagement": 0.0099,
+    "channel_subs": 275000,
+    "outlier": 32.49
+   },
+   {
+    "id": "Yzh7zBU70EY",
+    "url": "https://www.youtube.com/shorts/Yzh7zBU70EY",
+    "title": "That Was Not Cr7\ud83d\ude02 #ishowspeed #edit",
+    "channel_id": "UCnFa5uXAsT6Np0ssfwaFZvw",
+    "channel": "wklerClips",
+    "published": "2026-12-28T17:36:44Z",
+    "tags": [],
+    "seconds": 39,
+    "views": 2360406,
+    "hours": 25.3,
+    "views_per_hour": 93412.6,
+    "engagement": 0.0061,
+    "channel_subs": 1060000,
+    "outlier": 2.23
+   }
+  ],
+  "score_parts": {
+   "demand": 1.0,
+   "money": 1.0,
+   "breakout": 1.0,
+   "safety": 0.65
+  },
+  "score": 94.8
+ }
+]

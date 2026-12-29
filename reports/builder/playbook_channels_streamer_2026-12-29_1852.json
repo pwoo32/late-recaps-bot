@@ -1,0 +1,338 @@
+{
+ "study_run": "channels_streamer_2026-12-29_1852",
+ "median_seconds": 27,
+ "length": [
+  {
+   "bucket": "0-15s",
+   "videos": 129,
+   "channels": 5,
+   "median_views": 638410,
+   "median_lift": 1.05
+  },
+  {
+   "bucket": "15-30s",
+   "videos": 153,
+   "channels": 10,
+   "median_views": 551600,
+   "median_lift": 0.94
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 131,
+   "channels": 7,
+   "median_views": 437535,
+   "median_lift": 0.76
+  },
+  {
+   "bucket": "45-60s",
+   "videos": 80,
+   "channels": 5,
+   "median_views": 3625165,
+   "median_lift": 2.72
+  }
+ ],
+ "cadence_median": 1.1099999999999999,
+ "cadence_p75": 1.8825,
+ "top_hours": [
+  [
+   0,
+   3.494192031187884
+  ],
+  [
+   5,
+   1.913221070386393
+  ],
+  [
+   9,
+   1.6542886804424113
+  ],
+  [
+   12,
+   1.5610021175490427
+  ]
+ ],
+ "hashtags": [
+  [
+   "#shorts",
+   297
+  ],
+  [
+   "#kaicenat",
+   247
+  ],
+  [
+   "#ishowspeed",
+   182
+  ],
+  [
+   "#edit",
+   160
+  ],
+  [
+   "#rakai",
+   86
+  ],
+  [
+   "#funny",
+   65
+  ],
+  [
+   "#memes",
+   52
+  ],
+  [
+   "#viral",
+   51
+  ],
+  [
+   "#fyp",
+   51
+  ],
+  [
+   "#trending",
+   50
+  ],
+  [
+   "#clips",
+   50
+  ],
+  [
+   "#funnymemes",
+   49
+  ]
+ ],
+ "hooks": [
+  [
+   "bro was not",
+   2
+  ],
+  [
+   "kai cenat found",
+   2
+  ],
+  [
+   "this is why",
+   2
+  ]
+ ],
+ "title_chars": 46,
+ "title_cmp": {
+  "emoji": [
+   0.95,
+   0.93
+  ],
+  "question": [
+   0.06,
+   0.04
+  ],
+  "exclaim": [
+   0.3,
+   0.27
+  ],
+  "number": [
+   0.07,
+   0.13
+  ],
+  "quote": [
+   0.0,
+   0.02
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.0
+  ]
+ },
+ "sources": [
+  [
+   "kai cenat",
+   123
+  ],
+  [
+   "ishowspeed",
+   65
+  ],
+  [
+   "rakai",
+   62
+  ],
+  [
+   "avengers",
+   39
+  ],
+  [
+   "tota",
+   30
+  ],
+  [
+   "duke dennis",
+   20
+  ],
+  [
+   "fanum",
+   15
+  ],
+  [
+   "jamal",
+   12
+  ],
+  [
+   "spider man",
+   11
+  ],
+  [
+   "meme",
+   11
+  ],
+  [
+   "crazy",
+   11
+  ],
+  [
+   "christmas",
+   10
+  ],
+  [
+   "gta 6",
+   10
+  ],
+  [
+   "lacy",
+   8
+  ],
+  [
+   "reece",
+   8
+  ]
+ ],
+ "winners": [
+  {
+   "title": "Jamal Officially Did The CHINA DANCE In China! \ud83e\udd23\ud83c\udde8\ud83c\uddf3",
+   "views": 114036006,
+   "lift": 665.1,
+   "seconds": 47,
+   "channel": "Insane"
+  },
+  {
+   "title": "Mateo\u2019s Aura Is on Another Level \ud83e\udd76\ud83d\udd25",
+   "views": 23379894,
+   "lift": 136.4,
+   "seconds": 33,
+   "channel": "Insane"
+  },
+  {
+   "title": "Is This Really Magic?\ud83d\ude10 #kaicenat #magic #magician #iphone #tesla #tricks",
+   "views": 20132748,
+   "lift": 117.4,
+   "seconds": 26,
+   "channel": "Insane"
+  },
+  {
+   "title": "Imagine If They Had Given Joe a Chance\u2026 \ud83d\ude2d\ud83d\udc94",
+   "views": 18934858,
+   "lift": 110.4,
+   "seconds": 37,
+   "channel": "Insane"
+  },
+  {
+   "title": "Bro Learned His Lesson VERY Well \ud83d\ude02#ishowspeed #edit",
+   "views": 10846548,
+   "lift": 92.2,
+   "seconds": 32,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "What if the Jupiter Incident Was Just a DREAM? \u2764\ufe0f\u200d\ud83e\ude79\ud83c\udf84",
+   "views": 14990093,
+   "lift": 87.4,
+   "seconds": 46,
+   "channel": "Insane"
+  },
+  {
+   "title": "All They Had to Do Was Accept Joe\u2026 \ud83e\udd40\ud83d\udc94",
+   "views": 14253804,
+   "lift": 83.1,
+   "seconds": 57,
+   "channel": "Insane"
+  },
+  {
+   "title": "THEY ALL CAME HOME! \ud83e\udd79\u2764\ufe0f",
+   "views": 13729781,
+   "lift": 80.1,
+   "seconds": 57,
+   "channel": "Insane"
+  },
+  {
+   "title": "Kai Cenat\u2019s Cameraman Has WAY Too Much Aura \ud83d\ude2d\ud83d\udc80",
+   "views": 40083515,
+   "lift": 79.3,
+   "seconds": 10,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Merry Christmas, I love you all! \ud83c\udf84\u2764\ufe0f",
+   "views": 12596613,
+   "lift": 73.5,
+   "seconds": 50,
+   "channel": "Insane"
+  },
+  {
+   "title": "Speed Lost His Shoes But His Fan Did Something Amazing \u2764\ufe0f#ishowspeed #edit",
+   "views": 7308276,
+   "lift": 62.1,
+   "seconds": 32,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Speed Tried to Meet the German President \ud83d\ude02#ishowspeed #edit",
+   "views": 6509806,
+   "lift": 55.3,
+   "seconds": 31,
+   "channel": "speed zone 313"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "speed zone 313",
+   "age_months": 5.6,
+   "median_views": 117657,
+   "views_30d": 62386295,
+   "uploads_per_day": 1.97
+  },
+  {
+   "name": "GoalOrvion",
+   "age_months": 1.5,
+   "median_views": 62500,
+   "views_30d": 52353102,
+   "uploads_per_day": 1.61
+  },
+  {
+   "name": "JZBN",
+   "age_months": 4.4,
+   "median_views": 70252,
+   "views_30d": 40008793,
+   "uploads_per_day": 1.02
+  },
+  {
+   "name": "MikiRants",
+   "age_months": 1.1,
+   "median_views": 183717,
+   "views_30d": 37915085,
+   "uploads_per_day": 0.81
+  },
+  {
+   "name": "Stream Rush",
+   "age_months": 7.7,
+   "median_views": 100739,
+   "views_30d": 25566448,
+   "uploads_per_day": 0.76
+  },
+  {
+   "name": "LGDRY-HQ",
+   "age_months": 6.0,
+   "median_views": 37870,
+   "views_30d": 23069345,
+   "uploads_per_day": 1.6
+  }
+ ],
+ "benchmark_median_views": 38740
+}

@@ -1,0 +1,336 @@
+[
+ {
+  "id": 1,
+  "source": "theburntpeanut",
+  "creator": "TheBurntPeanut",
+  "platform": "twitch",
+  "video_id": "2969425201",
+  "video_title": "Hutch got snuck up on and executed.. said NOTHING about it until P was dead 5 seconds later. COMMS?!",
+  "url": "https://www.twitch.tv/videos/2969425201?t=8h35m18s",
+  "moment": "8:35:18",
+  "start": 30912,
+  "end": 30942,
+  "rank": 17.28,
+  "signal": "Twitch clip, 694 views (31/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Hutch got snuck up on and executed.. said NOTHING about it until P was dead 5 seconds later. COMMS?!"
+  ],
+  "stream_age_h": 22.4,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.68,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Peanut clips pull 1,049 views/hour this week, up 2098% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Peanut"
+   },
+   "analytics": {
+    "score": 0.68,
+    "why": "Peanut clips spread 1.1x our typical clip; has a spoken premise (bet/question/challenge); stream is 22h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 31/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Peanut Can't Hold It In 😭\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-29T18:53:28Z",
+  "council_why": "Peanut's clips have a strong trend with high views, and the moment has a clear premise. The stream is relatively fresh, which could drive more views.",
+  "post_utc": "2026-12-30 00:00",
+  "post_local": "Tue 07:00 PM ET",
+  "title": "Peanut Can't Hold It In 😭",
+  "hook": "WAIT FOR IT",
+  "context": "TheBurntPeanut live",
+  "take": "",
+  "summary": "TheBurntPeanut live.",
+  "tiktok_caption": "Peanut reacts during a live stream.",
+  "hashtags": [
+   "#theburntpeanut",
+   "#funny"
+  ],
+  "tags": [
+   "theburntpeanut",
+   "burnt peanut",
+   "the burnt peanut",
+   "peanut",
+   "peanut clips",
+   "streamer clips"
+  ],
+  "draft": false,
+  "writer": "free",
+  "description": "TheBurntPeanut live.\n\nFull stream by TheBurntPeanut: https://www.twitch.tv/videos/2969425201?t=8h35m18s\nGo support TheBurntPeanut, all credit to them.\n\n#theburntpeanut #funny #burntpeanut #shorts",
+  "key": "2969425201@1030",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "transcript",
+  "upload_tags": [
+   "theburntpeanut",
+   "burnt peanut",
+   "the burnt peanut",
+   "peanut",
+   "peanut clips",
+   "streamer clips",
+   "shorts"
+  ],
+  "held": "script agent: no take"
+ },
+ {
+  "id": 2,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "uYMHSpJm6RM",
+  "video_title": "PUSHING 700 ELO",
+  "url": "https://www.youtube.com/watch?v=uYMHSpJm6RM&t=1659s",
+  "moment": "27:39",
+  "start": 1653,
+  "end": 1683,
+  "rank": 27.57,
+  "signal": "1 timestamp comments, 0 likes; chat went 3.9x its normal pace",
+  "signals": [
+   "comments",
+   "chat spike"
+  ],
+  "quotes": [
+   "KNIGHT F6 BRO"
+  ],
+  "stream_age_h": 41.7,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.2,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "punch"
+  },
+  "council": {
+   "trend": 0.58,
+   "study": 0.25,
+   "analytics": 0.71,
+   "live": 0.55,
+   "script": 1.0,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.58,
+    "why": "Jynxzi clips pull 1,944 views/hour this week, up 216% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.71,
+    "why": "Jynxzi clips spread 1.4x our typical clip; chat spike moments do 1.3x; has a spoken premise (bet/question/challenge); stream is 42h old"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 3.9x, 1 timestamp comments, 0 likes"
+   },
+   "script": {
+    "score": 1.0,
+    "why": "draft title: \"Jynxzi And Rook Go Crazy 🔥\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-29T18:53:28Z",
+  "council_why": "Jynxzi's clips are performing exceptionally well, with a significant increase in views. The moment has a clear premise and the stream is not too old.",
+  "post_utc": "2026-12-30 06:00",
+  "post_local": "Wed 01:00 AM ET",
+  "title": "Jynxzi Blunders His Back Rank In 700 Elo Chess 😭",
+  "hook": "HE MISSED THE ENTIRE BOARD",
+  "context": "Jynxzi pushing 700 Elo in chess",
+  "take": "He spent two minutes calculating the easiest bishop trade before instantly forgetting how back ranks work.",
+  "summary": "Jynxzi calculates a bishop trade while pushing 700 Elo in chess and immediately blunders his back rank.",
+  "tiktok_caption": "Jynxzi completely misses the board while pushing 700 Elo in chess",
+  "hashtags": [
+   "#shorts",
+   "#jynxzi",
+   "#clips"
+  ],
+  "tags": [
+   "Jynxzi",
+   "Jynxzi chess",
+   "700 elo chess",
+   "Jynxzi blunder",
+   "chess blunder",
+   "Jynxzi funny moments",
+   "Jynxzi stream",
+   "chess.com",
+   "Jynxzi clips"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Jynxzi calculates a bishop trade while pushing 700 Elo in chess and immediately blunders his back rank.\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=uYMHSpJm6RM&t=1659s\nGo support Jynxzi, all credit to them.\n\n#shorts #jynxzi #clips",
+  "key": "uYMHSpJm6RM@55",
+  "permission": "fan clipping tolerated; check for a Whop campaign",
+  "payoff": "He called checkmate three moves early and walked straight into the simplest trap on the board.",
+  "aside": "He completely missed Knight F6 covering the square.",
+  "aside_after": "take the bishop? Yeah",
+  "script_source": "transcript",
+  "upload_tags": [
+   "Jynxzi",
+   "Jynxzi chess",
+   "700 elo chess",
+   "Jynxzi blunder",
+   "chess blunder",
+   "Jynxzi funny moments",
+   "Jynxzi stream",
+   "chess.com",
+   "Jynxzi clips",
+   "jynxzi",
+   "shorts"
+  ],
+  "youtube_id": "DgNNGi6zh_8"
+ },
+ {
+  "id": 3,
+  "source": "twitch_tastyteacups",
+  "creator": "tastyteacups",
+  "platform": "twitch_clip",
+  "video_id": "BlushingSpinelessPangolinM4xHeh-L6Hk2XCPsqF-2Ezd",
+  "video_title": "you guys wana see my eyeball?",
+  "url": "https://www.twitch.tv/tastyteacups/clip/BlushingSpinelessPangolinM4xHeh-L6Hk2XCPsqF-2Ezd",
+  "moment": "0:00",
+  "start": 0,
+  "end": 19.4,
+  "rank": 34.98,
+  "signal": "Twitch clip, 20,043 views (1,663/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "you guys wana see my eyeball?"
+  ],
+  "stream_age_h": 12.1,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "fast",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "beat"
+  },
+  "council": {
+   "trend": 0.15,
+   "study": 0.25,
+   "analytics": 0.78,
+   "live": 0.18,
+   "script": 0.6,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.15,
+    "why": "tastyteacups clips pull 0 views/hour this week"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with tastyteacups"
+   },
+   "analytics": {
+    "score": 0.78,
+    "why": "no track record for tastyteacups on our channel yet; Twitch clip moments do 1.4x; has a spoken premise (bet/question/challenge); stream is 12h old"
+   },
+   "live": {
+    "score": 0.18,
+    "why": "Twitch clip at 1,663/h"
+   },
+   "script": {
+    "score": 0.6,
+    "why": "draft title: \"tastyteacups: \"You Guys Wana See My Eyeball?\" 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-29T18:53:28Z",
+  "council_why": "tastyteacups' clip has a clear and intriguing premise, which could attract viewers. Although the clip is older, the premise is strong enough to potentially gain more views.",
+  "post_utc": "2026-12-30 03:00",
+  "post_local": "Tue 10:00 PM ET",
+  "title": "tastyteacups Shows Chat Her Eye Close Up 👁️😭",
+  "hook": "DID SHE REALLY DO THAT?",
+  "context": "tastyteacups streaming live with viewers",
+  "take": "Offering an extreme close-up to stream viewers is always risky, but nobody expected an eyeball inspection.",
+  "summary": "tastyteacups asks chat if they want to see her eyeball during a live stream. See the unexpected stream moment unfold.",
+  "tiktok_caption": "tastyteacups gives chat the ultimate eyeball close up on live stream",
+  "hashtags": [
+   "#shorts",
+   "#viral",
+   "#clips"
+  ],
+  "tags": [
+   "tastyteacups",
+   "tastyteacups clips",
+   "twitch clips",
+   "streamer moments",
+   "funny stream clips",
+   "eyeball stream",
+   "live stream",
+   "trending clips"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "tastyteacups asks chat if they want to see her eyeball during a live stream. See the unexpected stream moment unfold.\n\nFull stream by tastyteacups: https://www.twitch.tv/tastyteacups/clip/BlushingSpinelessPangolinM4xHeh-L6Hk2XCPsqF-2Ezd\nGo support tastyteacups, all credit to them.\n\n#shorts #viral #clips #tastyteacups",
+  "key": "BlushingSpinelessPangolinM4xHeh-L6Hk2XCPsqF-2Ezd@0",
+  "permission": "auto-added: trending on Twitch (clipping policy not checked)",
+  "payoff": "Holding a camera that close to a live stream is pure chaotic energy.",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "tastyteacups",
+   "tastyteacups clips",
+   "twitch clips",
+   "streamer moments",
+   "funny stream clips",
+   "eyeball stream",
+   "live stream",
+   "trending clips",
+   "shorts"
+  ]
+ }
+]
