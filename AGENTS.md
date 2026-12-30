@@ -1,7 +1,7 @@
 # AGENTS.md: how to run and change the Late Recaps bot
 
 Instructions for any coding agent (OpenAI Codex, Claude Code, others) working in this repo. Read this first, then
-`README.md` for the long version of each part.
+`HANDOFF.md` for where things stand and what to do next, and `README.md` for the long version of each part.
 
 ## What this is
 
@@ -35,6 +35,8 @@ posted.** If clips are being held, fix the writer (usually a missing or failing 
 | `sources.py` | Creators we clip, where their footage lives, and `crowd` (saturation penalty) |
 | `agent.py`, `channel_agent.py`, `niches.py` | Trend scan and channel study reports |
 | `channel_activity_agent.py` | Comment replies, first comments and community post drafts; runs in the cloud daily run after the review; drafts only until the repo variable `ACTIVITY_POST` is `true` |
+| `tests/test_core.py` | Offline unit tests of the pure logic (tuner, jump cuts, cold open, post slots, gates) |
+| `tools/check.sh` | Syntax check + tests: run before every push. The "Checks" workflow runs it on every PR |
 | `cloud_setup.py` | Copies the PC's keys and sign-in tokens into the GitHub repo secrets |
 | `reports/` | Every run's output, committed by the workflow. `reports/builder/state.json` is the bot's memory |
 | `.github/workflows/daily.yml` | The schedule: daily run ~7 AM ET with backups through the day |
@@ -104,10 +106,35 @@ Never print, log or commit a secret or token. OAuth tokens live in `~/.config/cl
 - **Copyright claim**: the review report names the clip. Its stream is added to `claimed_streams` in `state.json`
   and is never clipped again.
 
+## Where to make common changes
+
+| You want to change | Look here |
+|---|---|
+| How many Shorts post a day | repo variable `MAX_POSTS` (default 3, set in the "Build, cut and post" step of `daily.yml`) |
+| Which moment gets clipped | `channel_builder.rank_moments`, `council.py`, creator weights in `state.json` (written by the review) |
+| Titles, hooks, narrator lines | the prompt in `script_agent.py` (search for "Most of our views come from YouTube search") |
+| The edit (framing, zooms, captions, cold open) | `channel_builder.cmd_cut`; add a testable option to `tuner.PARAMS` rather than hard-coding it |
+| When clips post | `channel_builder.post_slots` and `slot_weight` / `review.hour_score` in `state.json` |
+| What blocks a clip from posting | `channel_builder.clip_problem` and `originality.py` (don't weaken, see above) |
+| What the daily review measures | `review_agent.py`; its newest output is `reports/review_*/report.md` (read this first for performance) |
+
+## Things to know before you edit
+
+- `builder.log`, `review.log`, `activity.log` and everything under `reports/` are written by the workflow and are
+  large. Read them with `tail`/`grep`, never whole, and never hand-edit them or `reports/builder/state.json` in a PR
+  (the next run overwrites it and your PR will conflict with the daily commits).
+- The edit tuner (`tuner.py`) A/B tests each setting on clips 2 and 3 of the day and switches the default once an
+  option wins on 3+ clips. To try a new edit idea, add it to `tuner.PARAMS` with the current behaviour as the
+  default, so the channel's own numbers decide.
+- Importing the modules needs only `requests`; the heavy dependencies (whisper, voices, Google client) load inside
+  the functions that use them. Keep it that way so the tests stay fast and offline.
+
 ## Making changes
 
 - Work on a branch and open a pull request. The workflow commits run reports straight to `main`, so pull first.
-- Check syntax before pushing: `python -m py_compile *.py`.
+- Run `bash tools/check.sh` before pushing (syntax + `python -m unittest discover -s tests`). Add a test in
+  `tests/test_core.py` for any new pure function.
 - Test a change with a dry run of the workflow on your branch (`gh workflow run daily.yml --ref <branch> -f post=false`).
+  It commits that run's reports and `state.json` to the branch, so use a throwaway copy of your branch.
 - Keep `README.md` in step with any change to commands, secrets or behaviour, and update this file too.
 - Add or drop creators in `sources.py`. Use `"permission": "blocked"` to stop clipping someone.
