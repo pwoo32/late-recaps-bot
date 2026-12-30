@@ -1,7 +1,7 @@
 # AGENTS.md: how to run and change the Late Recaps bot
 
 Instructions for any coding agent (OpenAI Codex, Claude Code, others) working in this repo. Read this first, then
-`README.md` for the long version of each part.
+`HANDOFF.md` for where things stand and what to do next, and `README.md` for the long version of each part.
 
 ## What this is
 
@@ -135,5 +135,6 @@ Never print, log or commit a secret or token. OAuth tokens live in `~/.config/cl
 - Run `bash tools/check.sh` before pushing (syntax + `python -m unittest discover -s tests`). Add a test in
   `tests/test_core.py` for any new pure function.
 - Test a change with a dry run of the workflow on your branch (`gh workflow run daily.yml --ref <branch> -f post=false`).
+  It commits that run's reports and `state.json` to the branch, so use a throwaway copy of your branch.
 - Keep `README.md` in step with any change to commands, secrets or behaviour, and update this file too.
 - Add or drop creators in `sources.py`. Use `"permission": "blocked"` to stop clipping someone.
