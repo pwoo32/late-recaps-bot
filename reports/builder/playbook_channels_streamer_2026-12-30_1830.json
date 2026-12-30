@@ -1,0 +1,342 @@
+{
+ "study_run": "channels_streamer_2026-12-30_1830",
+ "median_seconds": 24,
+ "length": [
+  {
+   "bucket": "0-15s",
+   "videos": 132,
+   "channels": 6,
+   "median_views": 659946,
+   "median_lift": 0.99
+  },
+  {
+   "bucket": "15-30s",
+   "videos": 188,
+   "channels": 10,
+   "median_views": 542813,
+   "median_lift": 0.93
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 93,
+   "channels": 7,
+   "median_views": 500899,
+   "median_lift": 0.99
+  },
+  {
+   "bucket": "45-60s",
+   "videos": 77,
+   "channels": 4,
+   "median_views": 656553,
+   "median_lift": 1.47
+  }
+ ],
+ "cadence_median": 0.9750000000000001,
+ "cadence_p75": 1.8625,
+ "top_hours": [
+  [
+   0,
+   3.3412955073805013
+  ],
+  [
+   20,
+   1.617017164370759
+  ],
+  [
+   9,
+   1.506821769681381
+  ],
+  [
+   5,
+   1.4873852337965858
+  ]
+ ],
+ "hashtags": [
+  [
+   "#ishowspeed",
+   273
+  ],
+  [
+   "#shorts",
+   251
+  ],
+  [
+   "#edit",
+   239
+  ],
+  [
+   "#kaicenat",
+   231
+  ],
+  [
+   "#rakai",
+   88
+  ],
+  [
+   "#funny",
+   53
+  ],
+  [
+   "#viral",
+   51
+  ],
+  [
+   "#fyp",
+   51
+  ],
+  [
+   "#memes",
+   51
+  ],
+  [
+   "#trending",
+   50
+  ],
+  [
+   "#clips",
+   50
+  ],
+  [
+   "#funnymemes",
+   49
+  ]
+ ],
+ "hooks": [
+  [
+   "ishowspeed gets shocked",
+   2
+  ],
+  [
+   "bro was not",
+   2
+  ],
+  [
+   "kai cenat found",
+   2
+  ],
+  [
+   "bro actually risked",
+   2
+  ]
+ ],
+ "title_chars": 49,
+ "title_cmp": {
+  "emoji": [
+   0.96,
+   0.87
+  ],
+  "question": [
+   0.01,
+   0.06
+  ],
+  "exclaim": [
+   0.34,
+   0.25
+  ],
+  "number": [
+   0.09,
+   0.11
+  ],
+  "quote": [
+   0.0,
+   0.02
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.0
+  ]
+ },
+ "sources": [
+  [
+   "ishowspeed",
+   159
+  ],
+  [
+   "kaicenat",
+   111
+  ],
+  [
+   "ishowspeed edit",
+   95
+  ],
+  [
+   "rakai",
+   54
+  ],
+  [
+   "avengers",
+   41
+  ],
+  [
+   "duke dennis",
+   21
+  ],
+  [
+   "spiderman",
+   15
+  ],
+  [
+   "fanum",
+   15
+  ],
+  [
+   "jamal",
+   15
+  ],
+  [
+   "tota",
+   14
+  ],
+  [
+   "agent",
+   11
+  ],
+  [
+   "meme",
+   10
+  ],
+  [
+   "gta 6",
+   10
+  ],
+  [
+   "christmas",
+   9
+  ],
+  [
+   "ronaldo",
+   8
+  ]
+ ],
+ "winners": [
+  {
+   "title": "IShowSpeed Gets SHOCKED by INSANE HUMANOID ROBOTS in China! \ud83e\udd2f\ud83e\udd16",
+   "views": 33835693,
+   "lift": 853.8,
+   "seconds": 60,
+   "channel": "Speedyshorts"
+  },
+  {
+   "title": "IShowSpeed KICKS a Chinese Robot\u2026 BUT IT WON'T STAY DOWN! \ud83d\ude2d\ud83e\udd16",
+   "views": 17682592,
+   "lift": 446.2,
+   "seconds": 60,
+   "channel": "Speedyshorts"
+  },
+  {
+   "title": "Bro Learned His Lesson VERY Well \ud83d\ude02#ishowspeed #edit",
+   "views": 11033002,
+   "lift": 96.7,
+   "seconds": 32,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Kai Cenat\u2019s Cameraman Has WAY Too Much Aura \ud83d\ude2d\ud83d\udc80",
+   "views": 40823960,
+   "lift": 64.8,
+   "seconds": 10,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Speed Lost His Shoes But His Fan Did Something Amazing \u2764\ufe0f#ishowspeed #edit",
+   "views": 7312600,
+   "lift": 64.1,
+   "seconds": 32,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Speed Tried to Meet the German President \ud83d\ude02#ishowspeed #edit",
+   "views": 6761861,
+   "lift": 59.3,
+   "seconds": 31,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Speed Tried Mewing for the First Time \ud83d\udc80#ishowspeed #edit",
+   "views": 5338031,
+   "lift": 46.8,
+   "seconds": 21,
+   "channel": "speed zone 313"
+  },
+  {
+   "title": "Speed GAVE UP on it but He DIDN'T\u2764\ufe0f\u200d\ud83e\ude79\u2764\ufe0f\u200d\ud83e\ude79",
+   "views": 33734892,
+   "lift": 44.2,
+   "seconds": 75,
+   "channel": "SpeedShor7s"
+  },
+  {
+   "title": "Kai Cenat CAUGHT Santa With the GIFTS! \ud83d\ude02\ud83c\udf85",
+   "views": 27600771,
+   "lift": 43.8,
+   "seconds": 17,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "IShowSpeed TAKES ON a RANDOM GUY'S CALISTHENICS CHALLENGE in Hong Kong! \ud83d\ude2d\ud83d\udd25",
+   "views": 1719299,
+   "lift": 43.4,
+   "seconds": 60,
+   "channel": "Speedyshorts"
+  },
+  {
+   "title": "Kai Cenat Didn't Expect This YOYO Trick \ud83d\ude33",
+   "views": 26157239,
+   "lift": 41.5,
+   "seconds": 9,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "The Robots are gonna TAKE OVER\ud83d\ude2d\ud83e\udd16",
+   "views": 29469869,
+   "lift": 38.6,
+   "seconds": 50,
+   "channel": "SpeedShor7s"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "speed zone 313",
+   "age_months": 5.6,
+   "median_views": 114091,
+   "views_30d": 56453407,
+   "uploads_per_day": 1.96
+  },
+  {
+   "name": "GoalOrvion",
+   "age_months": 1.5,
+   "median_views": 60397,
+   "views_30d": 48527445,
+   "uploads_per_day": 1.6
+  },
+  {
+   "name": "JZBN",
+   "age_months": 4.4,
+   "median_views": 70287,
+   "views_30d": 40678810,
+   "uploads_per_day": 1.02
+  },
+  {
+   "name": "MikiRants",
+   "age_months": 1.1,
+   "median_views": 182307,
+   "views_30d": 39191174,
+   "uploads_per_day": 0.82
+  },
+  {
+   "name": "Stream Rush",
+   "age_months": 7.7,
+   "median_views": 106368,
+   "views_30d": 26605119,
+   "uploads_per_day": 0.75
+  },
+  {
+   "name": "LGDRY-HQ",
+   "age_months": 6.0,
+   "median_views": 37943,
+   "views_30d": 23744628,
+   "uploads_per_day": 1.55
+  }
+ ],
+ "benchmark_median_views": 39669
+}

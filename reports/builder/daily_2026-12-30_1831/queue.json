@@ -1,0 +1,328 @@
+[
+ {
+  "id": 1,
+  "source": "stableronaldo",
+  "creator": "Stable Ronaldo",
+  "platform": "twitch",
+  "video_id": "2971823171",
+  "video_title": "YouGoodMud ?",
+  "url": "https://www.twitch.tv/videos/2971823171?t=13h35m49s",
+  "moment": "13:35:49",
+  "start": 48943,
+  "end": 48973,
+  "rank": 21.88,
+  "signal": "Twitch clip, 20,194 views (779/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "YouGoodMud ?"
+  ],
+  "stream_age_h": 25.9,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.59,
+   "live": 0.14,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Ronaldo clips pull 1,278 views/hour this week, up 2557% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Ronaldo"
+   },
+   "analytics": {
+    "score": 0.59,
+    "why": "Ronaldo clips spread 0.8x our typical clip; has a spoken premise (bet/question/challenge); stream is 26h old"
+   },
+   "live": {
+    "score": 0.14,
+    "why": "Twitch clip at 779/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Ronaldo At YouGoodMud ? 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-30T18:31:36Z",
+  "council_why": "Ronaldo's clips have seen a massive increase in views, and the stream is relatively recent, making it a strong candidate.",
+  "post_utc": "2026-12-31 00:00",
+  "post_local": "Wed 07:00 PM ET",
+  "title": "Ronaldo Struggles During His Long Subathon Stream 😭",
+  "hook": "HE CANNOT HOLD IT IN",
+  "context": "Hour 13 of Ronaldo's marathon subathon",
+  "take": "Holding it in for the subathon timer seemed doable until hour thirteen broke his resolve completely.",
+  "summary": "Ronaldo struggles through hour thirteen of his subathon stream while trying to avoid bathroom breaks. Stable Ronaldo subathon stream highlights.",
+  "tiktok_caption": "Ronaldo reaching his breaking point at hour 13 of the subathon",
+  "hashtags": [
+   "#shorts",
+   "#stableronaldo",
+   "#clips"
+  ],
+  "tags": [
+   "Stable Ronaldo",
+   "Ronaldo subathon",
+   "YouGoodMud",
+   "Stable Ronaldo clips",
+   "Twitch clips",
+   "Ronaldo stream",
+   "FaZe Ronaldo",
+   "streamer moments"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Ronaldo struggles through hour thirteen of his subathon stream while trying to avoid bathroom breaks. Stable Ronaldo subathon stream highlights.\n\nFull stream by Stable Ronaldo: https://www.twitch.tv/videos/2971823171?t=13h35m49s\nGo support Stable Ronaldo, all credit to them.\n\n#shorts #stableronaldo #clips",
+  "key": "2971823171@1631",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Staying on camera this long never ends well for his dignity.",
+  "aside": "He promised chat he would avoid leaving his chair.",
+  "aside_after": "I have to pee again",
+  "script_source": "transcript",
+  "upload_tags": [
+   "Stable Ronaldo",
+   "Ronaldo subathon",
+   "YouGoodMud",
+   "Stable Ronaldo clips",
+   "Twitch clips",
+   "Ronaldo stream",
+   "FaZe Ronaldo",
+   "streamer moments",
+   "stableronaldo",
+   "stable ronaldo",
+   "shorts"
+  ],
+  "youtube_id": "YZxrqoCyI1k"
+ },
+ {
+  "id": 2,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2972785726",
+  "video_title": "YAYYY",
+  "url": "https://www.twitch.tv/videos/2972785726?t=1h48m6s",
+  "moment": "1:48:06",
+  "start": 6480,
+  "end": 6510,
+  "rank": 45.4,
+  "signal": "Twitch clip, 2,688 views (197/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "YAYYY"
+  ],
+  "stream_age_h": 13.7,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "fast",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "beat"
+  },
+  "council": {
+   "trend": 0.84,
+   "study": 0.25,
+   "analytics": 0.65,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.84,
+    "why": "CaseOh clips pull 4,419 views/hour this week, up 344% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.65,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; stream is 14h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 197/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At Yayyy 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-30T18:31:36Z",
+  "council_why": "CaseOh's clips are performing exceptionally well, and the stream is still quite recent, indicating potential for continued growth.",
+  "post_utc": "2026-12-31 06:00",
+  "post_local": "Thu 01:00 AM ET",
+  "title": "CaseOh At Yayyy 😱",
+  "hook": "WATCH HIS FACE",
+  "context": "CaseOh live: Yayyy",
+  "take": "",
+  "summary": "CaseOh during \"YAYYY\".",
+  "tiktok_caption": "CaseOh At Yayyy 😳 Did you see that coming?",
+  "hashtags": [
+   "#caseoh",
+   "#yayyy"
+  ],
+  "tags": [
+   "caseoh",
+   "case oh",
+   "yayyy",
+   "caseoh clips",
+   "streamer clips"
+  ],
+  "draft": false,
+  "writer": "free",
+  "description": "CaseOh during \"YAYYY\".\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2972785726?t=1h48m6s\nGo support CaseOh, all credit to them.\n\n#caseoh #yayyy #shorts",
+  "key": "2972785726@216",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Best moment of CaseOh's Yayyy so far, or not even close?",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "caseoh",
+   "case oh",
+   "yayyy",
+   "caseoh clips",
+   "streamer clips",
+   "shorts"
+  ]
+ },
+ {
+  "id": 3,
+  "source": "theburntpeanut",
+  "creator": "TheBurntPeanut",
+  "platform": "twitch",
+  "video_id": "2972643146",
+  "video_title": "shots from where?",
+  "url": "https://www.twitch.tv/videos/2972643146?t=2h31m14s",
+  "moment": "2:31:14",
+  "start": 9068,
+  "end": 9098,
+  "rank": 21.18,
+  "signal": "Twitch clip, 1,297 views (82/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "shots from where?"
+  ],
+  "stream_age_h": 15.7,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 2,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "caption_words"
+  },
+  "council": {
+   "trend": 0.33,
+   "study": 0.25,
+   "analytics": 0.71,
+   "live": 0.1,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 0.33,
+    "why": "Peanut clips pull 2,006 views/hour this week, up 87% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Peanut"
+   },
+   "analytics": {
+    "score": 0.71,
+    "why": "Peanut clips spread 1.1x our typical clip; has a spoken premise (bet/question/challenge); stream is 16h old"
+   },
+   "live": {
+    "score": 0.1,
+    "why": "Twitch clip at 82/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Peanut At Shots From Where? 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-30T18:31:36Z",
+  "council_why": "TheBurntPeanut's clips are gaining momentum, and the stream is also relatively recent, suggesting it could perform well.",
+  "post_utc": "2026-12-30 20:00",
+  "post_local": "Wed 03:00 PM ET",
+  "title": "Peanut At Shots From Where? 😱",
+  "hook": "WAIT FOR THE END",
+  "context": "TheBurntPeanut live: Shots From Where?",
+  "take": "",
+  "summary": "TheBurntPeanut during \"shots from where?\". shots from where?",
+  "tiktok_caption": "TheBurntPeanut At Shots From Where? 😳 Was this real?",
+  "hashtags": [
+   "#theburntpeanut",
+   "#shots"
+  ],
+  "tags": [
+   "theburntpeanut",
+   "burnt peanut",
+   "the burnt peanut",
+   "peanut",
+   "shots",
+   "peanut clips",
+   "streamer clips"
+  ],
+  "draft": false,
+  "writer": "free",
+  "description": "TheBurntPeanut during \"shots from where?\". shots from where?\n\nFull stream by TheBurntPeanut: https://www.twitch.tv/videos/2972643146?t=2h31m14s\nGo support TheBurntPeanut, all credit to them.\n\n#theburntpeanut #shots #burntpeanut #shorts",
+  "key": "2972643146@302",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Best moment of Peanut's Shots From Where? so far, or not even close?",
+  "aside": "",
+  "aside_after": "",
+  "script_source": "comments",
+  "upload_tags": [
+   "theburntpeanut",
+   "burnt peanut",
+   "the burnt peanut",
+   "peanut",
+   "shots",
+   "peanut clips",
+   "streamer clips",
+   "shorts"
+  ]
+ }
+]

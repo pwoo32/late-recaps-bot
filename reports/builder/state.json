@@ -1,28 +1,28 @@
 {
  "source_weight": {
-  "jynxzi": 2.71,
+  "jynxzi": 2.48,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.59,
+  "ishowspeed": 0.63,
   "stableronaldo": 0.31,
-  "caseoh": 2.18,
-  "xqc": 0.75,
-  "lacy": 0.94,
+  "caseoh": 2.16,
+  "xqc": 0.7,
+  "lacy": 0.91,
   "theburntpeanut": 0.76
  },
  "slot_weight": {
   "2": 0.67,
   "21": 2.42,
-  "8": 0.66,
+  "8": 0.65,
   "4": 0.7,
-  "22": 2.73,
-  "17": 2.68,
+  "22": 2.74,
+  "17": 2.71,
   "6": 1.13,
   "1": 0.31,
-  "5": 0.41,
-  "13": 1.64,
-  "20": 0.96,
+  "5": 0.4,
+  "13": 1.63,
+  "20": 0.98,
   "23": 0.76,
-  "0": 1.5
+  "0": 1.25
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -285,7 +285,10 @@
   "DreamyKitschySalamanderNotLikeThis-IX5wF2HHrcmr1PR9@0",
   "2969425201@1030",
   "uYMHSpJm6RM@55",
-  "BlushingSpinelessPangolinM4xHeh-L6Hk2XCPsqF-2Ezd@0"
+  "BlushingSpinelessPangolinM4xHeh-L6Hk2XCPsqF-2Ezd@0",
+  "2971823171@1631",
+  "2972785726@216",
+  "2972643146@302"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -5656,6 +5659,85 @@
     "script": 0.6,
     "audience": 0.5
    }
+  },
+  "2971823171@1631": {
+   "title": "Ronaldo Struggles During His Long Subathon Stream \ud83d\ude2d",
+   "source": "stableronaldo",
+   "post_utc": "2026-12-31 00:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "slow",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.59,
+    "live": 0.14,
+    "script": 0.35,
+    "audience": 0.5
+   },
+   "video_id": "YZxrqoCyI1k",
+   "words": [
+    "cannot",
+    "during",
+    "hold",
+    "hour",
+    "long",
+    "marathon",
+    "ronaldo's",
+    "struggles",
+    "subathon",
+    "yougoodmud"
+   ]
+  },
+  "2972785726@216": {
+   "title": "CaseOh At Yayyy \ud83d\ude31",
+   "source": "caseoh",
+   "post_utc": "2026-12-31 06:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "fast",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "beat"
+   },
+   "council": {
+    "trend": 0.84,
+    "study": 0.25,
+    "analytics": 0.65,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "2972643146@302": {
+   "title": "Peanut At Shots From Where? \ud83d\ude31",
+   "source": "theburntpeanut",
+   "post_utc": "2026-12-30 20:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "slow",
+    "caption_words": 2,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "caption_words"
+   },
+   "council": {
+    "trend": 0.33,
+    "study": 0.25,
+    "analytics": 0.71,
+    "live": 0.1,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -5848,6 +5930,11 @@
  },
  "own_results": [
   {
+   "title": "Jynxzi Tries Pushing A Pawn At 700 Elo \ud83d\ude2d\u265f\ufe0f",
+   "views": 7,
+   "lift": 0.88
+  },
+  {
    "title": "xQc Tries a New Survival Game After Waking Up \ud83d\ude2d",
    "views": 2,
    "lift": 0.25
@@ -5859,8 +5946,8 @@
   },
   {
    "title": "Jynxzi Explains His Goal To Become Grandmaster \ud83d\ude2d\u265f\ufe0f",
-   "views": 0,
-   "lift": 0.0
+   "views": 3,
+   "lift": 0.38
   },
   {
    "title": "Lacy Defends His Lamborghini Temerario \ud83d\ude2d\ud83d\ude97",
@@ -5869,8 +5956,8 @@
   },
   {
    "title": "Jynxzi Pleads For Drones On Match Point \ud83d\ude2d",
-   "views": 2,
-   "lift": 0.25
+   "views": 3,
+   "lift": 0.38
   },
   {
    "title": "xQc Proposes A Tracer 1v1 For Twitch CEO Crown \ud83d\ude2d",
@@ -5959,8 +6046,8 @@
   },
   {
    "title": "Lacy Defends Yugi In The FaZe Courthouse \ud83d\ude2d",
-   "views": 25,
-   "lift": 3.12
+   "views": 26,
+   "lift": 3.25
   },
   {
    "title": "Jynxzi Prepares For Vegas Flight \u2708\ufe0f\ud83d\ude02",
@@ -5991,11 +6078,6 @@
    "title": "Lacy Regrets Buying A $38 Drone \ud83d\ude2d",
    "views": 0,
    "lift": 0.0
-  },
-  {
-   "title": "Peanut Finds Out If Lucia Got In \ud83d\udeaa\ud83d\udc40",
-   "views": 6,
-   "lift": 0.75
   }
  ],
  "tiktok": {
@@ -6013,8 +6095,6 @@
   }
  },
  "chat_spikes": {
-  "nOi0TmZw6uM": [],
-  "abL_jautDYI": [],
   "qU8mTPTxjE0": [
    {
     "t": 34,
@@ -7046,7 +7126,9 @@
     ]
    }
   ],
-  "zfU8zVKO7Ko": []
+  "zfU8zVKO7Ko": [],
+  "QmMJgqAf_vk": [],
+  "vru1jO4CM70": []
  },
  "edit": {
   "stats": {
