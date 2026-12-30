@@ -246,9 +246,11 @@ jobs:
         if: steps.mode.outputs.skip != 'true' && steps.mode.outputs.mode == 'daily'
         run: |
           flag=--publish; [ "${{ steps.mode.outputs.post }}" = true ] || flag=
+          # Up to 3 Shorts a day (repo variable MAX_POSTS overrides). 84% of our views come from search, which grows with
+          # every clip we have up, and clips 2-3 are where the edit tuner tests its changes; at 1 a day it never tested.
           # memory log: the runner was being killed mid-cut; this shows whether RAM is what runs out
           (while sleep 60; do free -m | awk 'NR==2{print "[mem] used " $3 " MB of " $2 " MB"}'; done) & mem=$!
-          MAX_POSTS=1 python channel_builder.py run $flag --niche streamer --count 3 2>&1 | tee -a builder.log "$RUNNER_TEMP/run.log"; rc=${PIPESTATUS[0]}
+          MAX_POSTS="${{ vars.MAX_POSTS || 3 }}" python channel_builder.py run $flag --niche streamer --count 3 2>&1 | tee -a builder.log "$RUNNER_TEMP/run.log"; rc=${PIPESTATUS[0]}
           kill $mem 2>/dev/null || true
           exit $rc
 

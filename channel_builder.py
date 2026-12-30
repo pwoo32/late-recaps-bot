@@ -679,6 +679,7 @@ def write_daily(out_dir, queue, ranked, demand, niche, pb, trend_dir, study_dir,
               f"- **TikTok caption:** {c.get('tiktok_caption', '')}",
               f"- **Edit:** {c['recipe']['length']}s, punch {c['recipe']['punch']}, {c['recipe']['beat']} zooms, "
               f"{c['recipe']['caption_words']}-word captions, cut silences over {c['recipe']['gap']}s, {c['recipe']['layout']}"
+              + (f", {c['recipe']['cold_open']}s cold open" if c['recipe'].get('cold_open') else "")
               + (f" (testing {c['recipe']['test']})" if c['recipe'].get('test') else " (best settings so far)"),
               f"- **Permission:** {c['permission']}",
               f"- **Make it:** `python channel_builder.py cut {c['id']}` (or `publish` to cut and upload all)",
@@ -1055,6 +1056,44 @@ def zoom_beats(words, cuts, min_gap=1.5, max_gap=2.5, size=3):
             beats.append(t)
             last = t
     return beats
+
+
+def loudness(path, step=0.1, rate=8000):
+    """RMS level of the file's audio every `step` seconds (empty if it has no audio)."""
+    import array
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-vn", "-ac", "1", "-ar", str(rate), "-f", "s16le", "-"],
+                         capture_output=True).stdout
+    pcm = array.array("h", raw[:len(raw) // 2 * 2])
+    n = int(rate * step)
+    return [math.sqrt(sum(x * x for x in pcm[i:i + n]) / n) for i in range(0, len(pcm) - n + 1, n)]
+
+
+def cold_open_at(levels, dur, lo, hi, step=0.1, skip=()):
+    """Start of the loudest `dur`-second stretch between `lo` and `hi` seconds that doesn't overlap any (a, b) in
+    `skip` (the freeze frame), or None if there's no room. Loud = the reaction: the scream, the laugh, the crowd."""
+    w = max(1, round(dur / step))
+    best, at = None, None
+    for i in range(max(0, round(lo / step)), min(len(levels), round(hi / step)) - w + 1):
+        t = i * step
+        if any(t < b and t + dur > a for a, b in skip):
+            continue
+        v = sum(levels[i:i + w])
+        if best is None or v > best:
+            best, at = v, round(t, 2)
+    return at
+
+
+def add_cold_open(out, at, dur):
+    """Re-render `out` with `dur` seconds from `at` flashed at the start, so the first frame a swiper sees is the
+    moment itself, then the clip plays from the top (setup line and all)."""
+    tmp = out.with_name(out.stem + ".cold.mp4")
+    f = (f"[0:v]split[c0][c1];[c0]trim={at:.2f}:{at + dur:.2f},setpts=PTS-STARTPTS[cv];[c1]setpts=PTS-STARTPTS[mv];"
+         f"[0:a]asplit[d0][d1];[d0]atrim={at:.2f}:{at + dur:.2f},asetpts=PTS-STARTPTS,afade=t=out:st={dur - 0.08:.2f}:d=0.08[ca];"
+         f"[d1]asetpts=PTS-STARTPTS,afade=t=in:d=0.05[ma];[cv][ca][mv][ma]concat=n=2:v=1:a=1[v][a]")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(out), "-filter_complex", f, "-map", "[v]", "-map", "[a]",
+                    "-r", "30", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(tmp)], check=True)
+    tmp.replace(out)
 
 
 def whisper_model_dir(name):
@@ -1477,11 +1516,26 @@ def cmd_cut(args):
     cmd += ["-t", str(length + tail), "-r", "30", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(out)]
     subprocess.run(cmd, check=True)
+    # Cold open (edit tuner setting): flash the loudest second or two of the moment before the setup line, so the
+    # first thing a swiper sees is the reaction, not the narrator explaining. Only taken from after the opening
+    # line and before the payoff, never from the freeze frame, so it's always the stream itself.
+    cold = None
+    co = float(recipe.get("cold_open") or 0)
+    if co and has_audio and not plain:
+        open_end = (0.25 + audio_seconds(args.voiceover)) if voices and args.voiceover else 0.0
+        at = cold_open_at(loudness(out), co, max(open_end + 0.3, 2.0), length - 0.5,
+                          skip=[(freeze[0], freeze[0] + freeze[1])] if freeze else ())
+        if at is not None:
+            add_cold_open(out, at, co)
+            cold = (at, co)
+            print(f"Cold open: {co:.1f}s from {at:.1f}s flashed at the start.")
+        else:
+            print("Cold open skipped: no room between the opening line and the ending.")
     meta = base.with_suffix(".txt")
     meta.write_text(f"TITLE\n{clip['title']}\n\nDESCRIPTION\n{clip['description']}\n\nPOST AT\n{clip['post_local']} "
                     f"({clip['post_utc']} UTC)\n" + (f"\nSPEECH\n{speech}\n" if speech is not None else "") +
                     f"\nVOICES\n{len(voices)}\n" +
-                    (f"\nPAUSE-AND-EXPLAIN\n{freeze[0]:.1f}s, {freeze[1]:.1f}s: {clip['aside']}\n" if freeze else "") + (f"\nTRANSCRIPT\n{''.join(w['word'] for w in words).strip()}\n" if words else ""), encoding="utf-8")
+                    (f"\nPAUSE-AND-EXPLAIN\n{freeze[0]:.1f}s, {freeze[1]:.1f}s: {clip['aside']}\n" if freeze else "") + (f"\nCOLD OPEN\n{cold[1]:.1f}s from {cold[0]:.1f}s\n" if cold else "") + (f"\nTRANSCRIPT\n{''.join(w['word'] for w in words).strip()}\n" if words else ""), encoding="utf-8")
     print(f"Done. Video: {out}\nTitle/description: {meta}")
     return out
 

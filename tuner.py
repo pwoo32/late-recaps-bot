@@ -2,7 +2,8 @@
 
 Every clip goes out with an edit "recipe": clip length, how hard and how often the frame punches in, how many words
 each caption shows, how much silence the jump cuts remove, and the framing. The default recipe is the current
-format (face-tracked 3:4 frame, jump cuts, a punch-in every 1.5-2.5s, 3-word captions, narrator setup line and closing payoff line).
+format (face-tracked 3:4 frame, jump cuts, a punch-in every 1.5-2.5s, 3-word captions, narrator setup line and closing payoff line,
+no cold open).
 
 Each day the best clip gets the best recipe found so far, and the other clips each try one change, so the channel
 keeps testing without betting the whole day on an experiment. review_agent.py scores every clip once it is two days
@@ -24,6 +25,9 @@ PARAMS = {
     "caption_words": (3, [2, 3]),
     "gap": (0.6, [0.35, 0.6, 1.0]),            # silence longer than this gets jump-cut
     "layout": ("face34", ["face34", "crop43"]),
+    # Seconds of the clip's loudest moment flashed at the very start, before the setup (a cold open). Viewers swipe
+    # in the first 2s (median 42% stayed past the swipe, Dec 29 review), and the setup line is what they see then.
+    "cold_open": (0, [0, 1.5, 2.5]),
     # No "narrate" setting any more: the narrator is always on. It is the channel's own layer over the stream, and
     # testing "off" meant posting bare reuploads, which keeps the whole channel out of the Shorts feed (Nov 2026).
 }
@@ -60,14 +64,18 @@ def best_recipe(state):
 
 
 def recipes(state, n, day_seed=""):
-    """Recipes for today's n clips: #1 gets the best known, each other clip tests one change (least-tried first)."""
+    """Recipes for today's n clips: #1 gets the best known, each other clip tests one change. The settings we know
+    least about go first (fewest scored clips on their alternatives), so a new setting gets its tries quickly
+    instead of waiting its turn in a fixed rotation."""
     best = best_recipe(state)
     stats = _stats(state)
     out = [dict(best, test=None)]
     keys = list(PARAMS)
     start = zlib.crc32(day_seed.encode()) % len(keys)
+    tried = lambda k: sum(len(stats.get(k, {}).get(str(o), [])) for o in PARAMS[k][1] if o != best[k])
+    order = sorted(keys, key=lambda k: (tried(k), (keys.index(k) - start) % len(keys)))
     for i in range(1, n):
-        k = keys[(start + i - 1) % len(keys)]
+        k = order[(i - 1) % len(order)]
         opts = [o for o in PARAMS[k][1] if o != best[k]]
         o = min(opts, key=lambda o: (len(stats.get(k, {}).get(str(o), [])), zlib.crc32(f"{day_seed}{i}{o}".encode())))
         out.append(dict(best, **{k: o}, test=k))

@@ -1,0 +1,20 @@
+# Offline checks (syntax + unit tests) on every pull request and push to a branch. No secrets, nothing posts.
+name: Checks
+on:
+  pull_request:
+  push:
+    branches-ignore: [main]   # the daily run pushes reports to main many times a day
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: pip install -q requests
+      - run: bash tools/check.sh

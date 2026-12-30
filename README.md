@@ -79,6 +79,9 @@ anything paid:
 - **Daily run (~7 AM ET, retried at ~1:47 PM ET if nothing posted):** the review agent scores yesterday's clips and
   feeds the edit tuner, the trend scan refreshes (who's spiking, what's viral), the builder finds today's moments, a
   free local model writes the scripts, and each clip is cut and posted to YouTube, TikTok, Instagram and Facebook.
+  It queues 3 clips and posts up to 3 that pass the gates, each in its own time slot 3+ hours apart (repo variable
+  `MAX_POSTS` changes the number; it was 1 until Dec 30). Most of our views come from search, which grows with every
+  clip that's up, and clips 2 and 3 are where the edit tuner runs its tests.
 - **Spike checks (every 3 hours):** if something on a creator's stream is going nuts right now (chat flooding, a
   Twitch clip racing up), it's clipped and posted straight away. At most 2 a day (`spike --max-per-day`), because
   YouTube's API quota caps uploads.
@@ -125,8 +128,9 @@ complete votes are held and must be rebuilt through `daily` or `spike` before pu
 
 **Edit tuner** (`tuner.py`): the new format (face-tracked frame, jump cuts, zoom punches, word-highlight captions, no
 narrator setup and payoff lines) stays the default. Each day the best clip gets the best settings found so far and the others each test one
-change: length (20/30/45s), zoom strength and pace, 2- or 3-word captions, how much silence gets cut, face-tracked vs
-wide framing. After 48 hours the review agent scores every clip (views vs your median plus retention) and credits its
+change, the least-tested setting first: length (25/30/35s), zoom strength and pace, 2- or 3-word captions, how much
+silence gets cut, face-tracked vs wide framing, and a **cold open** (1.5s or 2.5s of the clip's loudest moment, the
+reaction, flashed before the setup line so a swiper sees the moment first; off by default until it wins). After 48 hours the review agent scores every clip (views vs your median plus retention) and credits its
 settings. A setting takes over once it beats the default on 3+ clips. The review report shows the scores.
 
 ## Channel builder
