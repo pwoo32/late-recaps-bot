@@ -1,0 +1,342 @@
+[
+ {
+  "id": 1,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2973745947",
+  "video_title": "\"OH you mean this",
+  "url": "https://www.twitch.tv/videos/2973745947?t=3h46m54s",
+  "moment": "3:46:54",
+  "start": 13608,
+  "end": 13638,
+  "rank": 43.42,
+  "signal": "Twitch clip, 2,904 views (244/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "\"OH you mean this"
+  ],
+  "stream_age_h": 11.9,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.66,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "CaseOh clips pull 33,541 views/hour this week, up 652% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.66,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; stream is 12h old (fresh)"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 244/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At OH You Mean 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-31T18:45:57Z",
+  "council_why": "CaseOh's clips are currently performing exceptionally well, with a significant increase in views, and the clip is from a fresh stream.",
+  "post_utc": "2027-01-01 00:00",
+  "post_local": "Thu 07:00 PM ET",
+  "title": "CaseOh Pulls Out The Unexpected Item 😭",
+  "hook": "HE PULLED OUT WHAT",
+  "context": "CaseOh playing a horror stream",
+  "take": "He swore he had nothing left to defend himself with until he remembered the exact item he hid.",
+  "summary": "CaseOh surprises everyone when he pulls out the exact item he hid during his stream. Watch what happens when he finally uses it.",
+  "tiktok_caption": "CaseOh pulled out the one item nobody expected him to still have",
+  "hashtags": [
+   "#shorts",
+   "#caseoh",
+   "#clips"
+  ],
+  "tags": [
+   "CaseOh",
+   "CaseOh clips",
+   "CaseOh stream",
+   "CaseOh funny",
+   "Twitch clips",
+   "CaseOh horror",
+   "CaseOh gaming",
+   "funny clips"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "CaseOh surprises everyone when he pulls out the exact item he hid during his stream. Watch what happens when he finally uses it.\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2973745947?t=3h46m54s\nGo support CaseOh, all credit to them.\n\n#shorts #caseoh #clips",
+  "key": "2973745947@453",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "He kept that tucked away the entire night just waiting for this exact moment to hit.",
+  "aside": "He was holding onto that weapon the entire encounter.",
+  "aside_after": "OH you mean this",
+  "script_source": "comments",
+  "upload_tags": [
+   "CaseOh",
+   "CaseOh clips",
+   "CaseOh stream",
+   "CaseOh funny",
+   "Twitch clips",
+   "CaseOh horror",
+   "CaseOh gaming",
+   "funny clips",
+   "caseoh",
+   "case oh",
+   "shorts"
+  ],
+  "youtube_id": "6MbXNvI1OIU"
+ },
+ {
+  "id": 2,
+  "source": "caseoh",
+  "creator": "CaseOh",
+  "platform": "twitch",
+  "video_id": "2972785726",
+  "video_title": "woman elevator",
+  "url": "https://www.twitch.tv/videos/2972785726?t=3h17m52s",
+  "moment": "3:17:52",
+  "start": 11866,
+  "end": 11896,
+  "rank": 48.48,
+  "signal": "Twitch clip, 7,059 views (249/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "woman elevator"
+  ],
+  "stream_age_h": 28.3,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.35,
+   "layout": "face34",
+   "test": "gap"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.58,
+   "live": 0.11,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "CaseOh clips pull 33,541 views/hour this week, up 652% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with CaseOh"
+   },
+   "analytics": {
+    "score": 0.58,
+    "why": "CaseOh clips spread 2.0x our typical clip; no clear premise, may be visual-only; stream is 28h old"
+   },
+   "live": {
+    "score": 0.11,
+    "why": "Twitch clip at 249/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"CaseOh At Woman Elevator 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-31T18:45:57Z",
+  "council_why": "CaseOh's clips are performing exceptionally well, and this clip is from a fresh stream, which could capitalize on the current trend.",
+  "post_utc": "2027-01-01 06:00",
+  "post_local": "Fri 01:00 AM ET",
+  "title": "CaseOh Leaves A Woman Behind In Roblox Elevator 😭",
+  "hook": "HE ACTUALLY LEFT HER",
+  "context": "CaseOh playing Roblox horror elevator",
+  "take": "The doors were closing fast and instead of holding them open he made an immediate business decision.",
+  "summary": "CaseOh leaves a woman behind in the elevator while playing Roblox on stream. Here is the full breakdown of how he escaped.",
+  "tiktok_caption": "CaseOh really hit the elevator button and left her behind in Roblox",
+  "hashtags": [
+   "#shorts",
+   "#caseoh",
+   "#clips"
+  ],
+  "tags": [
+   "CaseOh",
+   "CaseOh Roblox",
+   "CaseOh elevator",
+   "CaseOh clips",
+   "CaseOh funny moments",
+   "Roblox horror",
+   "Twitch",
+   "CaseOh stream"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "CaseOh leaves a woman behind in the elevator while playing Roblox on stream. Here is the full breakdown of how he escaped.\n\nFull stream by CaseOh: https://www.twitch.tv/videos/2972785726?t=3h17m52s\nGo support CaseOh, all credit to them.\n\n#shorts #caseoh #clips",
+  "key": "2972785726@395",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "Leaving her behind was cold but everyone knows that elevator was taking off regardless.",
+  "aside": "He had three full seconds to hold the door open.",
+  "aside_after": "woman elevator",
+  "script_source": "comments",
+  "upload_tags": [
+   "CaseOh",
+   "CaseOh Roblox",
+   "CaseOh elevator",
+   "CaseOh clips",
+   "CaseOh funny moments",
+   "Roblox horror",
+   "Twitch",
+   "CaseOh stream",
+   "caseoh",
+   "case oh",
+   "shorts"
+  ]
+ },
+ {
+  "id": 3,
+  "source": "stableronaldo",
+  "creator": "Stable Ronaldo",
+  "platform": "twitch",
+  "video_id": "2971823171",
+  "video_title": "Degloved HES CRAZY",
+  "url": "https://www.twitch.tv/videos/2971823171?t=45h10m41s",
+  "moment": "45:10:41",
+  "start": 162635,
+  "end": 162665,
+  "rank": 19.88,
+  "signal": "Twitch clip, 7,774 views (419/h)",
+  "signals": [
+   "twitch clip"
+  ],
+  "quotes": [
+   "Degloved HES CRAZY"
+  ],
+  "stream_age_h": 18.5,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "crop43",
+   "test": "layout"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.43,
+   "live": 0.12,
+   "script": 0.35,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Ronaldo clips pull 7,742 views/hour this week, up 487% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Ronaldo"
+   },
+   "analytics": {
+    "score": 0.43,
+    "why": "Ronaldo clips spread 0.8x our typical clip; no clear premise, may be visual-only; stream is 18h old"
+   },
+   "live": {
+    "score": 0.12,
+    "why": "Twitch clip at 419/h"
+   },
+   "script": {
+    "score": 0.35,
+    "why": "draft title: \"Ronaldo At Degloved HES Crazy 😱\"; no captions yet, writing blind"
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2026-12-31T18:45:57Z",
+  "council_why": "Stable Ronaldo's clips are performing well, and the clip is from a relatively new stream, which could benefit from the current trend.",
+  "post_utc": "2026-12-31 20:00",
+  "post_local": "Thu 03:00 PM ET",
+  "title": "Ronaldo Learns What Degloved Means Mid Stream 😭",
+  "hook": "HE REGRETTED SEARCHING IT",
+  "context": "Stable Ronaldo reacting live on stream",
+  "take": "Chat convinced him to search up a medical term and his immediate reaction says everything.",
+  "summary": "Stable Ronaldo reacts live on stream after searching up what degloved means. See his instant reaction during the broadcast.",
+  "tiktok_caption": "Stable Ronaldo should have never listened to chat on this one",
+  "hashtags": [
+   "#shorts",
+   "#stableronaldo",
+   "#clips"
+  ],
+  "tags": [
+   "Stable Ronaldo",
+   "Ronaldo clips",
+   "Stable Ronaldo funny",
+   "FaZe Ronaldo",
+   "Ronaldo stream",
+   "Twitch clips",
+   "streamer reaction",
+   "funny moments"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Stable Ronaldo reacts live on stream after searching up what degloved means. See his instant reaction during the broadcast.\n\nFull stream by Stable Ronaldo: https://www.twitch.tv/videos/2971823171?t=45h10m41s\nGo support Stable Ronaldo, all credit to them.\n\n#shorts #stableronaldo #clips",
+  "key": "2971823171@5421",
+  "permission": "fan clipping is widespread and tolerated; no official program checked (Nov 2026)",
+  "payoff": "He will definitely think twice before trusting chat to look up random medical terms again.",
+  "aside": "Chat spammed this exact search term for ten straight minutes.",
+  "aside_after": "Degloved HES CRAZY",
+  "script_source": "comments",
+  "upload_tags": [
+   "Stable Ronaldo",
+   "Ronaldo clips",
+   "Stable Ronaldo funny",
+   "FaZe Ronaldo",
+   "Ronaldo stream",
+   "Twitch clips",
+   "streamer reaction",
+   "funny moments",
+   "stableronaldo",
+   "stable ronaldo",
+   "shorts"
+  ]
+ }
+]

@@ -1,28 +1,28 @@
 {
  "source_weight": {
-  "jynxzi": 2.48,
+  "jynxzi": 2.59,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.63,
+  "ishowspeed": 0.65,
   "stableronaldo": 0.31,
-  "caseoh": 2.16,
-  "xqc": 0.7,
-  "lacy": 0.91,
+  "caseoh": 2.15,
+  "xqc": 0.67,
+  "lacy": 0.9,
   "theburntpeanut": 0.76
  },
  "slot_weight": {
   "2": 0.67,
   "21": 2.42,
-  "8": 0.65,
+  "8": 0.64,
   "4": 0.7,
   "22": 2.74,
-  "17": 2.71,
-  "6": 1.13,
+  "17": 2.73,
+  "6": 1.55,
   "1": 0.31,
-  "5": 0.4,
+  "5": 0.39,
   "13": 1.63,
-  "20": 0.98,
+  "20": 0.99,
   "23": 0.76,
-  "0": 1.25
+  "0": 1.1
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -288,7 +288,10 @@
   "BlushingSpinelessPangolinM4xHeh-L6Hk2XCPsqF-2Ezd@0",
   "2971823171@1631",
   "2972785726@216",
-  "2972643146@302"
+  "2972643146@302",
+  "2973745947@453",
+  "2972785726@395",
+  "2971823171@5421"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -5738,6 +5741,82 @@
     "script": 0.35,
     "audience": 0.5
    }
+  },
+  "2973745947@453": {
+   "title": "CaseOh Pulls Out The Unexpected Item \ud83d\ude2d",
+   "source": "caseoh",
+   "post_utc": "2027-01-01 00:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "slow",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.66,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   },
+   "video_id": "6MbXNvI1OIU",
+   "words": [
+    "horror",
+    "item",
+    "mean",
+    "playing",
+    "pulled",
+    "pulls",
+    "unexpected"
+   ]
+  },
+  "2972785726@395": {
+   "title": "CaseOh Leaves A Woman Behind In Roblox Elevator \ud83d\ude2d",
+   "source": "caseoh",
+   "post_utc": "2027-01-01 06:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "slow",
+    "caption_words": 3,
+    "gap": 0.35,
+    "layout": "face34",
+    "test": "gap"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.58,
+    "live": 0.11,
+    "script": 0.35,
+    "audience": 0.5
+   }
+  },
+  "2971823171@5421": {
+   "title": "Ronaldo Learns What Degloved Means Mid Stream \ud83d\ude2d",
+   "source": "stableronaldo",
+   "post_utc": "2026-12-31 20:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "slow",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "crop43",
+    "test": "layout"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.43,
+    "live": 0.12,
+    "script": 0.35,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -5930,6 +6009,11 @@
  },
  "own_results": [
   {
+   "title": "Jynxzi Blunders His Back Rank In 700 Elo Chess \ud83d\ude2d",
+   "views": 36,
+   "lift": 4.5
+  },
+  {
    "title": "Jynxzi Tries Pushing A Pawn At 700 Elo \ud83d\ude2d\u265f\ufe0f",
    "views": 7,
    "lift": 0.88
@@ -6073,11 +6157,6 @@
    "title": "xQc Calls Out Nick Eh 30 Over News Drama \ud83d\ude2d",
    "views": 11,
    "lift": 1.38
-  },
-  {
-   "title": "Lacy Regrets Buying A $38 Drone \ud83d\ude2d",
-   "views": 0,
-   "lift": 0.0
   }
  ],
  "tiktok": {
@@ -6095,68 +6174,6 @@
   }
  },
  "chat_spikes": {
-  "qU8mTPTxjE0": [
-   {
-    "t": 34,
-    "ratio": 7.3,
-    "msgs": 74,
-    "sample": [
-     "yo",
-     "Yo",
-     "Yoooo",
-     "yoo",
-     "yooo"
-    ]
-   },
-   {
-    "t": 3429,
-    "ratio": 6.2,
-    "msgs": 38,
-    "sample": [
-     "w hivise"
-    ]
-   },
-   {
-    "t": 2054,
-    "ratio": 5.2,
-    "msgs": 52,
-    "sample": [
-     "what Is he doing",
-     "bro",
-     "wtf you doing",
-     "BRO JAD CHECK MATE IN 1",
-     "lmaooo both dumb"
-    ]
-   },
-   {
-    "t": 4884,
-    "ratio": 3.9,
-    "msgs": 22,
-    "sample": [
-     "Jynx flight is in 30 minutes what are you doing? I\u2019m already at the airport waiting for you dude",
-     "L bully",
-     "ayo"
-    ]
-   },
-   {
-    "t": 1554,
-    "ratio": 3.8,
-    "msgs": 30,
-    "sample": [
-     "L chess"
-    ]
-   },
-   {
-    "t": 3859,
-    "ratio": 3.8,
-    "msgs": 20,
-    "sample": [
-     "W UBISOFT",
-     "YOOO JYNXZI SEARCH UP HOW MUCH ASSISTS DID CR7 IN 2026",
-     "LLLLL cheater"
-    ]
-   }
-  ],
   "Lfk3978r_8k": [],
   "flhibZHL_R0": [],
   "FWJVFJXMqPU": [],
@@ -7128,7 +7145,75 @@
   ],
   "zfU8zVKO7Ko": [],
   "QmMJgqAf_vk": [],
-  "vru1jO4CM70": []
+  "vru1jO4CM70": [],
+  "QWswztx6G6I": [
+   {
+    "t": 11934,
+    "ratio": 4.5,
+    "msgs": 213,
+    "sample": [
+     "????",
+     "W",
+     "W",
+     "W BLUNDER",
+     "what's his username pls I can see it"
+    ]
+   },
+   {
+    "t": 3894,
+    "ratio": 4.5,
+    "msgs": 209,
+    "sample": [
+     "W vape",
+     "L vape",
+     "L vape",
+     "L vape",
+     " L vape"
+    ]
+   },
+   {
+    "t": 8224,
+    "ratio": 4.3,
+    "msgs": 150,
+    "sample": [
+     "l vape",
+     "L vape",
+     "L vapr",
+     "W VAPING",
+     "w levy"
+    ]
+   },
+   {
+    "t": 11029,
+    "ratio": 4.2,
+    "msgs": 325,
+    "sample": [
+     "NAH",
+     "nah",
+     "He\u2019ll yeah",
+     "HELL NAH",
+     "heal nah"
+    ]
+   },
+   {
+    "t": 12499,
+    "ratio": 4.2,
+    "msgs": 189,
+    "sample": [
+     "Clipped",
+     "lul",
+     "You've gotta be doing this on purpose lmao",
+     "LMAO",
+     "LMAO"
+    ]
+   },
+   {
+    "t": 8349,
+    "ratio": 4.0,
+    "msgs": 196,
+    "sample": []
+   }
+  ]
  },
  "edit": {
   "stats": {
