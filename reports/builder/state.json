@@ -1,28 +1,28 @@
 {
  "source_weight": {
-  "jynxzi": 2.59,
+  "jynxzi": 2.4,
   "kai_cenat": 0.31,
-  "ishowspeed": 0.65,
+  "ishowspeed": 0.67,
   "stableronaldo": 0.31,
-  "caseoh": 2.15,
-  "xqc": 0.67,
-  "lacy": 0.9,
+  "caseoh": 2.14,
+  "xqc": 0.65,
+  "lacy": 0.89,
   "theburntpeanut": 0.76
  },
  "slot_weight": {
   "2": 0.67,
   "21": 2.42,
-  "8": 0.64,
+  "8": 0.5,
   "4": 0.7,
   "22": 2.74,
-  "17": 2.73,
-  "6": 1.55,
+  "17": 2.74,
+  "6": 1.8,
   "1": 0.31,
-  "5": 0.39,
+  "5": 0.38,
   "13": 1.63,
   "20": 0.99,
   "23": 0.76,
-  "0": 1.1
+  "0": 1.01
  },
  "used_moments": [
   "L6S9Vb3RLy4@186",
@@ -291,7 +291,10 @@
   "2972643146@302",
   "2973745947@453",
   "2972785726@395",
-  "2971823171@5421"
+  "2971823171@5421",
+  "QZqOLX2VQy4@23",
+  "QWswztx6G6I@129",
+  "QmMJgqAf_vk@14"
  ],
  "queued": {
   "L6S9Vb3RLy4@186": {
@@ -5817,6 +5820,90 @@
     "script": 0.35,
     "audience": 0.5
    }
+  },
+  "QZqOLX2VQy4@23": {
+   "title": "Speed Rings In New Year 2027 In Dubai \ud83e\udd73\ud83c\udf86",
+   "source": "ishowspeed",
+   "post_utc": "2027-01-02 00:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "slow",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": null
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.79,
+    "analytics": 0.41,
+    "live": 0.42,
+    "script": 1.0,
+    "audience": 0.5
+   },
+   "video_id": "bJRA0Wb4Vec",
+   "words": [
+    "backflip",
+    "began",
+    "counting",
+    "dance",
+    "down",
+    "dubai",
+    "ended",
+    "into",
+    "jamal",
+    "midnight",
+    "rings",
+    "shot",
+    "sick",
+    "year",
+    "year's"
+   ]
+  },
+  "QWswztx6G6I@129": {
+   "title": "Jynxzi Calls Mate In 3 On Chess Stream \ud83d\ude2d\u265f\ufe0f",
+   "source": "jynxzi",
+   "post_utc": "2027-01-02 06:00",
+   "recipe": {
+    "length": 30,
+    "punch": 0.14,
+    "beat": "slow",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "crop43",
+    "test": "layout"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.25,
+    "analytics": 0.76,
+    "live": 0.55,
+    "script": 0.75,
+    "audience": 0.5
+   }
+  },
+  "QmMJgqAf_vk@14": {
+   "title": "Speed Mistakes Tamil For Sanskrit In Malaysia \ud83d\ude2d\ud83c\uddf2\ud83c\uddfe",
+   "source": "ishowspeed",
+   "post_utc": "2027-01-02 03:00",
+   "recipe": {
+    "length": 35,
+    "punch": 0.14,
+    "beat": "slow",
+    "caption_words": 3,
+    "gap": 0.6,
+    "layout": "face34",
+    "test": "length"
+   },
+   "council": {
+    "trend": 1.0,
+    "study": 0.79,
+    "analytics": 0.28,
+    "live": 0.45,
+    "script": 0.65,
+    "audience": 0.5
+   }
   }
  },
  "channel": "UCbK9EejOk5UVzI_l8F3f8kA",
@@ -6009,9 +6096,14 @@
  },
  "own_results": [
   {
+   "title": "Ronaldo Struggles During His Long Subathon Stream \ud83d\ude2d",
+   "views": 0,
+   "lift": 0.0
+  },
+  {
    "title": "Jynxzi Blunders His Back Rank In 700 Elo Chess \ud83d\ude2d",
-   "views": 36,
-   "lift": 4.5
+   "views": 58,
+   "lift": 7.25
   },
   {
    "title": "Jynxzi Tries Pushing A Pawn At 700 Elo \ud83d\ude2d\u265f\ufe0f",
@@ -6025,8 +6117,8 @@
   },
   {
    "title": "Speed Meets Carmen From Hearts2Hearts In Korea \ud83d\ude2d",
-   "views": 139,
-   "lift": 17.38
+   "views": 143,
+   "lift": 17.88
   },
   {
    "title": "Jynxzi Explains His Goal To Become Grandmaster \ud83d\ude2d\u265f\ufe0f",
@@ -6152,11 +6244,6 @@
    "title": "Jynxzi Reacts To Unexpected GTA Footage \ud83d\ude2d",
    "views": 26,
    "lift": 3.25
-  },
-  {
-   "title": "xQc Calls Out Nick Eh 30 Over News Drama \ud83d\ude2d",
-   "views": 11,
-   "lift": 1.38
   }
  ],
  "tiktok": {
@@ -6174,8 +6261,6 @@
   }
  },
  "chat_spikes": {
-  "Lfk3978r_8k": [],
-  "flhibZHL_R0": [],
   "FWJVFJXMqPU": [],
   "1i3PZKsUFQM": [],
   "WZtYvZv8YWQ": [],
@@ -7212,6 +7297,69 @@
     "ratio": 4.0,
     "msgs": 196,
     "sample": []
+   }
+  ],
+  "QZqOLX2VQy4": [],
+  "eUTxeoauJwE": [
+   {
+    "t": 14214,
+    "ratio": 5.7,
+    "msgs": 262,
+    "sample": [
+     "lmao",
+     "BROOOOO",
+     "L",
+     "BRO",
+     "lmao"
+    ]
+   },
+   {
+    "t": 13304,
+    "ratio": 4.5,
+    "msgs": 255,
+    "sample": [
+     "LMAOOOOOOOOOOOOOOOOOOOOOOOO",
+     "LMAO",
+     "CLIP IT",
+     "lmao",
+     "CLIPPED"
+    ]
+   },
+   {
+    "t": 13689,
+    "ratio": 4.3,
+    "msgs": 180,
+    "sample": [
+     "hard watch bro",
+     "LMAO",
+     "LMAO",
+     "Broo",
+     "BROOO"
+    ]
+   },
+   {
+    "t": 7094,
+    "ratio": 3.9,
+    "msgs": 137,
+    "sample": [
+     "L vape",
+     "L VAPE",
+     "L VAPE",
+     "L vape",
+     "W vaper"
+    ]
+   },
+   {
+    "t": 15699,
+    "ratio": 3.6,
+    "msgs": 125,
+    "sample": [
+     "L VAPER",
+     "LL VAPE",
+     "Bro opponent should\u2019ve played Be6",
+     "L vape",
+     "L"
+    ]
    }
   ]
  },

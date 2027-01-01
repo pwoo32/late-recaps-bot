@@ -1,0 +1,345 @@
+[
+ {
+  "id": 1,
+  "source": "ishowspeed",
+  "creator": "IShowSpeed",
+  "platform": "youtube",
+  "video_id": "QZqOLX2VQy4",
+  "video_title": "irl stream in Dubai 🇦🇪 New Year's stream",
+  "url": "https://www.youtube.com/watch?v=QZqOLX2VQy4&t=698s",
+  "moment": "11:38",
+  "start": 692,
+  "end": 722,
+  "rank": 31.89,
+  "signal": "5 timestamp comments, 86 likes",
+  "signals": [
+   "comments"
+  ],
+  "quotes": [
+   "that shot is so sick",
+   "Jamal did the dance",
+   "The backflip began in 2026 and ended in 2027"
+  ],
+  "stream_age_h": 22.7,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": null
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.79,
+   "analytics": 0.41,
+   "live": 0.42,
+   "script": 1.0,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Speed clips pull 3,017,262 views/hour this week, up 167% since the last scan; matches what's viral now: dance, did, dubai"
+   },
+   "study": {
+    "score": 0.79,
+    "why": "5 of the top channels' breakout Shorts are Speed clips; Speed is in 59 of their recent titles"
+   },
+   "analytics": {
+    "score": 0.41,
+    "why": "Speed clips spread 1.1x our typical clip; viewer timestamp comments moments do 0.7x; no clear premise, may be visual-only; stream is 23h old"
+   },
+   "live": {
+    "score": 0.42,
+    "why": "5 timestamp comments, 86 likes"
+   },
+   "script": {
+    "score": 1.0,
+    "why": "draft title: \"Speed And Jamal Go Crazy 🔥\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2027-01-01T18:56:34Z",
+  "council_why": "IShowSpeed's clips are currently the most viral on the platform, with a significant increase in views and a strong track record of breaking out. The dance and language content are also trending, making this clip highly likely to gain views quickly.",
+  "post_utc": "2027-01-02 00:00",
+  "post_local": "Fri 07:00 PM ET",
+  "title": "Speed Rings In New Year 2027 In Dubai 🥳🎆",
+  "hook": "MID-AIR INTO 2027",
+  "context": "Speed and Jamal counting down to midnight in Dubai",
+  "take": "He risked crashing the entire broadcast just to time this flip with the midnight countdown perfectly.",
+  "summary": "Speed celebrates the New Year 2027 countdown live in Dubai alongside Jamal with a midnight stunt. The duo rings in the new year during their viral Dubai IRL stream.",
+  "tiktok_caption": "IShowSpeed Rings In New Year 2027 In Dubai 🔥 Could you do this? #ishowspeed #livestream #ishowspeedclips #streamerclips",
+  "hashtags": [
+   "#ishowspeed",
+   "#shorts",
+   "#trending"
+  ],
+  "tags": [
+   "ishowspeed",
+   "speed",
+   "jamal",
+   "speed dubai",
+   "new year 2027",
+   "speed countdown",
+   "ishowspeed new year",
+   "dubai stream",
+   "speed backflip"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Speed celebrates the New Year 2027 countdown live in Dubai alongside Jamal with a midnight stunt. The duo rings in the new year during their viral Dubai IRL stream.\n\nFull stream by IShowSpeed: https://www.youtube.com/watch?v=QZqOLX2VQy4&t=698s\nGo support IShowSpeed, all credit to them.\n\n#ishowspeed #shorts #trending #speed",
+  "key": "QZqOLX2VQy4@23",
+  "permission": "fan clipping is widespread and tolerated; no official paid program found (Oct 2026)",
+  "payoff": "Timing a midnight backflip across two calendar years might be his cleanest stream stunt ever.",
+  "aside": "He practiced this countdown timing all night just for this jump.",
+  "aside_after": "We going crazy 2027",
+  "script_source": "transcript",
+  "upload_tags": [
+   "ishowspeed",
+   "speed",
+   "jamal",
+   "speed dubai",
+   "new year 2027",
+   "speed countdown",
+   "ishowspeed new year",
+   "dubai stream",
+   "speed backflip",
+   "shorts"
+  ],
+  "youtube_id": "bJRA0Wb4Vec",
+  "tiktok_id": "v_inbox_file~v2.7725918439898089486",
+  "tiktok_post_at": "2027-01-01T15:00-05:00"
+ },
+ {
+  "id": 2,
+  "source": "jynxzi",
+  "creator": "Jynxzi",
+  "platform": "youtube",
+  "video_id": "QWswztx6G6I",
+  "video_title": "I WILL BE GRAND MASTER ONE DAY",
+  "url": "https://www.youtube.com/watch?v=QWswztx6G6I&t=3872s",
+  "moment": "1:04:32",
+  "start": 3866,
+  "end": 3896,
+  "rank": 37.36,
+  "signal": "1 timestamp comments, 0 likes; chat went 4.5x its normal pace",
+  "signals": [
+   "comments",
+   "chat spike"
+  ],
+  "quotes": [
+   "the fact that you actually called the mate in 3 is crazy"
+  ],
+  "stream_age_h": 42.6,
+  "spike": false,
+  "recipe": {
+   "length": 30,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "crop43",
+   "test": "layout"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.25,
+   "analytics": 0.76,
+   "live": 0.55,
+   "script": 0.75,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Jynxzi clips pull 731 views/hour this week, up 1462% since the last scan"
+   },
+   "study": {
+    "score": 0.25,
+    "why": "top channels rarely break out with Jynxzi"
+   },
+   "analytics": {
+    "score": 0.76,
+    "why": "Jynxzi clips spread 1.6x our typical clip; chat spike moments do 1.4x; has a spoken premise (bet/question/challenge); stream is 43h old"
+   },
+   "live": {
+    "score": 0.55,
+    "why": "chat went 4.5x, 1 timestamp comments, 0 likes"
+   },
+   "script": {
+    "score": 0.75,
+    "why": "draft title: \"Jynxzi At Will BE Grand Master 😱\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2027-01-01T18:56:34Z",
+  "council_why": "Jynxzi's clips have a strong engagement rate and a clear spoken premise, which can attract viewers. The fact that Jynxzi's clips spread more than the typical clip also indicates potential for high views.",
+  "post_utc": "2027-01-02 06:00",
+  "post_local": "Sat 01:00 AM ET",
+  "title": "Jynxzi Calls Mate In 3 On Chess Stream 😭♟️",
+  "hook": "CAN HE SPOT THE MATE?",
+  "context": "Jynxzi spots a mating sequence mid-game",
+  "take": "Nobody in chat believed his tactical vision would work until he screamed out the exact sequence first.",
+  "summary": "Jynxzi spots a mate in three sequence while climbing the ranks during his live chess stream.",
+  "tiktok_caption": "Jynxzi actually calls out a mate in 3 during his chess stream",
+  "hashtags": [
+   "#jynxzi",
+   "#shorts",
+   "#funny"
+  ],
+  "tags": [
+   "jynxzi",
+   "jynxzi chess",
+   "mate in 3",
+   "chess",
+   "jynxzi clips",
+   "jynxzi highlights",
+   "chess com",
+   "grandmaster"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Jynxzi spots a mate in three sequence while climbing the ranks during his live chess stream.\n\nFull stream by Jynxzi: https://www.youtube.com/watch?v=QWswztx6G6I&t=3872s\nGo support Jynxzi, all credit to them.\n\n#jynxzi #shorts #funny",
+  "key": "QWswztx6G6I@129",
+  "permission": "fan clipping tolerated; check for a Whop campaign",
+  "payoff": "Finding a genuine mate in three might actually keep his grandmaster dream alive for another day.",
+  "aside": "He meant mate in three, not maiden.",
+  "aside_after": "MAIDEN THREE",
+  "script_source": "captions",
+  "upload_tags": [
+   "jynxzi",
+   "jynxzi chess",
+   "mate in 3",
+   "chess",
+   "jynxzi clips",
+   "jynxzi highlights",
+   "chess com",
+   "grandmaster",
+   "shorts"
+  ]
+ },
+ {
+  "id": 3,
+  "source": "ishowspeed",
+  "creator": "IShowSpeed",
+  "platform": "youtube",
+  "video_id": "QmMJgqAf_vk",
+  "video_title": "irl stream in Malaysia 🇲🇾",
+  "url": "https://www.youtube.com/watch?v=QmMJgqAf_vk&t=431s",
+  "moment": "7:11",
+  "start": 424,
+  "end": 459,
+  "rank": 32.1,
+  "signal": "15 timestamp comments, 265 likes",
+  "signals": [
+   "comments"
+  ],
+  "quotes": [
+   "this language is not sanskrit... This is *Tamil* . Oldest language in the world",
+   "The language isn't sanskrit. It is TAMIL",
+   "it's not sanskrit. It's TAMIL language"
+  ],
+  "stream_age_h": 82.2,
+  "spike": false,
+  "recipe": {
+   "length": 35,
+   "punch": 0.14,
+   "beat": "slow",
+   "caption_words": 3,
+   "gap": 0.6,
+   "layout": "face34",
+   "test": "length"
+  },
+  "council": {
+   "trend": 1.0,
+   "study": 0.79,
+   "analytics": 0.28,
+   "live": 0.45,
+   "script": 0.65,
+   "audience": 0.5
+  },
+  "council_votes": {
+   "trend": {
+    "score": 1.0,
+    "why": "Speed clips pull 3,017,262 views/hour this week, up 167% since the last scan"
+   },
+   "study": {
+    "score": 0.79,
+    "why": "5 of the top channels' breakout Shorts are Speed clips; Speed is in 59 of their recent titles"
+   },
+   "analytics": {
+    "score": 0.28,
+    "why": "Speed clips spread 1.1x our typical clip; viewer timestamp comments moments do 0.7x; no clear premise, may be visual-only; stream is 82h old (other clippers had time)"
+   },
+   "live": {
+    "score": 0.45,
+    "why": "15 timestamp comments, 265 likes"
+   },
+   "script": {
+    "score": 0.65,
+    "why": "draft title: \"Speed At Malaysia 😭\""
+   },
+   "audience": {
+    "score": 0.5,
+    "why": "no comments on our channel asking for anyone yet"
+   }
+  },
+  "council_chair": true,
+  "council_meeting_at": "2027-01-01T18:56:34Z",
+  "council_why": "IShowSpeed's second clip has a high number of likes and timestamp comments, suggesting strong viewer engagement. The clip's content is also relevant to current trends, making it a strong contender for high views.",
+  "post_utc": "2027-01-02 03:00",
+  "post_local": "Fri 10:00 PM ET",
+  "title": "Speed Mistakes Tamil For Sanskrit In Malaysia 😭🇲🇾",
+  "hook": "HE CALLED THE WRONG LANGUAGE",
+  "context": "Speed learns about local culture in Malaysia",
+  "take": "Trying to guess ancient history live in front of hundreds of thousands never goes well for him.",
+  "summary": "Speed confuses the Tamil language for Sanskrit during his IRL stream visit to Malaysia.",
+  "tiktok_caption": "Speed mistakes Tamil for Sanskrit during his Malaysia IRL stream",
+  "hashtags": [
+   "#ishowspeed",
+   "#shorts",
+   "#viral"
+  ],
+  "tags": [
+   "ishowspeed",
+   "speed",
+   "speed malaysia",
+   "malaysia irl",
+   "tamil",
+   "sanskrit",
+   "speed stream",
+   "speed funny moments"
+  ],
+  "draft": false,
+  "writer": "gemini",
+  "description": "Speed confuses the Tamil language for Sanskrit during his IRL stream visit to Malaysia.\n\nFull stream by IShowSpeed: https://www.youtube.com/watch?v=QmMJgqAf_vk&t=431s\nGo support IShowSpeed, all credit to them.\n\n#ishowspeed #shorts #viral #speed",
+  "key": "QmMJgqAf_vk@14",
+  "permission": "fan clipping is widespread and tolerated; no official paid program found (Oct 2026)",
+  "payoff": "Chat made sure to correct him instantly before the misinformation could spread any further.",
+  "aside": "The locals were actually speaking Tamil, not Sanskrit.",
+  "aside_after": "Sanskrit. Yeah.",
+  "script_source": "captions",
+  "upload_tags": [
+   "ishowspeed",
+   "speed",
+   "speed malaysia",
+   "malaysia irl",
+   "tamil",
+   "sanskrit",
+   "speed stream",
+   "speed funny moments",
+   "shorts"
+  ]
+ }
+]

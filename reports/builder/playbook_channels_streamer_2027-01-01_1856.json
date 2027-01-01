@@ -1,0 +1,338 @@
+{
+ "study_run": "channels_streamer_2027-01-01_1856",
+ "median_seconds": 27,
+ "length": [
+  {
+   "bucket": "0-15s",
+   "videos": 132,
+   "channels": 7,
+   "median_views": 686779,
+   "median_lift": 1.0
+  },
+  {
+   "bucket": "15-30s",
+   "videos": 137,
+   "channels": 10,
+   "median_views": 923918,
+   "median_lift": 0.79
+  },
+  {
+   "bucket": "30-45s",
+   "videos": 106,
+   "channels": 7,
+   "median_views": 779855,
+   "median_lift": 0.6
+  },
+  {
+   "bucket": "45-60s",
+   "videos": 97,
+   "channels": 6,
+   "median_views": 1177149,
+   "median_lift": 1.54
+  }
+ ],
+ "cadence_median": 0.9299999999999999,
+ "cadence_p75": 1.4,
+ "top_hours": [
+  [
+   0,
+   2.6307869815215787
+  ],
+  [
+   5,
+   1.6453755237320993
+  ],
+  [
+   16,
+   1.6448102473359363
+  ],
+  [
+   12,
+   1.6394977251502747
+  ]
+ ],
+ "hashtags": [
+  [
+   "#shorts",
+   301
+  ],
+  [
+   "#kaicenat",
+   231
+  ],
+  [
+   "#ishowspeed",
+   130
+  ],
+  [
+   "#edit",
+   97
+  ],
+  [
+   "#rakai",
+   90
+  ],
+  [
+   "#funny",
+   53
+  ],
+  [
+   "#viral",
+   51
+  ],
+  [
+   "#fyp",
+   51
+  ],
+  [
+   "#memes",
+   51
+  ],
+  [
+   "#trending",
+   50
+  ],
+  [
+   "#clips",
+   50
+  ],
+  [
+   "#funnymemes",
+   49
+  ]
+ ],
+ "hooks": [
+  [
+   "ishowspeed gets shocked",
+   2
+  ],
+  [
+   "kai cenat found",
+   2
+  ],
+  [
+   "kai cenat couldn't",
+   2
+  ]
+ ],
+ "title_chars": 46,
+ "title_cmp": {
+  "emoji": [
+   0.9,
+   0.89
+  ],
+  "question": [
+   0.03,
+   0.04
+  ],
+  "exclaim": [
+   0.46,
+   0.23
+  ],
+  "number": [
+   0.12,
+   0.12
+  ],
+  "quote": [
+   0.01,
+   0.02
+  ],
+  "pipe_or_dash": [
+   0.0,
+   0.02
+  ]
+ },
+ "sources": [
+  [
+   "kaicenat",
+   111
+  ],
+  [
+   "rakai",
+   69
+  ],
+  [
+   "ishowspeed",
+   59
+  ],
+  [
+   "avengers",
+   36
+  ],
+  [
+   "tota",
+   30
+  ],
+  [
+   "duke dennis",
+   21
+  ],
+  [
+   "fanum",
+   16
+  ],
+  [
+   "spider man",
+   14
+  ],
+  [
+   "agent",
+   11
+  ],
+  [
+   "meme",
+   10
+  ],
+  [
+   "christmas",
+   9
+  ],
+  [
+   "gta 6",
+   9
+  ],
+  [
+   "reece",
+   8
+  ],
+  [
+   "agent00",
+   8
+  ],
+  [
+   "year",
+   7
+  ]
+ ],
+ "winners": [
+  {
+   "title": "IShowSpeed Gets SHOCKED by INSANE HUMANOID ROBOTS in China! \ud83e\udd2f\ud83e\udd16",
+   "views": 33935923,
+   "lift": 853.4,
+   "seconds": 60,
+   "channel": "Speedyshorts"
+  },
+  {
+   "title": "IShowSpeed KICKS a Chinese Robot\u2026 BUT IT WON'T STAY DOWN! \ud83d\ude2d\ud83e\udd16",
+   "views": 17695016,
+   "lift": 445.0,
+   "seconds": 60,
+   "channel": "Speedyshorts"
+  },
+  {
+   "title": "Kai Cenat\u2019s Cameraman Has WAY Too Much Aura \ud83d\ude2d\ud83d\udc80",
+   "views": 42342206,
+   "lift": 69.9,
+   "seconds": 10,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "Speed GAVE UP on it but He DIDN'T\u2764\ufe0f\u200d\ud83e\ude79\u2764\ufe0f\u200d\ud83e\ude79",
+   "views": 44042387,
+   "lift": 54.9,
+   "seconds": 75,
+   "channel": "SpeedShor7s"
+  },
+  {
+   "title": "Kai Cenat CAUGHT Santa With the GIFTS! \ud83d\ude02\ud83c\udf85",
+   "views": 27944152,
+   "lift": 46.2,
+   "seconds": 17,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "IShowSpeed TAKES ON a RANDOM GUY'S CALISTHENICS CHALLENGE in Hong Kong! \ud83d\ude2d\ud83d\udd25",
+   "views": 1768729,
+   "lift": 44.5,
+   "seconds": 60,
+   "channel": "Speedyshorts"
+  },
+  {
+   "title": "Kai Cenat Didn't Expect This YOYO Trick \ud83d\ude33",
+   "views": 26172789,
+   "lift": 43.2,
+   "seconds": 9,
+   "channel": "ClipMadeHim"
+  },
+  {
+   "title": "The Robots are gonna TAKE OVER\ud83d\ude2d\ud83e\udd16",
+   "views": 34061389,
+   "lift": 42.5,
+   "seconds": 50,
+   "channel": "SpeedShor7s"
+  },
+  {
+   "title": "no way bro HUMBLED Ashton Hall again\ud83d\udc80\ud83d\ude02",
+   "views": 30141015,
+   "lift": 37.6,
+   "seconds": 27,
+   "channel": "SpeedShor7s"
+  },
+  {
+   "title": "Kai Cenat Lamborghini Got Hit By Kids On An E-Bike! \ud83d\ude33\ud83d\udc80",
+   "views": 18121415,
+   "lift": 31.5,
+   "seconds": 31,
+   "channel": "Succesful Celebrity"
+  },
+  {
+   "title": "Kai Cenat Came Prepared For Anthony Mackie! \ud83d\ude2d\ud83d\udc80",
+   "views": 17578609,
+   "lift": 30.5,
+   "seconds": 18,
+   "channel": "Succesful Celebrity"
+  },
+  {
+   "title": "IShowSpeed Got TROLLED by Chat on Diwali \ud83d\ude2d\ud83d\udc80",
+   "views": 1194372,
+   "lift": 30.0,
+   "seconds": 52,
+   "channel": "Speedyshorts"
+  }
+ ],
+ "young_channels": [
+  {
+   "name": "speed zone 313",
+   "age_months": 5.7,
+   "median_views": 112635,
+   "views_30d": 47266889,
+   "uploads_per_day": 1.96
+  },
+  {
+   "name": "GoalOrvion",
+   "age_months": 1.6,
+   "median_views": 56094,
+   "views_30d": 45720883,
+   "uploads_per_day": 1.56
+  },
+  {
+   "name": "JZBN",
+   "age_months": 4.5,
+   "median_views": 70417,
+   "views_30d": 43236328,
+   "uploads_per_day": 1.02
+  },
+  {
+   "name": "MikiRants",
+   "age_months": 1.2,
+   "median_views": 157145,
+   "views_30d": 41732787,
+   "uploads_per_day": 0.83
+  },
+  {
+   "name": "MrPossible",
+   "age_months": 3.2,
+   "median_views": 217241,
+   "views_30d": 34287400,
+   "uploads_per_day": 11.43
+  },
+  {
+   "name": "Stream Rush",
+   "age_months": 7.8,
+   "median_views": 106928,
+   "views_30d": 27451644,
+   "uploads_per_day": 0.75
+  }
+ ],
+ "benchmark_median_views": 43905
+}
